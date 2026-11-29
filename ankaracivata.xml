@@ -102060,7 +102060,7 @@ GBH 1-52</label>
     <stock>45</stock>
     <details />
     <currency>TRL</currency>
-    <price1>6900.4925</price1>
+    <price1>12980</price1>
     <tax>20</tax>
     <barcode>uyl260920269993753</barcode>
     <brand>BOSCH</brand>
@@ -102069,10 +102069,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>16225</listPrice>
-    <discount>57.47</discount>
+    <discount>20</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>6</creditCardDiscount>
-    <vatIncluded>8280.591</vatIncluded>
+    <vatIncluded>15576</vatIncluded>
     <picture1>https://b2b.ankaracivata.com.tr/api/files/urun-detay/resimler/e45e25eb-eaf1-4110-a18f-8e36b51e3234.png</picture1>
     <picture2 />
     <picture3 />
@@ -176660,7 +176660,7 @@ GBH 1-52</label>
     <stock>42</stock>
     <details />
     <currency>TRL</currency>
-    <price1>9050.03</price1>
+    <price1>12760</price1>
     <tax>20</tax>
     <barcode>uyl260920269996618</barcode>
     <brand>BOSCH</brand>
@@ -176669,10 +176669,10 @@ GBH 1-52</label>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
     <listPrice>15950</listPrice>
-    <discount>43.26</discount>
+    <discount>20</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>6</creditCardDiscount>
-    <vatIncluded>10860.036</vatIncluded>
+    <vatIncluded>15312</vatIncluded>
     <picture1>https://b2b.ankaracivata.com.tr/api/files/urun-detay/resimler/fd3b9192-5b8d-43ad-8a96-d4bba573b6c6.png</picture1>
     <picture2 />
     <picture3 />
@@ -213560,7 +213560,7 @@ GBH 1-52</label>
     <stock>39</stock>
     <details />
     <currency>TRL</currency>
-    <price1>8650.6884</price1>
+    <price1>8750.46</price1>
     <tax>20</tax>
     <barcode>uyl260920269998024</barcode>
     <brand>BOSCH</brand>
@@ -213569,10 +213569,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>16356</listPrice>
-    <discount>47.11</discount>
+    <discount>46.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>6</creditCardDiscount>
-    <vatIncluded>10380.82608</vatIncluded>
+    <vatIncluded>10500.552</vatIncluded>
     <picture1>https://b2b.ankaracivata.com.tr/api/files/urun-detay/resimler/8b720c24-d7df-4ea3-8e7c-144708769426.png</picture1>
     <picture2 />
     <picture3 />
