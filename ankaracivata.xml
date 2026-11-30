@@ -179,7 +179,7 @@
     <id>30</id>
     <code>MM05040933S</code>
     <label>MM 5 * 40  DIN933 AKB CİVATA 8.8 SİYAH</label>
-    <stock>0</stock>
+    <stock>24000</stock>
     <details>&lt;h3&gt;MM 5 * 40  DIN933 AKB CİVATA 8.8 SİYAH&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(209, 213, 219); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;5&amp;nbsp;*&amp;nbsp;40&amp;nbsp;DIN933&amp;nbsp;AKB&amp;nbsp;CİVATA&amp;nbsp;8.8&amp;nbsp;SİYAH&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.0732</price1>
@@ -3454,7 +3454,7 @@
     <id>549</id>
     <code>DK08100</code>
     <label>8 * 100 KLİPSLİ DÜBEL</label>
-    <stock>19428</stock>
+    <stock>17428</stock>
     <details />
     <currency>TRL</currency>
     <price1>7.946</price1>
@@ -4779,7 +4779,7 @@
     <id>1319</id>
     <code>BFV6335</code>
     <label>6,3*35 BETOFAST VİDA</label>
-    <stock>98000</stock>
+    <stock>96000</stock>
     <details>&lt;h3&gt;6,3*35 BETOFAST VİDA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(211, 217, 225); color: rgb(51, 65, 85);"&gt;6,3*35&amp;nbsp;BETOFAST&amp;nbsp;VİDA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.33377</price1>
@@ -7429,7 +7429,7 @@
     <id>2573</id>
     <code>MVP3916</code>
     <label>3.9 * 16 YPM YILDIZ PUL BAŞLI VİDA</label>
-    <stock>882020</stock>
+    <stock>870020</stock>
     <details>&lt;h3&gt;3.9 * 16 YPM YILDIZ PUL BAŞLI VİDA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(214, 224, 238); color: rgb(51, 65, 85);"&gt;3.9&amp;nbsp;*&amp;nbsp;16&amp;nbsp;YPM&amp;nbsp;YILDIZ&amp;nbsp;PUL&amp;nbsp;BAŞLI&amp;nbsp;VİDA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.337824</price1>
@@ -8729,7 +8729,7 @@
     <id>2642</id>
     <code>DK16180</code>
     <label>16 * 180 KLİPSLİ DÜBEL</label>
-    <stock>3704</stock>
+    <stock>3654</stock>
     <details>&lt;h3&gt;16 * 180 KLİPSLİ DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;16&amp;nbsp;*&amp;nbsp;180&amp;nbsp;KLİPSLİ&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>30.073</price1>
@@ -9129,7 +9129,7 @@
     <id>2685</id>
     <code>BFV6350</code>
     <label>6,3 * 50 BETOFAST VİDA</label>
-    <stock>79539</stock>
+    <stock>78539</stock>
     <details>&lt;h3&gt;6,3 * 50 BETOFAST VİDA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(210, 215, 222); color: rgb(51, 65, 85);"&gt;6,3&amp;nbsp;*&amp;nbsp;50&amp;nbsp;BETOFAST&amp;nbsp;VİDA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.638152</price1>
@@ -10254,7 +10254,7 @@
     <id>2770</id>
     <code>S04018</code>
     <label>4 * 18 SUNTA VİDASI DIN:7505</label>
-    <stock>716380</stock>
+    <stock>1696380</stock>
     <details>&lt;h3&gt;4 * 18 SUNTA VİDASI DIN:7505&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(212, 219, 229); color: rgb(51, 65, 85);"&gt;4&amp;nbsp;*&amp;nbsp;18&amp;nbsp;SUNTA&amp;nbsp;VİDASI&amp;nbsp;DIN:7505&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.2231</price1>
@@ -10854,7 +10854,7 @@
     <id>2796</id>
     <code>S05080</code>
     <label>5 * 80 SUNTA VİDASI DIN:7505</label>
-    <stock>292600</stock>
+    <stock>290600</stock>
     <details />
     <currency>TRL</currency>
     <price1>1.039002</price1>
@@ -11229,7 +11229,7 @@
     <id>2899</id>
     <code>FLS08</code>
     <label>MM 8 FLANŞLI SOMUN DIN:6923</label>
-    <stock>891460</stock>
+    <stock>939460</stock>
     <details>&lt;h3&gt;MM 8 FLANŞLI SOMUN DIN:6923&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(209, 214, 220); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;8&amp;nbsp;FLANŞLI&amp;nbsp;SOMUN&amp;nbsp;DIN:6923&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.95252</price1>
@@ -11329,7 +11329,7 @@
     <id>2909</id>
     <code>DK12110</code>
     <label>12 * 110 KLİPSLİ DÜBEL</label>
-    <stock>14600</stock>
+    <stock>9800</stock>
     <details>&lt;h3&gt;12 * 110 KLİPSLİ DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(209, 213, 219); color: rgb(51, 65, 85);"&gt;12&amp;nbsp;*&amp;nbsp;110&amp;nbsp;KLİPSLİ&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>11.223</price1>
@@ -11404,7 +11404,7 @@
     <id>2925</id>
     <code>BV75100</code>
     <label>7,5 * 100 BULDEKS VİDA</label>
-    <stock>23008</stock>
+    <stock>21008</stock>
     <details>&lt;h3&gt;7,5 * 100 BULDEKS VİDA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(213, 222, 234); color: rgb(51, 65, 85);"&gt;7,5&amp;nbsp;*&amp;nbsp;100&amp;nbsp;BULDEKS&amp;nbsp;VİDA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>2.141714</price1>
@@ -11429,7 +11429,7 @@
     <id>2927</id>
     <code>DK10090</code>
     <label>10 * 90 KLİPSLİ DÜBEL</label>
-    <stock>32636</stock>
+    <stock>31436</stock>
     <details>&lt;h3&gt;10 * 90 KLİPSLİ DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(210, 215, 222); color: rgb(51, 65, 85);"&gt;10&amp;nbsp;*&amp;nbsp;90&amp;nbsp;KLİPSLİ&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>8.207</price1>
@@ -11504,7 +11504,7 @@
     <id>2931</id>
     <code>DÇS08</code>
     <label>MM 8 ÇEKMELİ S TİPİ DÜBEL</label>
-    <stock>400735</stock>
+    <stock>399985</stock>
     <details>&lt;h3&gt;MM 8 ÇEKMELİ S TİPİ DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(211, 218, 227); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;8&amp;nbsp;ÇEKMELİ&amp;nbsp;S&amp;nbsp;TİPİ&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>2.688</price1>
@@ -11604,7 +11604,7 @@
     <id>2941</id>
     <code>BFV63135</code>
     <label>6.3*135 BETOFAST VİDA</label>
-    <stock>6900</stock>
+    <stock>6300</stock>
     <details>&lt;h3&gt;6.3*135 BETOFAST VİDA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(210, 215, 223); color: rgb(51, 65, 85);"&gt;6.3*135&amp;nbsp;BETOFAST&amp;nbsp;VİDA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>3.661922</price1>
@@ -11854,7 +11854,7 @@
     <id>3033</id>
     <code>BV75150</code>
     <label>7,5 * 150 BULDEKS VİDA</label>
-    <stock>27000</stock>
+    <stock>25800</stock>
     <details>&lt;h3&gt;7,5 * 150 BULDEKS VİDA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(213, 221, 232); color: rgb(51, 65, 85);"&gt;7,5&amp;nbsp;*&amp;nbsp;150&amp;nbsp;BULDEKS&amp;nbsp;VİDA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>3.437304</price1>
@@ -12154,7 +12154,7 @@
     <id>3077</id>
     <code>GS16B</code>
     <label>MM 16 DIN975 GİJON BEYAZ</label>
-    <stock>3010</stock>
+    <stock>2960</stock>
     <details>&lt;h3&gt;MM 16 DIN975 GİJON BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(214, 224, 238); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;16&amp;nbsp;DIN975&amp;nbsp;GİJON&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>84.942</price1>
@@ -14254,7 +14254,7 @@
     <id>4000</id>
     <code>BV75120</code>
     <label>7,5 * 120 BULDEKS VİDA</label>
-    <stock>52000</stock>
+    <stock>50000</stock>
     <details>&lt;h3&gt;7,5 * 120 BULDEKS VİDA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(212, 219, 229); color: rgb(51, 65, 85);"&gt;7,5&amp;nbsp;*&amp;nbsp;120&amp;nbsp;BULDEKS&amp;nbsp;VİDA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>2.604428</price1>
@@ -14854,7 +14854,7 @@
     <id>4151</id>
     <code>DG08075</code>
     <label>MM 8 * 75 GÖMLEKLİ ÇEKME DÜBEL</label>
-    <stock>144150</stock>
+    <stock>143550</stock>
     <details>&lt;h3&gt;MM 8 * 75 GÖMLEKLİ ÇEKME DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(211, 217, 225); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;8&amp;nbsp;*&amp;nbsp;75&amp;nbsp;GÖMLEKLİ&amp;nbsp;ÇEKME&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>4.64</price1>
@@ -15404,7 +15404,7 @@
     <id>4236</id>
     <code>PK058B</code>
     <label>5/8 KALIN DÜZ DEMİR PUL BEYAZ</label>
-    <stock>289</stock>
+    <stock>259</stock>
     <details>&lt;h3&gt;5/8 KALIN DÜZ DEMİR PUL BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(211, 217, 225); color: rgb(51, 65, 85);"&gt;5/8&amp;nbsp;KALIN&amp;nbsp;DÜZ&amp;nbsp;DEMİR&amp;nbsp;PUL&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>86.4</price1>
@@ -15479,7 +15479,7 @@
     <id>4239</id>
     <code>FSM12</code>
     <label>MM 12 FİBERLİ SOMUN DIN:985</label>
-    <stock>63236</stock>
+    <stock>126236</stock>
     <details>&lt;h3&gt;MM 12 FİBERLİ SOMUN DIN:985&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;MM&amp;nbsp;12&amp;nbsp;FİBERLİ&amp;nbsp;SOMUN&amp;nbsp;DIN:985&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>2.14164</price1>
@@ -16054,7 +16054,7 @@
     <id>4322</id>
     <code>FLS12</code>
     <label>MM 12 FLANŞLI SOMUN DIN:6923</label>
-    <stock>197265</stock>
+    <stock>191865</stock>
     <details>&lt;h3&gt;MM 12 FLANŞLI SOMUN DIN:6923&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(209, 213, 219); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;12&amp;nbsp;FLANŞLI&amp;nbsp;SOMUN&amp;nbsp;DIN:6923&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>2.47108</price1>
@@ -16404,7 +16404,7 @@
     <id>4426</id>
     <code>BFV63125</code>
     <label>6.3 * 125 BETOFAST VİDA</label>
-    <stock>20016</stock>
+    <stock>19216</stock>
     <details>&lt;h3&gt;6.3 * 125 BETOFAST VİDA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(215, 225, 240); color: rgb(51, 65, 85);"&gt;6.3&amp;nbsp;*&amp;nbsp;125&amp;nbsp;BETOFAST&amp;nbsp;VİDA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>3.40377</price1>
@@ -16454,7 +16454,7 @@
     <id>4447</id>
     <code>İMB08025B</code>
     <label>8 * 25 İMBUS CIVATA DIN:912 BEYAZ</label>
-    <stock>14200</stock>
+    <stock>20200</stock>
     <details>&lt;h3&gt;8 * 25 İMBUS CIVATA DIN:912 BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(216, 227, 242); color: rgb(51, 65, 85);"&gt;8&amp;nbsp;*&amp;nbsp;25&amp;nbsp;İMBUS&amp;nbsp;CIVATA&amp;nbsp;DIN:912&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.782866</price1>
@@ -17129,7 +17129,7 @@
     <id>4692</id>
     <code>DG12110</code>
     <label>MM 12 * 110 GÖMLEKLİ ÇEKME DÜBEL</label>
-    <stock>3004</stock>
+    <stock>2704</stock>
     <details>&lt;h3&gt;MM 12 * 110 GÖMLEKLİ ÇEKME DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;12&amp;nbsp;*&amp;nbsp;110&amp;nbsp;GÖMLEKLİ&amp;nbsp;ÇEKME&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>14.355</price1>
@@ -17754,7 +17754,7 @@
     <id>4884</id>
     <code>DK12150</code>
     <label>12 * 150 KLİPSLİ DÜBEL</label>
-    <stock>6433</stock>
+    <stock>6283</stock>
     <details>&lt;h3&gt;12 * 150 KLİPSLİ DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(217, 231, 248); color: rgb(51, 65, 85);"&gt;12&amp;nbsp;*&amp;nbsp;150&amp;nbsp;KLİPSLİ&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>14.5</price1>
@@ -18429,7 +18429,7 @@
     <id>5086</id>
     <code>DAK10</code>
     <label>AÇIK KANCALI DÜBEL MM10</label>
-    <stock>16532</stock>
+    <stock>16282</stock>
     <details>&lt;h3&gt;AÇIK KANCALI DÜBEL MM10&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(214, 223, 236); color: rgb(51, 65, 85);"&gt;AÇIK&amp;nbsp;KANCALI&amp;nbsp;DÜBEL&amp;nbsp;MM10&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>15.12</price1>
@@ -19979,7 +19979,7 @@
     <id>5940</id>
     <code>DK08075</code>
     <label>8 * 75 KLİPSLİ DÜBEL</label>
-    <stock>60833</stock>
+    <stock>59333</stock>
     <details>&lt;h3&gt;8 * 75 KLİPSLİ DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;8&amp;nbsp;*&amp;nbsp;75&amp;nbsp;KLİPSLİ&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>6.96</price1>
@@ -20129,7 +20129,7 @@
     <id>6062</id>
     <code>DK12200</code>
     <label>12 * 200 KLİPSLİ DÜBEL</label>
-    <stock>5295</stock>
+    <stock>4815</stock>
     <details>&lt;h3&gt;12 * 200 KLİPSLİ DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;12&amp;nbsp;*&amp;nbsp;200&amp;nbsp;KLİPSLİ&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>23.954</price1>
@@ -20579,7 +20579,7 @@
     <id>6231</id>
     <code>DK10150</code>
     <label>10*150 KLİPSLİ DÜBEL</label>
-    <stock>2839</stock>
+    <stock>2239</stock>
     <details>&lt;h3&gt;10*150 KLİPSLİ DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;10*150&amp;nbsp;KLİPSLİ&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>11.368</price1>
@@ -21354,7 +21354,7 @@
     <id>6614</id>
     <code>DK16110</code>
     <label>16 * 110 KLİPSLİ DÜBEL</label>
-    <stock>500</stock>
+    <stock>400</stock>
     <details>&lt;h3&gt;16 * 110 KLİPSLİ DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;16&amp;nbsp;*&amp;nbsp;110&amp;nbsp;KLİPSLİ&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>20.445</price1>
@@ -23504,7 +23504,7 @@
     <id>7498</id>
     <code>BEYBİ-PN210</code>
     <label>BEYBİ PN2 BEYAZ SARI NİTRİL ELDİVEN NO:10</label>
-    <stock>12600</stock>
+    <stock>12096</stock>
     <details>&lt;h3&gt;BEYBİ PN2 BEYAZ SARI NİTRİL ELDİVEN NO:10&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);"&gt;PN2&amp;nbsp;eldivenler&amp;nbsp;ekstra&amp;nbsp;ince&amp;nbsp;ve&amp;nbsp;hafif&amp;nbsp;olması&amp;nbsp;sayesinde&amp;nbsp;üstün&amp;nbsp;el&amp;nbsp;becerisi&amp;nbsp;ve&amp;nbsp;konfor&amp;nbsp;sağlar.&amp;nbsp;Polyester&amp;nbsp;örgü&amp;nbsp;yapısı&amp;nbsp;elinizin&amp;nbsp;hava&amp;nbsp;almasını&amp;nbsp;sağlar,&amp;nbsp;terletme&amp;nbsp;yapmaz.&amp;nbsp;Esnek&amp;nbsp;konç&amp;nbsp;yapısı&amp;nbsp;bileğinize&amp;nbsp;tam&amp;nbsp;uyum&amp;nbsp;sağlar.&amp;nbsp;Aşınmaya&amp;nbsp;karşı&amp;nbsp;dayanıklıdır.&amp;nbsp;Gıda&amp;nbsp;ile&amp;nbsp;temasa&amp;nbsp;uygundur.&amp;nbsp;REACH&amp;nbsp;uyumludur.&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>24.72</price1>
@@ -24154,7 +24154,7 @@
     <id>7722</id>
     <code>MMS08B</code>
     <label>M 8 DIN934 SOMUN BEYAZ</label>
-    <stock>612465</stock>
+    <stock>678765</stock>
     <details>&lt;h3&gt;M 8 DIN934 SOMUN BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;M&amp;nbsp;8&amp;nbsp;DIN934&amp;nbsp;SOMUN&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.52756</price1>
@@ -24179,7 +24179,7 @@
     <id>7723</id>
     <code>MMS10B</code>
     <label>M 10 DIN934 SOMUN BEYAZ</label>
-    <stock>390200</stock>
+    <stock>725000</stock>
     <details>&lt;h3&gt;M 10 DIN934 SOMUN BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(209, 213, 219); color: rgb(51, 65, 85);"&gt;M&amp;nbsp;10&amp;nbsp;DIN934&amp;nbsp;SOMUN&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.10604</price1>
@@ -24254,7 +24254,7 @@
     <id>7726</id>
     <code>MMS14B</code>
     <label>M 14 DIN934 SOMUN BEYAZ</label>
-    <stock>12060</stock>
+    <stock>23610</stock>
     <details>&lt;h3&gt;M 14 DIN934 SOMUN BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;M&amp;nbsp;14&amp;nbsp;DIN934&amp;nbsp;SOMUN&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>2.32788</price1>
@@ -25404,7 +25404,7 @@
     <id>7820</id>
     <code>MF08016B</code>
     <label>MM 8 * 16 DIN6921 FLANŞLI CİVATA BEYAZ</label>
-    <stock>100386</stock>
+    <stock>95346</stock>
     <details>&lt;h3&gt;MM 8 * 16 DIN6921 FLANŞLI CİVATA BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;8&amp;nbsp;*&amp;nbsp;16&amp;nbsp;DIN6921&amp;nbsp;FLANŞLI&amp;nbsp;CİVATA&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.800496</price1>
@@ -37404,7 +37404,7 @@
     <id>10354</id>
     <code>BEYBİ-KN210</code>
     <label>BEYBİ KN2 PAMUK NİTRİL NO:10</label>
-    <stock>25920</stock>
+    <stock>25632</stock>
     <details>&lt;h3&gt;BEYBİ KN2 PAMUK NİTRİL NO:10&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);"&gt;KN2&amp;nbsp;eldivenler&amp;nbsp;pamuk&amp;nbsp;astar&amp;nbsp;üzerine&amp;nbsp;sarı&amp;nbsp;nitril&amp;nbsp;tam&amp;nbsp;kaplaması&amp;nbsp;ile&amp;nbsp;sıvı&amp;nbsp;sızdırmazlığı&amp;nbsp;ve&amp;nbsp;yüksek&amp;nbsp;dayanıklılık&amp;nbsp;sunar.&amp;nbsp;Örgü&amp;nbsp;bilekliği&amp;nbsp;ve&amp;nbsp;özel&amp;nbsp;kalıbı&amp;nbsp;sayesinde&amp;nbsp;eli&amp;nbsp;daha&amp;nbsp;iyi&amp;nbsp;kavrar&amp;nbsp;ve&amp;nbsp;konforlu&amp;nbsp;kullanım&amp;nbsp;sağlar.&amp;nbsp;Pamuklu&amp;nbsp;iç&amp;nbsp;yüzeyi&amp;nbsp;terlemeyi&amp;nbsp;azaltır.&amp;nbsp;Aşınma&amp;nbsp;ve&amp;nbsp;yırtılmaya&amp;nbsp;karşı&amp;nbsp;dirençlidir.&amp;nbsp;Gıda&amp;nbsp;ile&amp;nbsp;temasa&amp;nbsp;uygundur&amp;nbsp;ve&amp;nbsp;REACH&amp;nbsp;uyumludur.&amp;nbsp;Silikon&amp;nbsp;içermez.&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>45.888</price1>
@@ -51204,7 +51204,7 @@
     <id>11424</id>
     <code>2.608.594.266</code>
     <label>PC-Plus Adaptör 105 mm (SDS-Plus Şaft) ( Adapter</label>
-    <stock>1</stock>
+    <stock>0</stock>
     <details />
     <currency>TRL</currency>
     <price1>0</price1>
@@ -66204,7 +66204,7 @@
     <id>12741</id>
     <code>BEYBİ-PN510KS10</code>
     <label>BEYBİ PN5  KIRMIZI SİYAH NİTRİL ELDİVEN NO:10</label>
-    <stock>1440</stock>
+    <stock>1152</stock>
     <details>&lt;h3&gt;BEYBİ PN5  KIRMIZI SİYAH NİTRİL ELDİVEN NO:10&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);"&gt;PN5&amp;nbsp;eldivenler&amp;nbsp;ince&amp;nbsp;ve&amp;nbsp;hafif&amp;nbsp;olması&amp;nbsp;sayesinde&amp;nbsp;üstün&amp;nbsp;el&amp;nbsp;becerisi&amp;nbsp;ve&amp;nbsp;konfor&amp;nbsp;sağlar.&amp;nbsp;Polyester&amp;nbsp;örgü&amp;nbsp;yapısı&amp;nbsp;elinizin&amp;nbsp;hava&amp;nbsp;almasını&amp;nbsp;sağlar,&amp;nbsp;terletme&amp;nbsp;yapmaz.&amp;nbsp;Esnek&amp;nbsp;konç&amp;nbsp;yapısı&amp;nbsp;bileğinize&amp;nbsp;tam&amp;nbsp;uyum&amp;nbsp;sağlar.&amp;nbsp;Aşınma&amp;nbsp;ve&amp;nbsp;yırtılmaya&amp;nbsp;karşı&amp;nbsp;uzun&amp;nbsp;süre&amp;nbsp;dayanıklıdır.&amp;nbsp;Gıda&amp;nbsp;ile&amp;nbsp;temasa&amp;nbsp;uygundur,&amp;nbsp;REACH&amp;nbsp;uyumludur&amp;nbsp;ve&amp;nbsp;silikon&amp;nbsp;içermez.&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>33.888</price1>
@@ -68280,7 +68280,7 @@ GBH 1-52</label>
     <id>12908</id>
     <code>B00105782400</code>
     <label>HSSE DIN 376/C MAKİNA KLVZ. M 24    (6H)</label>
-    <stock>37</stock>
+    <stock>34</stock>
     <details />
     <currency>TRL</currency>
     <price1>2929.672</price1>
@@ -70632,7 +70632,7 @@ GBH 1-52</label>
     <id>13063</id>
     <code>0.601.068.002</code>
     <label>GOL 26D + BT160+GR500</label>
-    <stock>37</stock>
+    <stock>36</stock>
     <details />
     <currency>TRL</currency>
     <price1>12750.496</price1>
@@ -105757,7 +105757,7 @@ GBH 1-52</label>
     <id>40761</id>
     <code>0.601.072.T00</code>
     <label>GLM 50-27 C Lazerli Uzaklık Ölçer</label>
-    <stock>15</stock>
+    <stock>45</stock>
     <details />
     <currency>TRL</currency>
     <price1>4750.548</price1>
@@ -108582,7 +108582,7 @@ GBH 1-52</label>
     <id>42199</id>
     <code>BEYBİ-PN310</code>
     <label>BEYBİ PN3 BEYAZ SARI NİTRİL ELDİVEN NO:10</label>
-    <stock>27936</stock>
+    <stock>27648</stock>
     <details />
     <currency>TRL</currency>
     <price1>28.176</price1>
@@ -114907,7 +114907,7 @@ GBH 1-52</label>
     <id>44304</id>
     <code>BEYBİ-LTKS9</code>
     <label>BEYBİ LEGEND KAPLI PLY ÖRME PL-17 GRİ YEŞİL NO:9</label>
-    <stock>1584</stock>
+    <stock>0</stock>
     <details />
     <currency>TRL</currency>
     <price1>59.856</price1>
@@ -116782,7 +116782,7 @@ GBH 1-52</label>
     <id>44555</id>
     <code>BEYBİ-KN610</code>
     <label>BEYBİ NİTRİL ŞARDONLU KN6 NO:10</label>
-    <stock>2796</stock>
+    <stock>1356</stock>
     <details />
     <currency>TRL</currency>
     <price1>83.232</price1>
@@ -127007,7 +127007,7 @@ GBH 1-52</label>
     <id>52301</id>
     <code>NFSM16</code>
     <label>M16 985 MF CL.6 C440 NORM CİVATA</label>
-    <stock>2715</stock>
+    <stock>2265</stock>
     <details />
     <currency>TRL</currency>
     <price1>4.4616</price1>
@@ -148782,7 +148782,7 @@ GBH 1-52</label>
     <id>53493</id>
     <code>NMM20070933B</code>
     <label>M20x70 933-4017 8.8 C440 NORM CİVATA</label>
-    <stock>291</stock>
+    <stock>216</stock>
     <details />
     <currency>TRL</currency>
     <price1>26.864</price1>
@@ -163532,7 +163532,7 @@ GBH 1-52</label>
     <id>59073</id>
     <code>0.601.3A6.020</code>
     <label>GWS 12-125 S Avuç Taşlama</label>
-    <stock>18</stock>
+    <stock>17</stock>
     <details />
     <currency>TRL</currency>
     <price1>6000.1975</price1>
@@ -181782,7 +181782,7 @@ GBH 1-52</label>
     <id>76068</id>
     <code>13000000708</code>
     <label>70 MM YILDIZ ÇAKMA ANAHTA</label>
-    <stock>12</stock>
+    <stock>11</stock>
     <details />
     <currency>TRL</currency>
     <price1>4575.36</price1>
@@ -188832,7 +188832,7 @@ GBH 1-52</label>
     <id>76776</id>
     <code>2.608.594.449</code>
     <label>Delik Testeresİ PRO SM PC PLUS HS 35 MM</label>
-    <stock>32</stock>
+    <stock>29</stock>
     <details />
     <currency>TRL</currency>
     <price1>639.7875</price1>
@@ -188857,7 +188857,7 @@ GBH 1-52</label>
     <id>76777</id>
     <code>2.608.594.453</code>
     <label>Delik Testeresİ PRO SM PC PLUS HS 44 MM</label>
-    <stock>138</stock>
+    <stock>137</stock>
     <details />
     <currency>TRL</currency>
     <price1>718.1625</price1>
@@ -189307,7 +189307,7 @@ GBH 1-52</label>
     <id>76810</id>
     <code>2.608.594.454</code>
     <label>Delik Testeresİ PRO SM PC PLUS HS 48 MM</label>
-    <stock>32</stock>
+    <stock>31</stock>
     <details />
     <currency>TRL</currency>
     <price1>751.575</price1>
@@ -191757,7 +191757,7 @@ GBH 1-52</label>
     <id>77999</id>
     <code>RYN10691</code>
     <label>RAYNO PİMLİ ÇANAK FIRÇA 75 MM</label>
-    <stock>649</stock>
+    <stock>418</stock>
     <details />
     <currency>TRL</currency>
     <price1>31.5168</price1>
@@ -194507,7 +194507,7 @@ GBH 1-52</label>
     <id>78186</id>
     <code>RYN6064</code>
     <label>RAYNO BOYA TABANCASI ALTTAN 750CC (1.8 MM)</label>
-    <stock>178</stock>
+    <stock>168</stock>
     <details>&lt;h3&gt;RAYNO BOYA TABANCASI ALTTAN 750CC (1.8 MM)&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;RAYNO&amp;nbsp;BOYA&amp;nbsp;TABANCASI&amp;nbsp;ALTTAN&amp;nbsp;750CC&amp;nbsp;(1.8&amp;nbsp;MM)&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;750CC&amp;nbsp;(1.8&amp;nbsp;MM)&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>300</price1>
@@ -198407,7 +198407,7 @@ GBH 1-52</label>
     <id>78400</id>
     <code>0.601.094.600</code>
     <label>Ölçme Çubuğu GR 500</label>
-    <stock>5</stock>
+    <stock>2</stock>
     <details />
     <currency>TRL</currency>
     <price1>2464</price1>
@@ -199782,7 +199782,7 @@ GBH 1-52</label>
     <id>78479</id>
     <code>BEYBİ-LATEKSPLKLÇ1710</code>
     <label>BEYBİ LATEKS KAPLI PL-17 FLEX SİYAH  KLÇ 10</label>
-    <stock>1152</stock>
+    <stock>0</stock>
     <details />
     <currency>TRL</currency>
     <price1>57.072</price1>
@@ -199857,7 +199857,7 @@ GBH 1-52</label>
     <id>78489</id>
     <code>5910129903</code>
     <label>SCHEPPACH PCS46 BENZİNLİ AĞAÇ KESME</label>
-    <stock>1143</stock>
+    <stock>1138</stock>
     <details>&lt;h3&gt;SCHEPPACH PCS46 BENZİNLİ AĞAÇ KESME&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;Benzinli&amp;nbsp;Motorlu&amp;nbsp;Testere&lt;/p&gt;&lt;p&gt;450&amp;nbsp;mm&amp;nbsp;pala&amp;nbsp;uzunluğu&amp;nbsp;ile&amp;nbsp;430&amp;nbsp;mm&amp;nbsp;çaplı&amp;nbsp;kesimlere&amp;nbsp;olanak&amp;nbsp;sağlayan,&amp;nbsp;kolay&amp;nbsp;çalıştırılması&amp;nbsp;için&amp;nbsp;easy-start&amp;nbsp;sisteme&amp;nbsp;sahip,&amp;nbsp;2&amp;nbsp;zamanlı&amp;nbsp;2.45&amp;nbsp;Hp&amp;nbsp;benzinli&amp;nbsp;motorla&amp;nbsp;donatılmış,&amp;nbsp;titreşim&amp;nbsp;önleyici&amp;nbsp;ergonomik&amp;nbsp;tutma&amp;nbsp;kolu&amp;nbsp;ve&amp;nbsp;otomatik&amp;nbsp;zincir&amp;nbsp;yağlama&amp;nbsp;sistemi&amp;nbsp;ile&amp;nbsp;tasarlanmış&amp;nbsp;benzinli&amp;nbsp;ağaç&amp;nbsp;kesme&amp;nbsp;testeresi.&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>5064.64</price1>
@@ -203982,7 +203982,7 @@ GBH 1-52</label>
     <id>78727</id>
     <code>2.608.594.458</code>
     <label>PRO SM PC-Plus Delik Açma Testeresi 60mm</label>
-    <stock>47</stock>
+    <stock>44</stock>
     <details />
     <currency>TRL</currency>
     <price1>848.1</price1>
@@ -206407,7 +206407,7 @@ GBH 1-52</label>
     <id>78848</id>
     <code>5909806915</code>
     <label>SCHEPPACH S800 MANUEL SÜPÜRGE</label>
-    <stock>696</stock>
+    <stock>691</stock>
     <details>&lt;h3&gt;SCHEPPACH S800 MANUEL SÜPÜRGE&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Manuel&amp;nbsp;Süpürge&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;650&amp;nbsp;mm&amp;nbsp;süpürme&amp;nbsp;genişliğine&amp;nbsp;sahip&amp;nbsp;bu&amp;nbsp;manuel&amp;nbsp;el&amp;nbsp;süpürgesi,&amp;nbsp;2600&amp;nbsp;m²&amp;#39;ye&amp;nbsp;kadar&lt;/p&gt;&lt;p&gt;yüzeylerin&amp;nbsp;kapsamlı&amp;nbsp;temizliği&amp;nbsp;için&amp;nbsp;idealdir.&amp;nbsp;20&amp;nbsp;litrelik&amp;nbsp;geniş&amp;nbsp;çöp&amp;nbsp;depolama&amp;nbsp;haznesi,&lt;/p&gt;&lt;p&gt;dayanıklı&amp;nbsp;kıllarla&amp;nbsp;donatılmış&amp;nbsp;üç&amp;nbsp;fırçalı&amp;nbsp;süpürme&amp;nbsp;sistemi&amp;nbsp;ve&amp;nbsp;360&amp;nbsp;derece&amp;nbsp;dönebilen&lt;/p&gt;&lt;p&gt;tekerlekleri&amp;nbsp;sayesinde&amp;nbsp;üstün&amp;nbsp;performans&amp;nbsp;ve&amp;nbsp;kolay&amp;nbsp;manevra&amp;nbsp;kabiliyeti&amp;nbsp;sunar.&lt;/p&gt;&lt;p&gt;Palet&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;593&amp;nbsp;x&amp;nbsp;650&amp;nbsp;x&amp;nbsp;1000&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Süpürme&amp;nbsp;Genişliği&amp;nbsp;650&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Depolama&amp;nbsp;Hacmi&amp;nbsp;20&amp;nbsp;L&lt;/p&gt;&lt;p&gt;Temizlik&amp;nbsp;Alanı&amp;nbsp;2600&amp;nbsp;m2/s&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;9&amp;nbsp;/&amp;nbsp;10.5&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5909806915&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>6479.76</price1>
@@ -208085,7 +208085,7 @@ GBH 1-52</label>
     <stock>4</stock>
     <details />
     <currency>TRL</currency>
-    <price1>784</price1>
+    <price1>744.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269997817</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -208094,10 +208094,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1120</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>940.8</vatIncluded>
+    <vatIncluded>893.76</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -211707,7 +211707,7 @@ GBH 1-52</label>
     <id>79085</id>
     <code>DK14125</code>
     <label>14 * 125 KLİPSLİ DÜBEL</label>
-    <stock>752</stock>
+    <stock>452</stock>
     <details>&lt;h3&gt;14 * 125 KLİPSLİ DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;14&amp;nbsp;*&amp;nbsp;125&amp;nbsp;KLİPSLİ&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>22.098</price1>
@@ -213585,7 +213585,7 @@ GBH 1-52</label>
     <stock>9</stock>
     <details />
     <currency>TRL</currency>
-    <price1>980</price1>
+    <price1>931</price1>
     <tax>20</tax>
     <barcode>uyl260920269998025</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -213594,10 +213594,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1400</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1176</vatIncluded>
+    <vatIncluded>1117.2</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -213610,7 +213610,7 @@ GBH 1-52</label>
     <stock>390</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2940</price1>
+    <price1>2793</price1>
     <tax>20</tax>
     <barcode>uyl260920269998026</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -213619,10 +213619,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>4200</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>3528</vatIncluded>
+    <vatIncluded>3351.6</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -213682,7 +213682,7 @@ GBH 1-52</label>
     <id>79182</id>
     <code>RYN10850</code>
     <label>RAYNO TAŞ MOTORU 125 MM</label>
-    <stock>616</stock>
+    <stock>615</stock>
     <details />
     <currency>TRL</currency>
     <price1>1411.2</price1>
@@ -213707,7 +213707,7 @@ GBH 1-52</label>
     <id>79183</id>
     <code>RYN10851</code>
     <label>RAYNO TAŞ MOTORU 150 MM</label>
-    <stock>453</stock>
+    <stock>452</stock>
     <details />
     <currency>TRL</currency>
     <price1>1764</price1>
@@ -214807,7 +214807,7 @@ GBH 1-52</label>
     <id>79246</id>
     <code>5908802903</code>
     <label>SCHEPPACH DP3000 BENZİNLİ MİNİ DUMPER</label>
-    <stock>32</stock>
+    <stock>31</stock>
     <details>&lt;h3&gt;SCHEPPACH DP3000 BENZİNLİ MİNİ DUMPER&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Benzinli&amp;nbsp;Mini&amp;nbsp;Dumper&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;5.6&amp;nbsp;hp&amp;nbsp;4&amp;nbsp;zamanlı&amp;nbsp;benzinli&amp;nbsp;motora&amp;nbsp;sahip,&amp;nbsp;4&amp;nbsp;tekerlekten&amp;nbsp;çekiş&amp;nbsp;gücü&amp;nbsp;ve&lt;/p&gt;&lt;p&gt;3&amp;nbsp;ileri&amp;nbsp;vitesi&amp;nbsp;sayesinde&amp;nbsp;hem&amp;nbsp;düz&amp;nbsp;zeminlerde&amp;nbsp;hem&amp;nbsp;de&amp;nbsp;engebeli&lt;/p&gt;&lt;p&gt;arazilerde&amp;nbsp;rahatlıkla&amp;nbsp;kullanabileceğiniz,&amp;nbsp;300&amp;nbsp;kg&amp;nbsp;taşıma&amp;nbsp;kapasitesi&lt;/p&gt;&lt;p&gt;ile&amp;nbsp;tasarlanmış&amp;nbsp;mini&amp;nbsp;dumper.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;1380&amp;nbsp;x&amp;nbsp;760&amp;nbsp;x&amp;nbsp;1000&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Depo&amp;nbsp;Ölçüleri&amp;nbsp;910&amp;nbsp;x&amp;nbsp;650&amp;nbsp;x&amp;nbsp;575&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Taşıma&amp;nbsp;Kapasitesi&amp;nbsp;300&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Boşaltma&amp;nbsp;Manuel&lt;/p&gt;&lt;p&gt;Güç&amp;nbsp;Aktarım&amp;nbsp;Şanzıman&lt;/p&gt;&lt;p&gt;İlerleme&amp;nbsp;Hızı&amp;nbsp;2.5&amp;nbsp;/&amp;nbsp;4.8&amp;nbsp;/&amp;nbsp;6.4&amp;nbsp;km/s&lt;/p&gt;&lt;p&gt;Geri&amp;nbsp;Dönüş&amp;nbsp;Hızı&amp;nbsp;2&amp;nbsp;km/s&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;5.6&amp;nbsp;Hp&amp;nbsp;4&amp;nbsp;Zamanlı&amp;nbsp;Benzinli&amp;nbsp;Motor&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;143&amp;nbsp;/&amp;nbsp;167&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5908802903&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>86247.84</price1>
@@ -217882,7 +217882,7 @@ GBH 1-52</label>
     <id>79447</id>
     <code>0.601.2A2.300</code>
     <label>GSS 160-1 A Multi Titreşimli Zımpara</label>
-    <stock>4</stock>
+    <stock>1</stock>
     <details />
     <currency>TRL</currency>
     <price1>7700</price1>
@@ -218707,7 +218707,7 @@ GBH 1-52</label>
     <id>79499</id>
     <code>3902203701</code>
     <label>SCHEPPACH HMS1070 PLANYA BIÇAK SETİ</label>
-    <stock>48</stock>
+    <stock>47</stock>
     <details />
     <currency>TRL</currency>
     <price1>0</price1>
@@ -218719,7 +218719,7 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
@@ -221332,7 +221332,7 @@ GBH 1-52</label>
     <id>79697</id>
     <code>RYN10636</code>
     <label>RAYNO END.BOYA TABANCASI ÜSTTEN 600CC (1.8 MM)</label>
-    <stock>651</stock>
+    <stock>646</stock>
     <details />
     <currency>TRL</currency>
     <price1>950</price1>
@@ -221585,7 +221585,7 @@ GBH 1-52</label>
     <stock>12</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1568</price1>
+    <price1>1489.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998326</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -221594,10 +221594,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2240</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1881.6</vatIncluded>
+    <vatIncluded>1787.52</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -221610,7 +221610,7 @@ GBH 1-52</label>
     <stock>11</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1254.4</price1>
+    <price1>1191.68</price1>
     <tax>20</tax>
     <barcode>uyl260920269998327</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -221619,10 +221619,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1792</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1505.28</vatIncluded>
+    <vatIncluded>1430.016</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222360,7 +222360,7 @@ GBH 1-52</label>
     <stock>2</stock>
     <details />
     <currency>TRL</currency>
-    <price1>12740</price1>
+    <price1>12103</price1>
     <tax>20</tax>
     <barcode>uyl260920269998357</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222369,10 +222369,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>18200</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>15288</vatIncluded>
+    <vatIncluded>14523.6</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222385,7 +222385,7 @@ GBH 1-52</label>
     <stock>1</stock>
     <details />
     <currency>TRL</currency>
-    <price1>14700</price1>
+    <price1>13965</price1>
     <tax>20</tax>
     <barcode>uyl260920269998358</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222394,10 +222394,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>21000</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>17640</vatIncluded>
+    <vatIncluded>16758</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222410,7 +222410,7 @@ GBH 1-52</label>
     <stock>1</stock>
     <details />
     <currency>TRL</currency>
-    <price1>14308</price1>
+    <price1>13592.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998359</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222419,10 +222419,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>20440</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>17169.6</vatIncluded>
+    <vatIncluded>16311.12</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222435,7 +222435,7 @@ GBH 1-52</label>
     <stock>20</stock>
     <details />
     <currency>TRL</currency>
-    <price1>4900</price1>
+    <price1>4655</price1>
     <tax>20</tax>
     <barcode>uyl260920269998360</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222444,10 +222444,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>7000</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>5880</vatIncluded>
+    <vatIncluded>5586</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222460,7 +222460,7 @@ GBH 1-52</label>
     <stock>15</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1960</price1>
+    <price1>1862</price1>
     <tax>20</tax>
     <barcode>uyl260920269998361</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222469,10 +222469,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2800</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2352</vatIncluded>
+    <vatIncluded>2234.4</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222485,7 +222485,7 @@ GBH 1-52</label>
     <stock>19</stock>
     <details />
     <currency>TRL</currency>
-    <price1>666.4</price1>
+    <price1>633.08</price1>
     <tax>20</tax>
     <barcode>uyl260920269998362</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222494,10 +222494,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>952</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>799.68</vatIncluded>
+    <vatIncluded>759.696</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222510,7 +222510,7 @@ GBH 1-52</label>
     <stock>10</stock>
     <details />
     <currency>TRL</currency>
-    <price1>3920</price1>
+    <price1>3724</price1>
     <tax>20</tax>
     <barcode>uyl260920269998363</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222519,10 +222519,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>5600</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>4704</vatIncluded>
+    <vatIncluded>4468.8</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222535,7 +222535,7 @@ GBH 1-52</label>
     <stock>29</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2744</price1>
+    <price1>2606.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269998364</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222544,10 +222544,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>3920</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>3292.8</vatIncluded>
+    <vatIncluded>3128.16</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222560,7 +222560,7 @@ GBH 1-52</label>
     <stock>20</stock>
     <details />
     <currency>TRL</currency>
-    <price1>470.4</price1>
+    <price1>446.88</price1>
     <tax>20</tax>
     <barcode>uyl260920269998365</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222569,10 +222569,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>672</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>564.48</vatIncluded>
+    <vatIncluded>536.256</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222585,7 +222585,7 @@ GBH 1-52</label>
     <stock>20</stock>
     <details />
     <currency>TRL</currency>
-    <price1>470.4</price1>
+    <price1>446.88</price1>
     <tax>20</tax>
     <barcode>uyl260920269998366</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222594,10 +222594,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>672</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>564.48</vatIncluded>
+    <vatIncluded>536.256</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222610,7 +222610,7 @@ GBH 1-52</label>
     <stock>20</stock>
     <details />
     <currency>TRL</currency>
-    <price1>705.6</price1>
+    <price1>670.32</price1>
     <tax>20</tax>
     <barcode>uyl260920269998367</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222619,10 +222619,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1008</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>846.72</vatIncluded>
+    <vatIncluded>804.384</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222635,7 +222635,7 @@ GBH 1-52</label>
     <stock>30</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1450.4</price1>
+    <price1>1377.88</price1>
     <tax>20</tax>
     <barcode>uyl260920269998368</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222644,10 +222644,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2072</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1740.48</vatIncluded>
+    <vatIncluded>1653.456</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222660,7 +222660,7 @@ GBH 1-52</label>
     <stock>19</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1450.4</price1>
+    <price1>1377.88</price1>
     <tax>20</tax>
     <barcode>uyl260920269998369</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222669,10 +222669,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2072</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1740.48</vatIncluded>
+    <vatIncluded>1653.456</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222685,7 +222685,7 @@ GBH 1-52</label>
     <stock>11</stock>
     <details />
     <currency>TRL</currency>
-    <price1>862.4</price1>
+    <price1>819.28</price1>
     <tax>20</tax>
     <barcode>uyl260920269998370</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222694,10 +222694,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1232</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1034.88</vatIncluded>
+    <vatIncluded>983.136</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222710,7 +222710,7 @@ GBH 1-52</label>
     <stock>14</stock>
     <details />
     <currency>TRL</currency>
-    <price1>862.4</price1>
+    <price1>819.28</price1>
     <tax>20</tax>
     <barcode>uyl260920269998371</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222719,10 +222719,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1232</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1034.88</vatIncluded>
+    <vatIncluded>983.136</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222735,7 +222735,7 @@ GBH 1-52</label>
     <stock>19</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1372</price1>
+    <price1>1303.4</price1>
     <tax>20</tax>
     <barcode>uyl260920269998372</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222744,10 +222744,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1960</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1646.4</vatIncluded>
+    <vatIncluded>1564.08</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222760,7 +222760,7 @@ GBH 1-52</label>
     <stock>15</stock>
     <details />
     <currency>TRL</currency>
-    <price1>862.4</price1>
+    <price1>819.28</price1>
     <tax>20</tax>
     <barcode>uyl260920269998373</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222769,10 +222769,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1232</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1034.88</vatIncluded>
+    <vatIncluded>983.136</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222785,7 +222785,7 @@ GBH 1-52</label>
     <stock>20</stock>
     <details />
     <currency>TRL</currency>
-    <price1>666.4</price1>
+    <price1>633.08</price1>
     <tax>20</tax>
     <barcode>uyl260920269998374</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222794,10 +222794,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>952</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>799.68</vatIncluded>
+    <vatIncluded>759.696</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222807,10 +222807,10 @@ GBH 1-52</label>
     <id>79861</id>
     <code>89490708</code>
     <label>SCHEPPACH BIÇAK TERTİBATI 40-100 mm JİG60</label>
-    <stock>44</stock>
+    <stock>43</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2156</price1>
+    <price1>2048.2</price1>
     <tax>20</tax>
     <barcode>uyl260920269998375</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222819,10 +222819,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>3080</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2587.2</vatIncluded>
+    <vatIncluded>2457.84</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222835,7 +222835,7 @@ GBH 1-52</label>
     <stock>39</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2156</price1>
+    <price1>2048.2</price1>
     <tax>20</tax>
     <barcode>uyl260920269998376</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222844,10 +222844,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>3080</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2587.2</vatIncluded>
+    <vatIncluded>2457.84</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222860,7 +222860,7 @@ GBH 1-52</label>
     <stock>5</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1568</price1>
+    <price1>1489.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998377</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222869,10 +222869,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2240</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1881.6</vatIncluded>
+    <vatIncluded>1787.52</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222894,7 +222894,7 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
@@ -222919,7 +222919,7 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
@@ -222944,7 +222944,7 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
@@ -222960,7 +222960,7 @@ GBH 1-52</label>
     <stock>58</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1960</price1>
+    <price1>1862</price1>
     <tax>20</tax>
     <barcode>uyl260920269998381</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222969,10 +222969,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2800</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2352</vatIncluded>
+    <vatIncluded>2234.4</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -222985,7 +222985,7 @@ GBH 1-52</label>
     <stock>27</stock>
     <details />
     <currency>TRL</currency>
-    <price1>980</price1>
+    <price1>931</price1>
     <tax>20</tax>
     <barcode>uyl260920269998382</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -222994,10 +222994,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1400</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1176</vatIncluded>
+    <vatIncluded>1117.2</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223010,7 +223010,7 @@ GBH 1-52</label>
     <stock>19</stock>
     <details />
     <currency>TRL</currency>
-    <price1>666.4</price1>
+    <price1>633.08</price1>
     <tax>20</tax>
     <barcode>uyl260920269998383</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223019,10 +223019,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>952</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>799.68</vatIncluded>
+    <vatIncluded>759.696</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223035,7 +223035,7 @@ GBH 1-52</label>
     <stock>78</stock>
     <details />
     <currency>TRL</currency>
-    <price1>784</price1>
+    <price1>744.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269998384</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223044,10 +223044,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1120</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>940.8</vatIncluded>
+    <vatIncluded>893.76</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223069,7 +223069,7 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
@@ -223094,7 +223094,7 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
@@ -223110,7 +223110,7 @@ GBH 1-52</label>
     <stock>13</stock>
     <details />
     <currency>TRL</currency>
-    <price1>980</price1>
+    <price1>931</price1>
     <tax>20</tax>
     <barcode>uyl260920269998387</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223119,10 +223119,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1400</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1176</vatIncluded>
+    <vatIncluded>1117.2</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223135,7 +223135,7 @@ GBH 1-52</label>
     <stock>50</stock>
     <details />
     <currency>TRL</currency>
-    <price1>313.6</price1>
+    <price1>297.92</price1>
     <tax>20</tax>
     <barcode>uyl260920269998388</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223144,10 +223144,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>448</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>376.32</vatIncluded>
+    <vatIncluded>357.504</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223160,7 +223160,7 @@ GBH 1-52</label>
     <stock>18</stock>
     <details />
     <currency>TRL</currency>
-    <price1>980</price1>
+    <price1>931</price1>
     <tax>20</tax>
     <barcode>uyl260920269998389</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223169,10 +223169,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1400</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1176</vatIncluded>
+    <vatIncluded>1117.2</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223185,7 +223185,7 @@ GBH 1-52</label>
     <stock>9</stock>
     <details />
     <currency>TRL</currency>
-    <price1>705.6</price1>
+    <price1>670.32</price1>
     <tax>20</tax>
     <barcode>uyl260920269998390</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223194,10 +223194,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1008</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>846.72</vatIncluded>
+    <vatIncluded>804.384</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223210,7 +223210,7 @@ GBH 1-52</label>
     <stock>10</stock>
     <details />
     <currency>TRL</currency>
-    <price1>705.6</price1>
+    <price1>670.32</price1>
     <tax>20</tax>
     <barcode>uyl260920269998391</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223219,10 +223219,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1008</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>846.72</vatIncluded>
+    <vatIncluded>804.384</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223235,7 +223235,7 @@ GBH 1-52</label>
     <stock>10</stock>
     <details />
     <currency>TRL</currency>
-    <price1>705.6</price1>
+    <price1>670.32</price1>
     <tax>20</tax>
     <barcode>uyl260920269998392</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223244,10 +223244,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1008</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>846.72</vatIncluded>
+    <vatIncluded>804.384</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223260,7 +223260,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>705.6</price1>
+    <price1>670.32</price1>
     <tax>20</tax>
     <barcode>uyl260920269998393</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223269,10 +223269,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1008</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>846.72</vatIncluded>
+    <vatIncluded>804.384</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223285,7 +223285,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>705.6</price1>
+    <price1>670.32</price1>
     <tax>20</tax>
     <barcode>uyl260920269998394</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223294,10 +223294,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1008</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>846.72</vatIncluded>
+    <vatIncluded>804.384</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223310,7 +223310,7 @@ GBH 1-52</label>
     <stock>9</stock>
     <details />
     <currency>TRL</currency>
-    <price1>705.6</price1>
+    <price1>670.32</price1>
     <tax>20</tax>
     <barcode>uyl260920269998395</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223319,10 +223319,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1008</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>846.72</vatIncluded>
+    <vatIncluded>804.384</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223335,7 +223335,7 @@ GBH 1-52</label>
     <stock>5</stock>
     <details />
     <currency>TRL</currency>
-    <price1>588</price1>
+    <price1>558.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998396</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223344,10 +223344,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>840</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>705.6</vatIncluded>
+    <vatIncluded>670.32</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223360,7 +223360,7 @@ GBH 1-52</label>
     <stock>5</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2156</price1>
+    <price1>2048.2</price1>
     <tax>20</tax>
     <barcode>uyl260920269998397</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223369,10 +223369,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>3080</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2587.2</vatIncluded>
+    <vatIncluded>2457.84</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223385,7 +223385,7 @@ GBH 1-52</label>
     <stock>5</stock>
     <details />
     <currency>TRL</currency>
-    <price1>705.6</price1>
+    <price1>670.32</price1>
     <tax>20</tax>
     <barcode>uyl260920269998398</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223394,10 +223394,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1008</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>846.72</vatIncluded>
+    <vatIncluded>804.384</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223410,7 +223410,7 @@ GBH 1-52</label>
     <stock>5</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1372</price1>
+    <price1>1303.4</price1>
     <tax>20</tax>
     <barcode>uyl260920269998399</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223419,10 +223419,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1960</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1646.4</vatIncluded>
+    <vatIncluded>1564.08</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223435,7 +223435,7 @@ GBH 1-52</label>
     <stock>5</stock>
     <details />
     <currency>TRL</currency>
-    <price1>509.6</price1>
+    <price1>484.12</price1>
     <tax>20</tax>
     <barcode>uyl260920269998400</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223444,10 +223444,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>728</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>611.52</vatIncluded>
+    <vatIncluded>580.944</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223460,7 +223460,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>196</price1>
+    <price1>186.2</price1>
     <tax>20</tax>
     <barcode>uyl260920269998401</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223469,10 +223469,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>280</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>235.2</vatIncluded>
+    <vatIncluded>223.44</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223485,7 +223485,7 @@ GBH 1-52</label>
     <stock>2</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1764</price1>
+    <price1>1675.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269998402</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223494,10 +223494,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2520</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2116.8</vatIncluded>
+    <vatIncluded>2010.96</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223510,7 +223510,7 @@ GBH 1-52</label>
     <stock>4</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1372</price1>
+    <price1>1303.4</price1>
     <tax>20</tax>
     <barcode>uyl260920269998403</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223519,10 +223519,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1960</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1646.4</vatIncluded>
+    <vatIncluded>1564.08</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223544,7 +223544,7 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
@@ -223560,7 +223560,7 @@ GBH 1-52</label>
     <stock>12</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1568</price1>
+    <price1>1489.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998405</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223569,10 +223569,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2240</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1881.6</vatIncluded>
+    <vatIncluded>1787.52</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223585,7 +223585,7 @@ GBH 1-52</label>
     <stock>10</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2940</price1>
+    <price1>2793</price1>
     <tax>20</tax>
     <barcode>uyl260920269998406</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223594,10 +223594,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>4200</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>3528</vatIncluded>
+    <vatIncluded>3351.6</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223610,7 +223610,7 @@ GBH 1-52</label>
     <stock>160</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1764</price1>
+    <price1>1675.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269998407</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223619,10 +223619,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2520</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2116.8</vatIncluded>
+    <vatIncluded>2010.96</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223635,7 +223635,7 @@ GBH 1-52</label>
     <stock>69</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2940</price1>
+    <price1>2793</price1>
     <tax>20</tax>
     <barcode>uyl260920269998408</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223644,10 +223644,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>4200</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>3528</vatIncluded>
+    <vatIncluded>3351.6</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223660,7 +223660,7 @@ GBH 1-52</label>
     <stock>40</stock>
     <details />
     <currency>TRL</currency>
-    <price1>4508</price1>
+    <price1>4282.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998409</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223669,10 +223669,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>6440</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>5409.6</vatIncluded>
+    <vatIncluded>5139.12</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223685,7 +223685,7 @@ GBH 1-52</label>
     <stock>30</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2704.8</price1>
+    <price1>2569.56</price1>
     <tax>20</tax>
     <barcode>uyl260920269998410</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223694,10 +223694,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>3864</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>3245.76</vatIncluded>
+    <vatIncluded>3083.472</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223710,7 +223710,7 @@ GBH 1-52</label>
     <stock>20</stock>
     <details />
     <currency>TRL</currency>
-    <price1>784</price1>
+    <price1>744.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269998411</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223719,10 +223719,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1120</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>940.8</vatIncluded>
+    <vatIncluded>893.76</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223735,7 +223735,7 @@ GBH 1-52</label>
     <stock>5</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1450.4</price1>
+    <price1>1377.88</price1>
     <tax>20</tax>
     <barcode>uyl260920269998412</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223744,10 +223744,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2072</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1740.48</vatIncluded>
+    <vatIncluded>1653.456</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223760,7 +223760,7 @@ GBH 1-52</label>
     <stock>30</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1450.4</price1>
+    <price1>1377.88</price1>
     <tax>20</tax>
     <barcode>uyl260920269998413</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223769,10 +223769,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2072</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1740.48</vatIncluded>
+    <vatIncluded>1653.456</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223785,7 +223785,7 @@ GBH 1-52</label>
     <stock>15</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1293.6</price1>
+    <price1>1228.92</price1>
     <tax>20</tax>
     <barcode>uyl260920269998414</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223794,10 +223794,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1848</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1552.32</vatIncluded>
+    <vatIncluded>1474.704</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223810,7 +223810,7 @@ GBH 1-52</label>
     <stock>20</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1646.4</price1>
+    <price1>1564.08</price1>
     <tax>20</tax>
     <barcode>uyl260920269998415</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223819,10 +223819,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2352</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1975.68</vatIncluded>
+    <vatIncluded>1876.896</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223835,7 +223835,7 @@ GBH 1-52</label>
     <stock>13</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1960</price1>
+    <price1>1862</price1>
     <tax>20</tax>
     <barcode>uyl260920269998416</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223844,10 +223844,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2800</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2352</vatIncluded>
+    <vatIncluded>2234.4</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223860,7 +223860,7 @@ GBH 1-52</label>
     <stock>15</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1646.4</price1>
+    <price1>1564.08</price1>
     <tax>20</tax>
     <barcode>uyl260920269998417</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223869,10 +223869,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2352</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1975.68</vatIncluded>
+    <vatIncluded>1876.896</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223885,7 +223885,7 @@ GBH 1-52</label>
     <stock>15</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2156</price1>
+    <price1>2048.2</price1>
     <tax>20</tax>
     <barcode>uyl260920269998418</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223894,10 +223894,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>3080</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2587.2</vatIncluded>
+    <vatIncluded>2457.84</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223910,7 +223910,7 @@ GBH 1-52</label>
     <stock>5</stock>
     <details />
     <currency>TRL</currency>
-    <price1>901.6</price1>
+    <price1>856.52</price1>
     <tax>20</tax>
     <barcode>uyl260920269998419</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223919,10 +223919,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1288</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1081.92</vatIncluded>
+    <vatIncluded>1027.824</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223935,7 +223935,7 @@ GBH 1-52</label>
     <stock>5</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1058.4</price1>
+    <price1>1005.48</price1>
     <tax>20</tax>
     <barcode>uyl260920269998420</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223944,10 +223944,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1512</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1270.08</vatIncluded>
+    <vatIncluded>1206.576</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223960,7 +223960,7 @@ GBH 1-52</label>
     <stock>27</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1372</price1>
+    <price1>1303.4</price1>
     <tax>20</tax>
     <barcode>uyl260920269998421</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223969,10 +223969,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1960</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1646.4</vatIncluded>
+    <vatIncluded>1564.08</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -223985,7 +223985,7 @@ GBH 1-52</label>
     <stock>140</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1568</price1>
+    <price1>1489.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998422</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -223994,10 +223994,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2240</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1881.6</vatIncluded>
+    <vatIncluded>1787.52</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224010,7 +224010,7 @@ GBH 1-52</label>
     <stock>60</stock>
     <details />
     <currency>TRL</currency>
-    <price1>3096.8</price1>
+    <price1>2941.96</price1>
     <tax>20</tax>
     <barcode>uyl260920269998423</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224019,10 +224019,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>4424</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>3716.16</vatIncluded>
+    <vatIncluded>3530.352</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224035,7 +224035,7 @@ GBH 1-52</label>
     <stock>9</stock>
     <details />
     <currency>TRL</currency>
-    <price1>4900</price1>
+    <price1>4655</price1>
     <tax>20</tax>
     <barcode>uyl260920269998424</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224044,10 +224044,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>7000</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>5880</vatIncluded>
+    <vatIncluded>5586</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224060,7 +224060,7 @@ GBH 1-52</label>
     <stock>10</stock>
     <details />
     <currency>TRL</currency>
-    <price1>4900</price1>
+    <price1>4655</price1>
     <tax>20</tax>
     <barcode>uyl260920269998425</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224069,10 +224069,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>7000</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>5880</vatIncluded>
+    <vatIncluded>5586</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224085,7 +224085,7 @@ GBH 1-52</label>
     <stock>9</stock>
     <details />
     <currency>TRL</currency>
-    <price1>7056</price1>
+    <price1>6703.2</price1>
     <tax>20</tax>
     <barcode>uyl260920269998426</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224094,10 +224094,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>10080</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>8467.2</vatIncluded>
+    <vatIncluded>8043.84</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224110,7 +224110,7 @@ GBH 1-52</label>
     <stock>10</stock>
     <details />
     <currency>TRL</currency>
-    <price1>3332</price1>
+    <price1>3165.4</price1>
     <tax>20</tax>
     <barcode>uyl260920269998427</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224119,10 +224119,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>4760</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>3998.4</vatIncluded>
+    <vatIncluded>3798.48</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224135,7 +224135,7 @@ GBH 1-52</label>
     <stock>8</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1097.6</price1>
+    <price1>1042.72</price1>
     <tax>20</tax>
     <barcode>uyl260920269998428</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224144,10 +224144,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1568</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1317.12</vatIncluded>
+    <vatIncluded>1251.264</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224160,7 +224160,7 @@ GBH 1-52</label>
     <stock>20</stock>
     <details />
     <currency>TRL</currency>
-    <price1>509.6</price1>
+    <price1>484.12</price1>
     <tax>20</tax>
     <barcode>uyl260920269998429</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224169,10 +224169,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>728</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>611.52</vatIncluded>
+    <vatIncluded>580.944</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224185,7 +224185,7 @@ GBH 1-52</label>
     <stock>39</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1960</price1>
+    <price1>1862</price1>
     <tax>20</tax>
     <barcode>uyl260920269998430</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224194,10 +224194,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2800</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2352</vatIncluded>
+    <vatIncluded>2234.4</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224210,7 +224210,7 @@ GBH 1-52</label>
     <stock>11</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1293.6</price1>
+    <price1>1228.92</price1>
     <tax>20</tax>
     <barcode>uyl260920269998431</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224219,10 +224219,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1848</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1552.32</vatIncluded>
+    <vatIncluded>1474.704</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224235,7 +224235,7 @@ GBH 1-52</label>
     <stock>10</stock>
     <details />
     <currency>TRL</currency>
-    <price1>588</price1>
+    <price1>558.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998432</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224244,10 +224244,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>840</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>705.6</vatIncluded>
+    <vatIncluded>670.32</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224260,7 +224260,7 @@ GBH 1-52</label>
     <stock>29</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1372</price1>
+    <price1>1303.4</price1>
     <tax>20</tax>
     <barcode>uyl260920269998433</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224269,10 +224269,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1960</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1646.4</vatIncluded>
+    <vatIncluded>1564.08</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224285,7 +224285,7 @@ GBH 1-52</label>
     <stock>27</stock>
     <details />
     <currency>TRL</currency>
-    <price1>705.6</price1>
+    <price1>670.32</price1>
     <tax>20</tax>
     <barcode>uyl260920269998434</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224294,10 +224294,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1008</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>846.72</vatIncluded>
+    <vatIncluded>804.384</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224310,7 +224310,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>705.6</price1>
+    <price1>670.32</price1>
     <tax>20</tax>
     <barcode>uyl260920269998435</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224319,10 +224319,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1008</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>846.72</vatIncluded>
+    <vatIncluded>804.384</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224335,7 +224335,7 @@ GBH 1-52</label>
     <stock>5</stock>
     <details />
     <currency>TRL</currency>
-    <price1>705.6</price1>
+    <price1>670.32</price1>
     <tax>20</tax>
     <barcode>uyl260920269998436</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224344,10 +224344,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1008</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>846.72</vatIncluded>
+    <vatIncluded>804.384</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224360,7 +224360,7 @@ GBH 1-52</label>
     <stock>5</stock>
     <details />
     <currency>TRL</currency>
-    <price1>744.8</price1>
+    <price1>707.56</price1>
     <tax>20</tax>
     <barcode>uyl260920269998437</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224369,10 +224369,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1064</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>893.76</vatIncluded>
+    <vatIncluded>849.072</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224385,7 +224385,7 @@ GBH 1-52</label>
     <stock>5</stock>
     <details />
     <currency>TRL</currency>
-    <price1>744.8</price1>
+    <price1>707.56</price1>
     <tax>20</tax>
     <barcode>uyl260920269998438</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224394,10 +224394,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1064</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>893.76</vatIncluded>
+    <vatIncluded>849.072</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224410,7 +224410,7 @@ GBH 1-52</label>
     <stock>13</stock>
     <details />
     <currency>TRL</currency>
-    <price1>744.8</price1>
+    <price1>707.56</price1>
     <tax>20</tax>
     <barcode>uyl260920269998439</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224419,10 +224419,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1064</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>893.76</vatIncluded>
+    <vatIncluded>849.072</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224435,7 +224435,7 @@ GBH 1-52</label>
     <stock>10</stock>
     <details />
     <currency>TRL</currency>
-    <price1>744.8</price1>
+    <price1>707.56</price1>
     <tax>20</tax>
     <barcode>uyl260920269998440</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224444,10 +224444,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1064</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>893.76</vatIncluded>
+    <vatIncluded>849.072</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224460,7 +224460,7 @@ GBH 1-52</label>
     <stock>10</stock>
     <details />
     <currency>TRL</currency>
-    <price1>744.8</price1>
+    <price1>707.56</price1>
     <tax>20</tax>
     <barcode>uyl260920269998441</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224469,10 +224469,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1064</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>893.76</vatIncluded>
+    <vatIncluded>849.072</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224485,7 +224485,7 @@ GBH 1-52</label>
     <stock>20</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2626.4</price1>
+    <price1>2495.08</price1>
     <tax>20</tax>
     <barcode>uyl260920269998442</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224494,10 +224494,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>3752</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>3151.68</vatIncluded>
+    <vatIncluded>2994.096</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224510,7 +224510,7 @@ GBH 1-52</label>
     <stock>10</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1293.6</price1>
+    <price1>1228.92</price1>
     <tax>20</tax>
     <barcode>uyl260920269998443</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224519,10 +224519,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1848</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1552.32</vatIncluded>
+    <vatIncluded>1474.704</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224535,7 +224535,7 @@ GBH 1-52</label>
     <stock>15</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1803.2</price1>
+    <price1>1713.04</price1>
     <tax>20</tax>
     <barcode>uyl260920269998444</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224544,10 +224544,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2576</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2163.84</vatIncluded>
+    <vatIncluded>2055.648</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224560,7 +224560,7 @@ GBH 1-52</label>
     <stock>12</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2704.8</price1>
+    <price1>2569.56</price1>
     <tax>20</tax>
     <barcode>uyl260920269998445</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224569,10 +224569,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>3864</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>3245.76</vatIncluded>
+    <vatIncluded>3083.472</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224585,7 +224585,7 @@ GBH 1-52</label>
     <stock>20</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1960</price1>
+    <price1>1862</price1>
     <tax>20</tax>
     <barcode>uyl260920269998446</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224594,10 +224594,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2800</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2352</vatIncluded>
+    <vatIncluded>2234.4</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224610,7 +224610,7 @@ GBH 1-52</label>
     <stock>20</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1646.4</price1>
+    <price1>1564.08</price1>
     <tax>20</tax>
     <barcode>uyl260920269998447</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224619,10 +224619,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2352</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1975.68</vatIncluded>
+    <vatIncluded>1876.896</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224635,7 +224635,7 @@ GBH 1-52</label>
     <stock>14</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2195.2</price1>
+    <price1>2085.44</price1>
     <tax>20</tax>
     <barcode>uyl260920269998448</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224644,10 +224644,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>3136</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2634.24</vatIncluded>
+    <vatIncluded>2502.528</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224669,7 +224669,7 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
@@ -224685,7 +224685,7 @@ GBH 1-52</label>
     <stock>15</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2744</price1>
+    <price1>2606.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269998450</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224694,10 +224694,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>3920</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>3292.8</vatIncluded>
+    <vatIncluded>3128.16</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224710,7 +224710,7 @@ GBH 1-52</label>
     <stock>20</stock>
     <details />
     <currency>TRL</currency>
-    <price1>4116</price1>
+    <price1>3910.2</price1>
     <tax>20</tax>
     <barcode>uyl260920269998451</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224719,10 +224719,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>5880</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>4939.2</vatIncluded>
+    <vatIncluded>4692.24</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224735,7 +224735,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>3528</price1>
+    <price1>3351.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998452</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224744,10 +224744,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>5040</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>4233.6</vatIncluded>
+    <vatIncluded>4021.92</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224760,7 +224760,7 @@ GBH 1-52</label>
     <stock>1</stock>
     <details />
     <currency>TRL</currency>
-    <price1>3528</price1>
+    <price1>3351.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998453</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224769,10 +224769,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>5040</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>4233.6</vatIncluded>
+    <vatIncluded>4021.92</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224785,7 +224785,7 @@ GBH 1-52</label>
     <stock>10</stock>
     <details />
     <currency>TRL</currency>
-    <price1>980</price1>
+    <price1>931</price1>
     <tax>20</tax>
     <barcode>uyl260920269998454</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224794,10 +224794,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1400</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1176</vatIncluded>
+    <vatIncluded>1117.2</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -224835,7 +224835,7 @@ GBH 1-52</label>
     <stock>5</stock>
     <details />
     <currency>TRL</currency>
-    <price1>784</price1>
+    <price1>744.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269998456</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -224844,10 +224844,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1120</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>940.8</vatIncluded>
+    <vatIncluded>893.76</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -228235,7 +228235,7 @@ GBH 1-52</label>
     <stock>100</stock>
     <details />
     <currency>TRL</currency>
-    <price1>980</price1>
+    <price1>931</price1>
     <tax>20</tax>
     <barcode>uyl260920269998590</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -228244,10 +228244,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1400</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1176</vatIncluded>
+    <vatIncluded>1117.2</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -228260,7 +228260,7 @@ GBH 1-52</label>
     <stock>101</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1097.6</price1>
+    <price1>1042.72</price1>
     <tax>20</tax>
     <barcode>uyl260920269998591</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -228269,10 +228269,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1568</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1317.12</vatIncluded>
+    <vatIncluded>1251.264</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -228335,7 +228335,7 @@ GBH 1-52</label>
     <stock>38</stock>
     <details />
     <currency>TRL</currency>
-    <price1>940.8</price1>
+    <price1>893.76</price1>
     <tax>20</tax>
     <barcode>uyl260920269998594</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -228344,10 +228344,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1344</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1128.96</vatIncluded>
+    <vatIncluded>1072.512</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -228360,7 +228360,7 @@ GBH 1-52</label>
     <stock>40</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1215.2</price1>
+    <price1>1154.44</price1>
     <tax>20</tax>
     <barcode>uyl260920269998595</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -228369,10 +228369,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1736</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1458.24</vatIncluded>
+    <vatIncluded>1385.328</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -228385,7 +228385,7 @@ GBH 1-52</label>
     <stock>38</stock>
     <details />
     <currency>TRL</currency>
-    <price1>901.6</price1>
+    <price1>856.52</price1>
     <tax>20</tax>
     <barcode>uyl260920269998596</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -228394,10 +228394,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1288</listPrice>
-    <discount>30</discount>
+    <discount>33.5</discount>
     <cashDiscount>10</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1081.92</vatIncluded>
+    <vatIncluded>1027.824</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -229620,8 +229620,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>700</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>770</vatIncluded>
     <picture1 />
     <picture2 />
@@ -229895,8 +229895,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -230160,7 +230160,7 @@ GBH 1-52</label>
     <stock>158</stock>
     <details />
     <currency>TRL</currency>
-    <price1>728</price1>
+    <price1>691.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998664</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -230169,10 +230169,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1040</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>873.6</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>829.92</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -230685,7 +230685,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>425.901</price1>
+    <price1>404.60595</price1>
     <tax>20</tax>
     <barcode>uyl260920269998685</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -230694,10 +230694,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>608.43</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>511.0812</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>485.52714</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -230719,9 +230719,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -230735,7 +230735,7 @@ GBH 1-52</label>
     <stock>20</stock>
     <details>&lt;h3&gt;SCHEPPACH (EXC815) EKSKAVATÖR KOVASI 70 CM&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;-&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;-&lt;/p&gt;</details>
     <currency>TRL</currency>
-    <price1>20608</price1>
+    <price1>13704.32</price1>
     <tax>20</tax>
     <barcode>uyl260920269998687</barcode>
     <brand>SCHEPPACH</brand>
@@ -230744,10 +230744,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>20608</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>24729.6</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>16445.184</vatIncluded>
     <picture1>https://b2b.ankaracivata.com.tr/api/files/urun-detay/resimler/4a43d6ff-38ef-48de-abc1-dedb639e6097.jpeg</picture1>
     <picture2 />
     <picture3 />
@@ -230760,7 +230760,7 @@ GBH 1-52</label>
     <stock>40</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1540</price1>
+    <price1>1463</price1>
     <tax>20</tax>
     <barcode>uyl260920269998688</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -230769,10 +230769,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2200</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1848</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>1755.6</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -230794,9 +230794,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -230819,9 +230819,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -230844,9 +230844,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -231035,7 +231035,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1356.6</price1>
+    <price1>1288.77</price1>
     <tax>20</tax>
     <barcode>uyl260920269998698</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -231044,10 +231044,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1938</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1627.92</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>1546.524</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -231070,8 +231070,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>1020</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>1224</vatIncluded>
     <picture1 />
     <picture2 />
@@ -231370,8 +231370,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -231385,7 +231385,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>546</price1>
+    <price1>518.7</price1>
     <tax>20</tax>
     <barcode>uyl260920269998712</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -231394,10 +231394,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>780</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>655.2</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>622.44</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -231494,9 +231494,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -231507,10 +231507,10 @@ GBH 1-52</label>
     <id>80441</id>
     <code>89490709</code>
     <label>SCHEPPACH JİG120 BIÇAK TUTUCU</label>
-    <stock>74</stock>
+    <stock>73</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2184</price1>
+    <price1>2074.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269998716</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -231519,10 +231519,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>3120</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>2620.8</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>2489.76</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -231670,8 +231670,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>260</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>312</vatIncluded>
     <picture1 />
     <picture2 />
@@ -231735,7 +231735,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details>&lt;h3&gt;SCHEPPACH AZE430 ELEKTRİKLİ PALALI TESTERE&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;-&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;-&lt;/p&gt;</details>
     <currency>TRL</currency>
-    <price1>14728</price1>
+    <price1>9794.12</price1>
     <tax>20</tax>
     <barcode>uyl260920269998725</barcode>
     <brand>SCHEPPACH</brand>
@@ -231744,10 +231744,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>14728</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>17673.6</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>11752.944</vatIncluded>
     <picture1>https://b2b.ankaracivata.com.tr/api/files/urun-detay/resimler/e7459f81-beda-4678-84b2-c3b3a76c746b.jpeg</picture1>
     <picture2 />
     <picture3 />
@@ -231760,7 +231760,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>921.284</price1>
+    <price1>875.2198</price1>
     <tax>20</tax>
     <barcode>uyl260920269998726</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -231769,10 +231769,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1316.12</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1105.5408</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>1050.26376</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -231885,7 +231885,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>482.3</price1>
+    <price1>458.185</price1>
     <tax>20</tax>
     <barcode>uyl260920269998731</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -231894,10 +231894,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>689</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>578.76</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>549.822</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -232044,9 +232044,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -232120,8 +232120,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -232135,7 +232135,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>133.56</price1>
+    <price1>126.882</price1>
     <tax>20</tax>
     <barcode>uyl260920269998741</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -232144,10 +232144,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>190.8</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>160.272</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>152.2584</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -232160,7 +232160,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>259.7</price1>
+    <price1>246.715</price1>
     <tax>20</tax>
     <barcode>uyl260920269998742</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -232169,10 +232169,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>371</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>311.64</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>296.058</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -232210,7 +232210,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>5008.5</price1>
+    <price1>4758.075</price1>
     <tax>20</tax>
     <barcode>uyl260920269998744</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -232219,10 +232219,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>7155</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>6010.2</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>5709.69</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -232270,8 +232270,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -232360,7 +232360,7 @@ GBH 1-52</label>
     <stock>519</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1706.6</price1>
+    <price1>1621.27</price1>
     <tax>20</tax>
     <barcode>uyl260920269998749</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -232369,10 +232369,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2438</listPrice>
-    <discount>30</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>2047.92</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>1945.524</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -232395,8 +232395,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>2120</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>2544</vatIncluded>
     <picture1 />
     <picture2 />
@@ -232920,8 +232920,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>848</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>1017.6</vatIncluded>
     <picture1 />
     <picture2 />
@@ -232945,8 +232945,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>1325</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>1590</vatIncluded>
     <picture1 />
     <picture2 />
@@ -233010,7 +233010,7 @@ GBH 1-52</label>
     <stock>71</stock>
     <details>&lt;h3&gt;SCHEPPACH HWW1400 TEMİZ SU POMPASI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;-&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;-&lt;/p&gt;</details>
     <currency>TRL</currency>
-    <price1>14168</price1>
+    <price1>9421.72</price1>
     <tax>20</tax>
     <barcode>uyl260920269998775</barcode>
     <brand>SCHEPPACH</brand>
@@ -233019,10 +233019,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>14168</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>17001.6</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>11306.064</vatIncluded>
     <picture1>https://b2b.ankaracivata.com.tr/api/files/urun-detay/resimler/8cbb3eaf-cc2f-4421-868f-4bb70153b248.jpeg</picture1>
     <picture2 />
     <picture3 />
@@ -233045,8 +233045,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -233170,8 +233170,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -233744,9 +233744,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -233860,7 +233860,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>6360</price1>
+    <price1>4229.4</price1>
     <tax>10</tax>
     <barcode>uyl260920269998808</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -233869,10 +233869,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>6360</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>6996</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>4652.34</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -234110,7 +234110,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1147.45</price1>
+    <price1>763.05425</price1>
     <tax>20</tax>
     <barcode>uyl260920269998816</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -234119,10 +234119,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1147.45</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1376.94</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>915.6651</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -234260,7 +234260,7 @@ GBH 1-52</label>
     <stock>547</stock>
     <details>&lt;h3&gt;SCHEPPACH HS254 MASA TİPİ TESTERE&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;-&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;-&lt;/p&gt;</details>
     <currency>TRL</currency>
-    <price1>18872</price1>
+    <price1>12549.88</price1>
     <tax>20</tax>
     <barcode>uyl260920269998822</barcode>
     <brand>SCHEPPACH</brand>
@@ -234269,10 +234269,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>18872</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>22646.4</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>15059.856</vatIncluded>
     <picture1>https://b2b.ankaracivata.com.tr/api/files/urun-detay/resimler/cfbb4ad5-dcd7-48c9-9fbc-4cf525c363c6.jpeg</picture1>
     <picture2 />
     <picture3 />
@@ -234320,8 +234320,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -234345,8 +234345,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -234370,8 +234370,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>1192.5</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>1431</vatIncluded>
     <picture1 />
     <picture2 />
@@ -234395,8 +234395,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>2120</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>2332</vatIncluded>
     <picture1 />
     <picture2 />
@@ -234695,8 +234695,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>1141.25</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>1369.5</vatIncluded>
     <picture1 />
     <picture2 />
@@ -234710,7 +234710,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2200</price1>
+    <price1>1463</price1>
     <tax>20</tax>
     <barcode>uyl260920269998840</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -234719,10 +234719,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2200</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>2640</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>1755.6</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -234985,7 +234985,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2090</price1>
+    <price1>1389.85</price1>
     <tax>20</tax>
     <barcode>uyl260920269998849</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -234994,10 +234994,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2090</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>2508</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>1667.82</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -235510,7 +235510,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2240</price1>
+    <price1>1489.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998870</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -235519,10 +235519,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2240</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>2688</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>1787.52</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -235535,7 +235535,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>728</price1>
+    <price1>484.12</price1>
     <tax>20</tax>
     <barcode>uyl260920269999467</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -235544,10 +235544,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>728</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>873.6</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>580.944</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -235560,7 +235560,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1540</price1>
+    <price1>1024.1</price1>
     <tax>20</tax>
     <barcode>uyl260920269999468</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -235569,10 +235569,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1540</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1848</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>1228.92</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -235644,9 +235644,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -235710,7 +235710,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1120</price1>
+    <price1>744.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269998876</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -235719,10 +235719,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1120</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1344</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>893.76</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -235760,7 +235760,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>840</price1>
+    <price1>558.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998878</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -235769,10 +235769,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>840</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1008</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>670.32</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -235810,7 +235810,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>980</price1>
+    <price1>651.7</price1>
     <tax>20</tax>
     <barcode>uyl260920269998880</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -235819,10 +235819,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>980</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1176</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>782.04</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -235869,9 +235869,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -235885,7 +235885,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1120</price1>
+    <price1>744.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269998883</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -235894,10 +235894,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1120</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1344</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>893.76</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -236035,7 +236035,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>896</price1>
+    <price1>595.84</price1>
     <tax>20</tax>
     <barcode>uyl260920269998889</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -236044,10 +236044,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>896</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1075.2</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>715.008</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -236144,9 +236144,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -236285,7 +236285,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>5040</price1>
+    <price1>3351.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269998899</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -236294,10 +236294,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>5040</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>6048</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>4021.92</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -236310,7 +236310,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1120</price1>
+    <price1>744.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269998900</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -236319,10 +236319,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1120</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1344</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>893.76</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -236344,9 +236344,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -236385,7 +236385,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2688</price1>
+    <price1>1787.52</price1>
     <tax>20</tax>
     <barcode>uyl260920269998903</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -236394,10 +236394,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>2688</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>3225.6</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>2145.024</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -236494,9 +236494,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -236519,9 +236519,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -236544,9 +236544,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -236619,9 +236619,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -236785,7 +236785,7 @@ GBH 1-52</label>
     <stock>3</stock>
     <details />
     <currency>TRL</currency>
-    <price1>35392</price1>
+    <price1>23535.68</price1>
     <tax>20</tax>
     <barcode>uyl260920269999469</barcode>
     <brand>SCHEPPACH</brand>
@@ -236794,10 +236794,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>35392</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>42470.4</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>28242.816</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -236835,7 +236835,7 @@ GBH 1-52</label>
     <stock>10</stock>
     <details />
     <currency>TRL</currency>
-    <price1>22344</price1>
+    <price1>14858.76</price1>
     <tax>20</tax>
     <barcode>uyl260920269999092</barcode>
     <brand>SCHEPPACH</brand>
@@ -236844,10 +236844,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>22344</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>26812.8</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>17830.512</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -236860,7 +236860,7 @@ GBH 1-52</label>
     <stock>12</stock>
     <details />
     <currency>TRL</currency>
-    <price1>27944</price1>
+    <price1>18582.76</price1>
     <tax>20</tax>
     <barcode>uyl260920269999093</barcode>
     <brand>SCHEPPACH</brand>
@@ -236869,10 +236869,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>27944</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>33532.8</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>22299.312</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -236885,7 +236885,7 @@ GBH 1-52</label>
     <stock>19</stock>
     <details />
     <currency>TRL</currency>
-    <price1>98000</price1>
+    <price1>65170</price1>
     <tax>20</tax>
     <barcode>uyl260920269999094</barcode>
     <brand>SCHEPPACH</brand>
@@ -236894,10 +236894,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>98000</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>117600</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>78204</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -236910,7 +236910,7 @@ GBH 1-52</label>
     <stock>4</stock>
     <details />
     <currency>TRL</currency>
-    <price1>20664</price1>
+    <price1>13741.56</price1>
     <tax>20</tax>
     <barcode>uyl260920269999095</barcode>
     <brand>SCHEPPACH</brand>
@@ -236919,10 +236919,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>20664</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>24796.8</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>16489.872</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -236935,7 +236935,7 @@ GBH 1-52</label>
     <stock>15</stock>
     <details />
     <currency>TRL</currency>
-    <price1>18984</price1>
+    <price1>12624.36</price1>
     <tax>20</tax>
     <barcode>uyl260920269999096</barcode>
     <brand>SCHEPPACH</brand>
@@ -236944,10 +236944,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>18984</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>22780.8</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>15149.232</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -236985,7 +236985,7 @@ GBH 1-52</label>
     <stock>2</stock>
     <details />
     <currency>TRL</currency>
-    <price1>742000</price1>
+    <price1>493430</price1>
     <tax>20</tax>
     <barcode>uyl260920269999470</barcode>
     <brand>SCHEPPACH</brand>
@@ -236994,10 +236994,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>742000</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>890400</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>592116</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -237019,9 +237019,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -237035,7 +237035,7 @@ GBH 1-52</label>
     <stock>83</stock>
     <details />
     <currency>TRL</currency>
-    <price1>19600</price1>
+    <price1>13034</price1>
     <tax>20</tax>
     <barcode>uyl260920269999472</barcode>
     <brand>SCHEPPACH</brand>
@@ -237044,10 +237044,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>19600</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>23520</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>15640.8</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -237060,7 +237060,7 @@ GBH 1-52</label>
     <stock>234</stock>
     <details />
     <currency>TRL</currency>
-    <price1>11704</price1>
+    <price1>7783.16</price1>
     <tax>20</tax>
     <barcode>uyl260920269999473</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -237069,10 +237069,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>11704</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>14044.8</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>9339.792</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -237360,7 +237360,7 @@ GBH 1-52</label>
     <stock>27</stock>
     <details />
     <currency>TRL</currency>
-    <price1>671944</price1>
+    <price1>446842.76</price1>
     <tax>10</tax>
     <barcode>uyl260920269999487</barcode>
     <brand>SCHEPPACH</brand>
@@ -237369,10 +237369,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>671944</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>739138.4</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>491527.036</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -237394,9 +237394,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -237420,8 +237420,8 @@ GBH 1-52</label>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
     <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -237435,7 +237435,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>7000</price1>
+    <price1>4655</price1>
     <tax>20</tax>
     <barcode>uyl260920269999509</barcode>
     <brand>SCHEPPACH</brand>
@@ -237444,10 +237444,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>7000</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>8400</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>5586</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -237460,7 +237460,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>7952</price1>
+    <price1>5288.08</price1>
     <tax>20</tax>
     <barcode>uyl260920269999510</barcode>
     <brand>SCHEPPACH</brand>
@@ -237469,10 +237469,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>7952</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>9542.4</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>6345.696</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -237485,7 +237485,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>17640</price1>
+    <price1>11730.6</price1>
     <tax>20</tax>
     <barcode>uyl260920269999490</barcode>
     <brand>SCHEPPACH</brand>
@@ -237494,10 +237494,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>17640</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>21168</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>14076.72</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -237510,7 +237510,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1120</price1>
+    <price1>744.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269999491</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -237519,10 +237519,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1120</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1344</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>893.76</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -237710,7 +237710,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>23800</price1>
+    <price1>15827</price1>
     <tax>20</tax>
     <barcode>uyl260920269999503</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -237719,10 +237719,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>23800</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>28560</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>18992.4</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -237810,7 +237810,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1680</price1>
+    <price1>1117.2</price1>
     <tax>20</tax>
     <barcode>uyl260920269999507</barcode>
     <brand>SCHEPPACH</brand>
@@ -237819,10 +237819,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1680</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>2016</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>1340.64</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238285,7 +238285,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1344</price1>
+    <price1>893.76</price1>
     <tax>20</tax>
     <barcode>uyl260920269999531</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -238294,10 +238294,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1344</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1612.8</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>1072.512</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238610,7 +238610,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>15344</price1>
+    <price1>10203.76</price1>
     <tax>20</tax>
     <barcode>uyl260920269999545</barcode>
     <brand>SCHEPPACH</brand>
@@ -238619,10 +238619,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>15344</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>18412.8</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>12244.512</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238635,7 +238635,7 @@ GBH 1-52</label>
     <stock>19</stock>
     <details />
     <currency>TRL</currency>
-    <price1>12600</price1>
+    <price1>8379</price1>
     <tax>20</tax>
     <barcode>uyl260920269999546</barcode>
     <brand>SCHEPPACH</brand>
@@ -238644,10 +238644,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>12600</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>15120</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>10054.8</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238660,7 +238660,7 @@ GBH 1-52</label>
     <stock>45</stock>
     <details />
     <currency>TRL</currency>
-    <price1>3248</price1>
+    <price1>2159.92</price1>
     <tax>20</tax>
     <barcode>uyl260920269999547</barcode>
     <brand>SCHEPPACH</brand>
@@ -238669,10 +238669,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>3248</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>3897.6</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>2591.904</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238685,7 +238685,7 @@ GBH 1-52</label>
     <stock>97</stock>
     <details />
     <currency>TRL</currency>
-    <price1>5824</price1>
+    <price1>3872.96</price1>
     <tax>20</tax>
     <barcode>uyl260920269999548</barcode>
     <brand>SCHEPPACH</brand>
@@ -238694,10 +238694,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>5824</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>6988.8</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>4647.552</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238710,7 +238710,7 @@ GBH 1-52</label>
     <stock>755</stock>
     <details />
     <currency>TRL</currency>
-    <price1>7616</price1>
+    <price1>5064.64</price1>
     <tax>20</tax>
     <barcode>uyl260920269999549</barcode>
     <brand>SCHEPPACH</brand>
@@ -238719,10 +238719,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>7616</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>9139.2</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>6077.568</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238735,7 +238735,7 @@ GBH 1-52</label>
     <stock>485</stock>
     <details />
     <currency>TRL</currency>
-    <price1>9744</price1>
+    <price1>6479.76</price1>
     <tax>20</tax>
     <barcode>uyl260920269999550</barcode>
     <brand>SCHEPPACH</brand>
@@ -238744,10 +238744,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>9744</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>11692.8</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>7775.712</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238760,7 +238760,7 @@ GBH 1-52</label>
     <stock>95</stock>
     <details />
     <currency>TRL</currency>
-    <price1>4144</price1>
+    <price1>2755.76</price1>
     <tax>20</tax>
     <barcode>uyl260920269999551</barcode>
     <brand>SCHEPPACH</brand>
@@ -238769,10 +238769,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>4144</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>4972.8</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>3306.912</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238785,7 +238785,7 @@ GBH 1-52</label>
     <stock>94</stock>
     <details />
     <currency>TRL</currency>
-    <price1>6776</price1>
+    <price1>4506.04</price1>
     <tax>20</tax>
     <barcode>uyl260920269999552</barcode>
     <brand>SCHEPPACH</brand>
@@ -238794,10 +238794,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>6776</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>8131.2</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>5407.248</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238810,7 +238810,7 @@ GBH 1-52</label>
     <stock>886</stock>
     <details />
     <currency>TRL</currency>
-    <price1>8568</price1>
+    <price1>5697.72</price1>
     <tax>20</tax>
     <barcode>uyl260920269999553</barcode>
     <brand>SCHEPPACH</brand>
@@ -238819,10 +238819,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>8568</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>10281.6</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>6837.264</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238835,7 +238835,7 @@ GBH 1-52</label>
     <stock>26</stock>
     <details />
     <currency>TRL</currency>
-    <price1>6776</price1>
+    <price1>4506.04</price1>
     <tax>20</tax>
     <barcode>uyl260920269999554</barcode>
     <brand>SCHEPPACH</brand>
@@ -238844,10 +238844,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>6776</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>8131.2</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>5407.248</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238860,7 +238860,7 @@ GBH 1-52</label>
     <stock>284</stock>
     <details />
     <currency>TRL</currency>
-    <price1>13272</price1>
+    <price1>8825.88</price1>
     <tax>20</tax>
     <barcode>uyl260920269999555</barcode>
     <brand>SCHEPPACH</brand>
@@ -238869,10 +238869,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>13272</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>15926.4</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>10591.056</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238885,7 +238885,7 @@ GBH 1-52</label>
     <stock>222</stock>
     <details />
     <currency>TRL</currency>
-    <price1>13832</price1>
+    <price1>9198.28</price1>
     <tax>20</tax>
     <barcode>uyl260920269999556</barcode>
     <brand>SCHEPPACH</brand>
@@ -238894,10 +238894,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>13832</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>16598.4</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>11037.936</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238910,7 +238910,7 @@ GBH 1-52</label>
     <stock>489</stock>
     <details />
     <currency>TRL</currency>
-    <price1>15344</price1>
+    <price1>10203.76</price1>
     <tax>20</tax>
     <barcode>uyl260920269999557</barcode>
     <brand>SCHEPPACH</brand>
@@ -238919,10 +238919,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>15344</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>18412.8</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>12244.512</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238935,7 +238935,7 @@ GBH 1-52</label>
     <stock>301</stock>
     <details />
     <currency>TRL</currency>
-    <price1>10584</price1>
+    <price1>7038.36</price1>
     <tax>20</tax>
     <barcode>uyl260920269999558</barcode>
     <brand>SCHEPPACH</brand>
@@ -238944,10 +238944,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>10584</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>12700.8</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>8446.032</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -238969,9 +238969,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -238994,9 +238994,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -239019,9 +239019,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -239044,9 +239044,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -239144,9 +239144,9 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>0</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
@@ -239160,7 +239160,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>17696</price1>
+    <price1>11767.84</price1>
     <tax>20</tax>
     <barcode>uyl260920269999567</barcode>
     <brand>SCHEPPACH</brand>
@@ -239169,10 +239169,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>17696</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>21235.2</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>14121.408</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -239185,7 +239185,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>23520</price1>
+    <price1>15640.8</price1>
     <tax>20</tax>
     <barcode>uyl260920269999568</barcode>
     <brand>SCHEPPACH</brand>
@@ -239194,10 +239194,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>23520</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>28224</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>18768.96</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -239410,7 +239410,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>3248</price1>
+    <price1>2159.92</price1>
     <tax>20</tax>
     <barcode>uyl260920269999577</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -239419,10 +239419,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>3248</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>3897.6</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>2591.904</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -239435,7 +239435,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1285.76</price1>
+    <price1>855.0304</price1>
     <tax>20</tax>
     <barcode>uyl260920269999578</barcode>
     <brand>SCHEPPACH AKSESUAR</brand>
@@ -239444,10 +239444,10 @@ GBH 1-52</label>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
     <listPrice>1285.76</listPrice>
-    <discount>0</discount>
-    <cashDiscount>0</cashDiscount>
-    <creditCardDiscount>0</creditCardDiscount>
-    <vatIncluded>1542.912</vatIncluded>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>1026.03648</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -239523,6 +239523,56 @@ GBH 1-52</label>
     <cashDiscount>0</cashDiscount>
     <creditCardDiscount>0</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
+    <picture1 />
+    <picture2 />
+    <picture3 />
+    <picture4 />
+  </item>
+  <item>
+    <id>82143</id>
+    <code>5903838901</code>
+    <label>SCHEPPACH AG720CS-115 ELEKTRİKLİ AVUÇ TAŞLAMA</label>
+    <stock>0</stock>
+    <details />
+    <currency>TRL</currency>
+    <price1>1750.28</price1>
+    <tax>20</tax>
+    <barcode>uyl260920269999582</barcode>
+    <brand>SCHEPPACH</brand>
+    <mainCategory>Mobilya / Pencere / Kapı Aksesuarları</mainCategory>
+    <category>Diğer Aksesuarlar</category>
+    <unit>ADET</unit>
+    <coefficient>0</coefficient>
+    <listPrice>2632</listPrice>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>2100.336</vatIncluded>
+    <picture1 />
+    <picture2 />
+    <picture3 />
+    <picture4 />
+  </item>
+  <item>
+    <id>82148</id>
+    <code>5909296900</code>
+    <label>SCHEPPACH CDS-12V SET S2 AKÜLÜ SET</label>
+    <stock>0</stock>
+    <details />
+    <currency>TRL</currency>
+    <price1>5288.08</price1>
+    <tax>20</tax>
+    <barcode>uyl260920269999583</barcode>
+    <brand>SCHEPPACH</brand>
+    <mainCategory>Elektrikli El Aletleri</mainCategory>
+    <category>Diğer Aksesuarlar</category>
+    <unit>ADET</unit>
+    <coefficient>0</coefficient>
+    <listPrice>7952</listPrice>
+    <discount>33.5</discount>
+    <cashDiscount>10</cashDiscount>
+    <creditCardDiscount>5</creditCardDiscount>
+    <vatIncluded>6345.696</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
