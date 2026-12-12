@@ -904,7 +904,7 @@
     <id>134</id>
     <code>MM08020933S</code>
     <label>MM 8 * 20 DIN933 AKB CİVATA 8.8 SİYAH</label>
-    <stock>0</stock>
+    <stock>1600</stock>
     <details>&lt;h3&gt;MM 8 * 20 DIN933 AKB CİVATA 8.8 SİYAH&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(213, 222, 234); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;8&amp;nbsp;*&amp;nbsp;20&amp;nbsp;DIN933&amp;nbsp;AKB&amp;nbsp;CİVATA&amp;nbsp;8.8&amp;nbsp;SİYAH&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.31416</price1>
@@ -1429,7 +1429,7 @@
     <id>202</id>
     <code>MM08100933B</code>
     <label>MM 8 *100 DIN933 AKB CİVATA 8.8 BEYAZ</label>
-    <stock>7200</stock>
+    <stock>6500</stock>
     <details>&lt;h3&gt;MM 8 *100 DIN933 AKB CİVATA 8.8 BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(210, 216, 223); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;8&amp;nbsp;*100&amp;nbsp;DIN933&amp;nbsp;AKB&amp;nbsp;CİVATA&amp;nbsp;8.8&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>4.555592</price1>
@@ -4504,7 +4504,7 @@
     <id>796</id>
     <code>KARBOSAN982980</code>
     <label>K 115*22.23 FLAP DİSK 60 KUM NK</label>
-    <stock>4090</stock>
+    <stock>3850</stock>
     <details />
     <currency>TRL</currency>
     <price1>48.9258</price1>
@@ -4754,7 +4754,7 @@
     <id>1237</id>
     <code>KARBOSAN983220</code>
     <label>K 180*22.23 FLAP DİSK 60 KUM NK</label>
-    <stock>51</stock>
+    <stock>531</stock>
     <details />
     <currency>TRL</currency>
     <price1>118.7208</price1>
@@ -6229,7 +6229,7 @@
     <id>2520</id>
     <code>MVÇ5525</code>
     <label>5.5 * 25 M.U. ÇATI VİDASI DIN:7504K</label>
-    <stock>1162500</stock>
+    <stock>1157100</stock>
     <details>&lt;h3&gt;5.5 * 25 M.U. ÇATI VİDASI DIN:7504K&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(215, 225, 240); color: rgb(51, 65, 85);"&gt;5.5&amp;nbsp;*&amp;nbsp;25&amp;nbsp;M.U.&amp;nbsp;ÇATI&amp;nbsp;VİDASI&amp;nbsp;DIN:7504K&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.150414</price1>
@@ -6254,7 +6254,7 @@
     <id>2521</id>
     <code>MVÇ5532</code>
     <label>5.5 * 32 M.U. ÇATI VİDASI DIN:7504K</label>
-    <stock>265410</stock>
+    <stock>262210</stock>
     <details>&lt;h3&gt;5.5 * 32 M.U. ÇATI VİDASI DIN:7504K&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(209, 213, 219); color: rgb(51, 65, 85);"&gt;5.5&amp;nbsp;*&amp;nbsp;32&amp;nbsp;M.U.&amp;nbsp;ÇATI&amp;nbsp;VİDASI&amp;nbsp;DIN:7504K&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.376826</price1>
@@ -6354,7 +6354,7 @@
     <id>2525</id>
     <code>MVÇ5550</code>
     <label>5.5 * 50 M.U. ÇATI VİDASI DIN:7504K</label>
-    <stock>76380</stock>
+    <stock>73380</stock>
     <details>&lt;h3&gt;5.5 * 50 M.U. ÇATI VİDASI DIN:7504K&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(211, 218, 227); color: rgb(51, 65, 85);"&gt;5.5&amp;nbsp;*&amp;nbsp;50&amp;nbsp;M.U.&amp;nbsp;ÇATI&amp;nbsp;VİDASI&amp;nbsp;DIN:7504K&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.695514</price1>
@@ -6454,7 +6454,7 @@
     <id>2530</id>
     <code>MVÇ5566</code>
     <label>5.5 * 66 M.U. ÇATI VİDASI DIN:7504K</label>
-    <stock>39600</stock>
+    <stock>33600</stock>
     <details>&lt;h3&gt;5.5 * 66 M.U. ÇATI VİDASI DIN:7504K&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(212, 219, 229); color: rgb(51, 65, 85);"&gt;5.5&amp;nbsp;*&amp;nbsp;66&amp;nbsp;M.U.&amp;nbsp;ÇATI&amp;nbsp;VİDASI&amp;nbsp;DIN:7504K&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>2.199076</price1>
@@ -10029,7 +10029,7 @@
     <id>2761</id>
     <code>S03518</code>
     <label>3.5 * 18 SUNTA VİDASI DIN:7505</label>
-    <stock>12145088</stock>
+    <stock>12143088</stock>
     <details>&lt;h3&gt;3.5 * 18 SUNTA VİDASI DIN:7505&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(211, 218, 227); color: rgb(51, 65, 85);"&gt;3.5&amp;nbsp;*&amp;nbsp;18&amp;nbsp;SUNTA&amp;nbsp;VİDASI&amp;nbsp;DIN:7505&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.17848</price1>
@@ -10104,7 +10104,7 @@
     <id>2764</id>
     <code>S03530</code>
     <label>3.5 * 30 SUNTA VİDASI DIN:7505</label>
-    <stock>3567980</stock>
+    <stock>3566980</stock>
     <details>&lt;h3&gt;3.5 * 30 SUNTA VİDASI DIN:7505&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(216, 227, 242); color: rgb(51, 65, 85);"&gt;3.5&amp;nbsp;*&amp;nbsp;30&amp;nbsp;SUNTA&amp;nbsp;VİDASI&amp;nbsp;DIN:7505&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.232668</price1>
@@ -10204,7 +10204,7 @@
     <id>2768</id>
     <code>S03550</code>
     <label>3.5 * 50 SUNTA VİDASI DIN:7505</label>
-    <stock>2884933</stock>
+    <stock>2883933</stock>
     <details>&lt;h3&gt;3.5 * 50 SUNTA VİDASI DIN:7505&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(209, 213, 219); color: rgb(51, 65, 85);"&gt;3.5&amp;nbsp;*&amp;nbsp;50&amp;nbsp;SUNTA&amp;nbsp;VİDASI&amp;nbsp;DIN:7505&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.363308</price1>
@@ -10454,7 +10454,7 @@
     <id>2779</id>
     <code>S04060</code>
     <label>4 * 60 SUNTA VİDASI DIN:7505</label>
-    <stock>247987</stock>
+    <stock>237987</stock>
     <details>&lt;h3&gt;4 * 60 SUNTA VİDASI DIN:7505&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(212, 218, 228); color: rgb(51, 65, 85);"&gt;4&amp;nbsp;*&amp;nbsp;60&amp;nbsp;SUNTA&amp;nbsp;VİDASI&amp;nbsp;DIN:7505&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.551356</price1>
@@ -10829,7 +10829,7 @@
     <id>2795</id>
     <code>S05070</code>
     <label>5 * 70 SUNTA VİDASI DIN:7505</label>
-    <stock>594020</stock>
+    <stock>591420</stock>
     <details />
     <currency>TRL</currency>
     <price1>0.82225</price1>
@@ -11429,7 +11429,7 @@
     <id>2927</id>
     <code>DK10090</code>
     <label>10 * 90 KLİPSLİ DÜBEL</label>
-    <stock>116036</stock>
+    <stock>115436</stock>
     <details>&lt;h3&gt;10 * 90 KLİPSLİ DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(210, 215, 222); color: rgb(51, 65, 85);"&gt;10&amp;nbsp;*&amp;nbsp;90&amp;nbsp;KLİPSLİ&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>8.207</price1>
@@ -11629,7 +11629,7 @@
     <id>2943</id>
     <code>KARBOSAN982970</code>
     <label>K 115*22.23 FLAP DİSK 40 KUM NK</label>
-    <stock>2851</stock>
+    <stock>2731</stock>
     <details />
     <currency>TRL</currency>
     <price1>50.391</price1>
@@ -11654,7 +11654,7 @@
     <id>2944</id>
     <code>KARBOSAN910550</code>
     <label>K 115*6.4*22.23 METAL TAŞLAMA TAŞI</label>
-    <stock>7850</stock>
+    <stock>7775</stock>
     <details />
     <currency>TRL</currency>
     <price1>39.732</price1>
@@ -11879,7 +11879,7 @@
     <id>3044</id>
     <code>KARBOSAN910910</code>
     <label>K 115*3.0*22.23 METAL KESİCİ DİSK</label>
-    <stock>10655</stock>
+    <stock>9905</stock>
     <details />
     <currency>TRL</currency>
     <price1>23.5224</price1>
@@ -11929,7 +11929,7 @@
     <id>3058</id>
     <code>İMB08030B</code>
     <label>8 * 30 İMBUS CIVATA DIN:912 BEYAZ</label>
-    <stock>1200</stock>
+    <stock>400</stock>
     <details>&lt;h3&gt;8 * 30 İMBUS CIVATA DIN:912 BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;8&amp;nbsp;*&amp;nbsp;30&amp;nbsp;İMBUS&amp;nbsp;CIVATA&amp;nbsp;DIN:912&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.988191</price1>
@@ -12204,7 +12204,7 @@
     <id>3083</id>
     <code>KARBOSAN910420</code>
     <label>K 180*1.9*22.23 İNOX KESİCİ DİSK</label>
-    <stock>2050</stock>
+    <stock>1900</stock>
     <details />
     <currency>TRL</currency>
     <price1>46.332</price1>
@@ -13529,7 +13529,7 @@
     <id>3866</id>
     <code>BV75200</code>
     <label>7,5 *200  BULDEKS VİDA</label>
-    <stock>18500</stock>
+    <stock>18000</stock>
     <details>&lt;h3&gt;7,5 *200  BULDEKS VİDA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(214, 224, 238); color: rgb(51, 65, 85);"&gt;7,5&amp;nbsp;*200&amp;nbsp;BULDEKS&amp;nbsp;VİDA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>6.378866</price1>
@@ -14129,7 +14129,7 @@
     <id>3971</id>
     <code>BV75080</code>
     <label>7,5 *80  BULDEKS VİDA</label>
-    <stock>78000</stock>
+    <stock>76500</stock>
     <details>&lt;h3&gt;7,5 *80  BULDEKS VİDA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(209, 213, 220); color: rgb(51, 65, 85);"&gt;7,5&amp;nbsp;*80&amp;nbsp;BULDEKS&amp;nbsp;VİDA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.70545</price1>
@@ -14254,7 +14254,7 @@
     <id>4000</id>
     <code>BV75120</code>
     <label>7,5 * 120 BULDEKS VİDA</label>
-    <stock>13000</stock>
+    <stock>12000</stock>
     <details>&lt;h3&gt;7,5 * 120 BULDEKS VİDA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(212, 219, 229); color: rgb(51, 65, 85);"&gt;7,5&amp;nbsp;*&amp;nbsp;120&amp;nbsp;BULDEKS&amp;nbsp;VİDA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>2.604428</price1>
@@ -14354,7 +14354,7 @@
     <id>4005</id>
     <code>GS102000B</code>
     <label>MM 10 * 2 MT GİJON SAPLAMA</label>
-    <stock>4129</stock>
+    <stock>3949</stock>
     <details>&lt;h3&gt;MM 10 * 2 MT GİJON SAPLAMA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(209, 213, 219); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;10&amp;nbsp;*&amp;nbsp;2&amp;nbsp;MT&amp;nbsp;GİJON&amp;nbsp;SAPLAMA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>60.9444</price1>
@@ -15254,7 +15254,7 @@
     <id>4228</id>
     <code>FSM10</code>
     <label>MM 10 FİBERLİ SOMUN DIN:985</label>
-    <stock>645752</stock>
+    <stock>642452</stock>
     <details>&lt;h3&gt;MM 10 FİBERLİ SOMUN DIN:985&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(217, 229, 246); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;10&amp;nbsp;FİBERLİ&amp;nbsp;SOMUN&amp;nbsp;DIN:985&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.494</price1>
@@ -21079,7 +21079,7 @@
     <id>6480</id>
     <code>SA03525</code>
     <label>3.5*25  SUNTA  ARKALIK VİDASI</label>
-    <stock>290000</stock>
+    <stock>289000</stock>
     <details>&lt;h3&gt;3.5*25  SUNTA  ARKALIK VİDASI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(213, 222, 234); color: rgb(51, 65, 85);"&gt;3.5*25&amp;nbsp;SUNTA&amp;nbsp;ARKALIK&amp;nbsp;VİDASI&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.249872</price1>
@@ -21404,7 +21404,7 @@
     <id>6635</id>
     <code>KARBOSAN910430</code>
     <label>K 230*1.9*22.23 İNOX KESİCİ DİSK</label>
-    <stock>0</stock>
+    <stock>2000</stock>
     <details />
     <currency>TRL</currency>
     <price1>68.8974</price1>
@@ -22529,7 +22529,7 @@
     <id>7016</id>
     <code>MM06020933B</code>
     <label>MM 6 * 20 DIN933 AKB CİVATA 8.8 BEYAZ</label>
-    <stock>2515</stock>
+    <stock>203</stock>
     <details>&lt;h3&gt;MM 6 * 20 DIN933 AKB CİVATA 8.8 BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;6&amp;nbsp;*&amp;nbsp;20&amp;nbsp;DIN933&amp;nbsp;AKB&amp;nbsp;CİVATA&amp;nbsp;8.8&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.790254</price1>
@@ -22554,7 +22554,7 @@
     <id>7017</id>
     <code>MM06025933B</code>
     <label>MM 6 * 25 DIN933 AKB CİVATA 8.8 BEYAZ</label>
-    <stock>19600</stock>
+    <stock>18200</stock>
     <details>&lt;h3&gt;MM 6 * 25 DIN933 AKB CİVATA 8.8 BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(213, 222, 234); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;6&amp;nbsp;*&amp;nbsp;25&amp;nbsp;DIN933&amp;nbsp;AKB&amp;nbsp;CİVATA&amp;nbsp;8.8&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.905537</price1>
@@ -22579,7 +22579,7 @@
     <id>7018</id>
     <code>MM06030933B</code>
     <label>MM 6 * 30 DIN933 AKB CİVATA 8.8 BEYAZ</label>
-    <stock>71304</stock>
+    <stock>41304</stock>
     <details>&lt;h3&gt;MM 6 * 30 DIN933 AKB CİVATA 8.8 BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(215, 225, 240); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;6&amp;nbsp;*&amp;nbsp;30&amp;nbsp;DIN933&amp;nbsp;AKB&amp;nbsp;CİVATA&amp;nbsp;8.8&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.095769</price1>
@@ -24154,7 +24154,7 @@
     <id>7722</id>
     <code>MMS08B</code>
     <label>M 8 DIN934 SOMUN BEYAZ</label>
-    <stock>609035</stock>
+    <stock>606485</stock>
     <details>&lt;h3&gt;M 8 DIN934 SOMUN BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;M&amp;nbsp;8&amp;nbsp;DIN934&amp;nbsp;SOMUN&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.52756</price1>
@@ -24804,7 +24804,7 @@
     <id>7753</id>
     <code>PM08AB</code>
     <label>MM 8 DÜZ DEMİR PUL DIN125 BEYAZ</label>
-    <stock>632916</stock>
+    <stock>629916</stock>
     <details>&lt;h3&gt;MM 8 DÜZ DEMİR PUL DIN125 BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;8&amp;nbsp;DÜZ&amp;nbsp;DEMİR&amp;nbsp;PUL&amp;nbsp;DIN125&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.1836</price1>
@@ -26454,7 +26454,7 @@
     <id>7873</id>
     <code>MM10090933B</code>
     <label>MM 10 * 90 DIN933 AKB CİVATA 8.8 BEYAZ</label>
-    <stock>5391</stock>
+    <stock>3791</stock>
     <details>&lt;h3&gt;MM 10 * 90 DIN933 AKB CİVATA 8.8 BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(209, 213, 219); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;10&amp;nbsp;*&amp;nbsp;90&amp;nbsp;DIN933&amp;nbsp;AKB&amp;nbsp;CİVATA&amp;nbsp;8.8&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>6.723781</price1>
@@ -26529,7 +26529,7 @@
     <id>7876</id>
     <code>MM08060933B</code>
     <label>MM 8 * 60 DIN933 AKB CİVATA 8.8 BEYAZ</label>
-    <stock>2800</stock>
+    <stock>2400</stock>
     <details>&lt;h3&gt;MM 8 * 60 DIN933 AKB CİVATA 8.8 BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(209, 213, 219); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;8&amp;nbsp;*&amp;nbsp;60&amp;nbsp;DIN933&amp;nbsp;AKB&amp;nbsp;CİVATA&amp;nbsp;8.8&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>2.903962</price1>
@@ -35879,7 +35879,7 @@
     <id>9432</id>
     <code>MVÇ5576</code>
     <label>5.5 * 76 M.U. ÇATI VİDASI DIN:7504K</label>
-    <stock>7200</stock>
+    <stock>3600</stock>
     <details />
     <currency>TRL</currency>
     <price1>2.422176</price1>
@@ -36804,7 +36804,7 @@
     <id>9955</id>
     <code>BEYBİ-PN710</code>
     <label>BEYBİ PN7  BEYAZ SARI 12Lİ NİTRİL ELDİVEN NO:10</label>
-    <stock>25509</stock>
+    <stock>24933</stock>
     <details>&lt;h3&gt;BEYBİ PN7  BEYAZ SARI 12Lİ NİTRİL ELDİVEN NO:10&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);"&gt;PN7&amp;nbsp;eldivenler&amp;nbsp;ince&amp;nbsp;ve&amp;nbsp;hafif&amp;nbsp;olması&amp;nbsp;sayesinde&amp;nbsp;üstün&amp;nbsp;el&amp;nbsp;becerisi&amp;nbsp;ve&amp;nbsp;konfor&amp;nbsp;sağlar.&amp;nbsp;Polyester&amp;nbsp;örgü&amp;nbsp;yapısı&amp;nbsp;elinizin&amp;nbsp;hava&amp;nbsp;almasını&amp;nbsp;sağlar,&amp;nbsp;terletme&amp;nbsp;yapmaz.&amp;nbsp;Esnek&amp;nbsp;konç&amp;nbsp;yapısı&amp;nbsp;bileğinize&amp;nbsp;tam&amp;nbsp;uyum&amp;nbsp;sağlar.&amp;nbsp;Aşınmaya&amp;nbsp;karşı&amp;nbsp;dayanıklıdır.&amp;nbsp;Gıda&amp;nbsp;ile&amp;nbsp;temasa&amp;nbsp;uygundur&amp;nbsp;ve&amp;nbsp;REACH&amp;nbsp;uyumludur.&amp;nbsp;Silikon&amp;nbsp;içermez.&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>36.192</price1>
@@ -37279,7 +37279,7 @@
     <id>10337</id>
     <code>BEYBİ-PN510</code>
     <label>BEYBİ PN5  BEYAZ SARI 12Lİ NİTRİL ELDİVEN NO:10</label>
-    <stock>37680</stock>
+    <stock>36816</stock>
     <details>&lt;h3&gt;BEYBİ PN5  BEYAZ SARI 12Lİ NİTRİL ELDİVEN NO:10&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);"&gt;PN5&amp;nbsp;eldivenler&amp;nbsp;ince&amp;nbsp;ve&amp;nbsp;hafif&amp;nbsp;olması&amp;nbsp;sayesinde&amp;nbsp;üstün&amp;nbsp;el&amp;nbsp;becerisi&amp;nbsp;ve&amp;nbsp;konfor&amp;nbsp;sağlar.&amp;nbsp;Polyester&amp;nbsp;örgü&amp;nbsp;yapısı&amp;nbsp;elinizin&amp;nbsp;hava&amp;nbsp;almasını&amp;nbsp;sağlar,&amp;nbsp;terletme&amp;nbsp;yapmaz.&amp;nbsp;Esnek&amp;nbsp;konç&amp;nbsp;yapısı&amp;nbsp;bileğinize&amp;nbsp;tam&amp;nbsp;uyum&amp;nbsp;sağlar.&amp;nbsp;Aşınma&amp;nbsp;ve&amp;nbsp;yırtılmaya&amp;nbsp;karşı&amp;nbsp;uzun&amp;nbsp;süre&amp;nbsp;dayanıklıdır.&amp;nbsp;Gıda&amp;nbsp;ile&amp;nbsp;temasa&amp;nbsp;uygundur,&amp;nbsp;REACH&amp;nbsp;uyumludur&amp;nbsp;ve&amp;nbsp;silikon&amp;nbsp;içermez.&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>31.536</price1>
@@ -37404,7 +37404,7 @@
     <id>10354</id>
     <code>BEYBİ-KN210</code>
     <label>BEYBİ KN2 PAMUK NİTRİL NO:10</label>
-    <stock>14112</stock>
+    <stock>12960</stock>
     <details>&lt;h3&gt;BEYBİ KN2 PAMUK NİTRİL NO:10&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);"&gt;KN2&amp;nbsp;eldivenler&amp;nbsp;pamuk&amp;nbsp;astar&amp;nbsp;üzerine&amp;nbsp;sarı&amp;nbsp;nitril&amp;nbsp;tam&amp;nbsp;kaplaması&amp;nbsp;ile&amp;nbsp;sıvı&amp;nbsp;sızdırmazlığı&amp;nbsp;ve&amp;nbsp;yüksek&amp;nbsp;dayanıklılık&amp;nbsp;sunar.&amp;nbsp;Örgü&amp;nbsp;bilekliği&amp;nbsp;ve&amp;nbsp;özel&amp;nbsp;kalıbı&amp;nbsp;sayesinde&amp;nbsp;eli&amp;nbsp;daha&amp;nbsp;iyi&amp;nbsp;kavrar&amp;nbsp;ve&amp;nbsp;konforlu&amp;nbsp;kullanım&amp;nbsp;sağlar.&amp;nbsp;Pamuklu&amp;nbsp;iç&amp;nbsp;yüzeyi&amp;nbsp;terlemeyi&amp;nbsp;azaltır.&amp;nbsp;Aşınma&amp;nbsp;ve&amp;nbsp;yırtılmaya&amp;nbsp;karşı&amp;nbsp;dirençlidir.&amp;nbsp;Gıda&amp;nbsp;ile&amp;nbsp;temasa&amp;nbsp;uygundur&amp;nbsp;ve&amp;nbsp;REACH&amp;nbsp;uyumludur.&amp;nbsp;Silikon&amp;nbsp;içermez.&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>45.888</price1>
@@ -37429,7 +37429,7 @@
     <id>10362</id>
     <code>KARBOSAN910020</code>
     <label>K 115*2.5*22.23 METAL KESİCİ DİSK</label>
-    <stock>150</stock>
+    <stock>1200</stock>
     <details />
     <currency>TRL</currency>
     <price1>22.8294</price1>
@@ -39529,7 +39529,7 @@
     <id>10704</id>
     <code>B00000001200</code>
     <label>HSS  DIN 338 RN  HADDE MTK    12    MM.</label>
-    <stock>244</stock>
+    <stock>254</stock>
     <details />
     <currency>TRL</currency>
     <price1>345.568</price1>
@@ -47329,7 +47329,7 @@
     <id>11239</id>
     <code>0.601.8C1.100</code>
     <label>GWS 2200-230 H Büyük Taşlama ( GWS 2200 - 230 H)</label>
-    <stock>207</stock>
+    <stock>202</stock>
     <details>&lt;h3&gt;GWS 2200-230 H Büyük Taşlama ( GWS 2200 - 230 H)&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;GWS&amp;nbsp;2200-230&amp;nbsp;H&amp;nbsp;Büyük&amp;nbsp;Taşlama&amp;nbsp;(&amp;nbsp;GWS&amp;nbsp;2200&amp;nbsp;-&amp;nbsp;230&amp;nbsp;H)&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>5250.3</price1>
@@ -56354,7 +56354,7 @@
     <id>11666</id>
     <code>BEYBİ-PN509</code>
     <label>BEYBİ PN5  BEYAZ SARI 12Lİ NİTRİL ELDİVEN NO:9</label>
-    <stock>6048</stock>
+    <stock>5760</stock>
     <details>&lt;h3&gt;BEYBİ PN5  BEYAZ SARI 12Lİ NİTRİL ELDİVEN NO:9&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);"&gt;PN5&amp;nbsp;eldivenler&amp;nbsp;ince&amp;nbsp;ve&amp;nbsp;hafif&amp;nbsp;olması&amp;nbsp;sayesinde&amp;nbsp;üstün&amp;nbsp;el&amp;nbsp;becerisi&amp;nbsp;ve&amp;nbsp;konfor&amp;nbsp;sağlar.&amp;nbsp;Polyester&amp;nbsp;örgü&amp;nbsp;yapısı&amp;nbsp;elinizin&amp;nbsp;hava&amp;nbsp;almasını&amp;nbsp;sağlar,&amp;nbsp;terletme&amp;nbsp;yapmaz.&amp;nbsp;Esnek&amp;nbsp;konç&amp;nbsp;yapısı&amp;nbsp;bileğinize&amp;nbsp;tam&amp;nbsp;uyum&amp;nbsp;sağlar.&amp;nbsp;Aşınma&amp;nbsp;ve&amp;nbsp;yırtılmaya&amp;nbsp;karşı&amp;nbsp;uzun&amp;nbsp;süre&amp;nbsp;dayanıklıdır.&amp;nbsp;Gıda&amp;nbsp;ile&amp;nbsp;temasa&amp;nbsp;uygundur,&amp;nbsp;REACH&amp;nbsp;uyumludur&amp;nbsp;ve&amp;nbsp;silikon&amp;nbsp;içermez.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>31.536</price1>
@@ -67354,7 +67354,7 @@
     <id>12831</id>
     <code>0.601.217.100</code>
     <label>GSB 13 Re Darbeli Matkap ( GSB 13 Re Percussion D)</label>
-    <stock>82</stock>
+    <stock>81</stock>
     <details />
     <currency>TRL</currency>
     <price1>2900.5405</price1>
@@ -70782,7 +70782,7 @@ GBH 1-52</label>
     <id>13069</id>
     <code>EL170S340</code>
     <label>YDS EL170S3 40 NUMARA BOT</label>
-    <stock>3</stock>
+    <stock>2</stock>
     <details />
     <currency>TRL</currency>
     <price1>1975.05</price1>
@@ -71107,7 +71107,7 @@ GBH 1-52</label>
     <id>13082</id>
     <code>ELSP1090S241</code>
     <label>YDS EL1090S2 41 NUMARA ÇELİK AYAKKABI</label>
-    <stock>15</stock>
+    <stock>14</stock>
     <details />
     <currency>TRL</currency>
     <price1>1695.87</price1>
@@ -71132,7 +71132,7 @@ GBH 1-52</label>
     <id>13083</id>
     <code>ELSP1090S242</code>
     <label>YDS EL1090S2 42 NUMARA ÇELİK AYAKKABI</label>
-    <stock>2</stock>
+    <stock>1</stock>
     <details />
     <currency>TRL</currency>
     <price1>1695.87</price1>
@@ -77582,7 +77582,7 @@ GBH 1-52</label>
     <id>18507</id>
     <code>EL200S3DKY42</code>
     <label>YDS EL200S3 DKY 42 NUMARA ÇELİK AYAKKABI</label>
-    <stock>8</stock>
+    <stock>7</stock>
     <details />
     <currency>TRL</currency>
     <price1>2182.95</price1>
@@ -79107,7 +79107,7 @@ GBH 1-52</label>
     <id>20898</id>
     <code>BEYBİ-PN5ZEBRAKIRMIZI10N</code>
     <label>BEYBİ PN5  ZEBRA NİTRİL KIRMIZI  NO:10</label>
-    <stock>7776</stock>
+    <stock>4896</stock>
     <details />
     <currency>TRL</currency>
     <price1>38.544</price1>
@@ -88632,7 +88632,7 @@ GBH 1-52</label>
     <id>21797</id>
     <code>1.600.Z00.038</code>
     <label>GBA 18V 4.0 Ah Batarya (</label>
-    <stock>95</stock>
+    <stock>89</stock>
     <details />
     <currency>TRL</currency>
     <price1>5321.25</price1>
@@ -93057,7 +93057,7 @@ GBH 1-52</label>
     <id>35504</id>
     <code>2.607.002.502</code>
     <label>ExtraHard Vidalama Ucu PH1*49 mm 25'li ( PH 1 XH 4</label>
-    <stock>17</stock>
+    <stock>15</stock>
     <details />
     <currency>TRL</currency>
     <price1>997.425</price1>
@@ -96207,7 +96207,7 @@ GBH 1-52</label>
     <id>37825</id>
     <code>1.600.Z00.036</code>
     <label>GBA 18V 2.0 Ah Batarya (</label>
-    <stock>17</stock>
+    <stock>15</stock>
     <details />
     <currency>TRL</currency>
     <price1>3300</price1>
@@ -98732,7 +98732,7 @@ GBH 1-52</label>
     <id>39084</id>
     <code>1.600.A01.9RJ</code>
     <label>GAL 18V-40 Şarj Cihazı</label>
-    <stock>74</stock>
+    <stock>71</stock>
     <details />
     <currency>TRL</currency>
     <price1>2640</price1>
@@ -112407,7 +112407,7 @@ GBH 1-52</label>
     <id>43769</id>
     <code>1007-05-0001</code>
     <label>KAPI PENCERE BANDI BEYAZ LİNEX</label>
-    <stock>185</stock>
+    <stock>176</stock>
     <details />
     <currency>TRL</currency>
     <price1>500</price1>
@@ -119232,7 +119232,7 @@ GBH 1-52</label>
     <id>45087</id>
     <code>1018-01-0016</code>
     <label>17 MİCRON (1.600/400) 2.000 GR. STREÇ</label>
-    <stock>300</stock>
+    <stock>240</stock>
     <details />
     <currency>TRL</currency>
     <price1>230</price1>
@@ -121032,7 +121032,7 @@ GBH 1-52</label>
     <id>45373</id>
     <code>0.611.2A6.020</code>
     <label>GBH 220 Kırıcı- Delici</label>
-    <stock>11</stock>
+    <stock>9</stock>
     <details />
     <currency>TRL</currency>
     <price1>5500.4015</price1>
@@ -127757,7 +127757,7 @@ GBH 1-52</label>
     <id>52347</id>
     <code>NHBİMB0816B</code>
     <label>M8x16 7991 FT 010.9 C440 NORM CİVATA</label>
-    <stock>6999</stock>
+    <stock>5999</stock>
     <details />
     <currency>TRL</currency>
     <price1>1.5435</price1>
@@ -155435,7 +155435,7 @@ GBH 1-52</label>
     <stock>9600</stock>
     <details />
     <currency>TRL</currency>
-    <price1>9.188</price1>
+    <price1>9.376</price1>
     <tax>20</tax>
     <barcode>uyl260920269995832</barcode>
     <brand>PUMA</brand>
@@ -155443,11 +155443,11 @@ GBH 1-52</label>
     <category>Elektrik Kablosu Grubu</category>
     <unit />
     <coefficient>0</coefficient>
-    <listPrice>22.97</listPrice>
+    <listPrice>23.44</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>11.0256</vatIncluded>
+    <vatIncluded>11.2512</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -155460,7 +155460,7 @@ GBH 1-52</label>
     <stock>3800</stock>
     <details />
     <currency>TRL</currency>
-    <price1>22.46</price1>
+    <price1>22.92</price1>
     <tax>20</tax>
     <barcode>uyl260920269995833</barcode>
     <brand>PUMA</brand>
@@ -155468,11 +155468,11 @@ GBH 1-52</label>
     <category>Elektrik Kablosu Grubu</category>
     <unit />
     <coefficient>0</coefficient>
-    <listPrice>56.15</listPrice>
+    <listPrice>57.3</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>26.952</vatIncluded>
+    <vatIncluded>27.504</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -157360,7 +157360,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>789.6161</price1>
+    <price1>805.7322</price1>
     <tax>20</tax>
     <barcode>uyl260920269995909</barcode>
     <brand>PUMA</brand>
@@ -157368,11 +157368,11 @@ GBH 1-52</label>
     <category>Elektrik Kablosu Grubu</category>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
-    <listPrice>1735.42</listPrice>
+    <listPrice>1770.84</listPrice>
     <discount>54.5</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>947.53932</vatIncluded>
+    <vatIncluded>966.87864</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -157385,7 +157385,7 @@ GBH 1-52</label>
     <stock>6</stock>
     <details />
     <currency>TRL</currency>
-    <price1>581.876</price1>
+    <price1>593.752</price1>
     <tax>20</tax>
     <barcode>uyl260920269995910</barcode>
     <brand>PUMA</brand>
@@ -157393,11 +157393,11 @@ GBH 1-52</label>
     <category>Elektrik Kablosu Grubu</category>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
-    <listPrice>1454.69</listPrice>
+    <listPrice>1484.38</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>698.2512</vatIncluded>
+    <vatIncluded>712.5024</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -157435,7 +157435,7 @@ GBH 1-52</label>
     <stock>824</stock>
     <details />
     <currency>TRL</currency>
-    <price1>245</price1>
+    <price1>250</price1>
     <tax>20</tax>
     <barcode>uyl260920269995912</barcode>
     <brand>PUMA</brand>
@@ -157443,11 +157443,11 @@ GBH 1-52</label>
     <category>Elektrik Kablosu Grubu</category>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
-    <listPrice>612.5</listPrice>
+    <listPrice>625</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>294</vatIncluded>
+    <vatIncluded>300</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -157460,7 +157460,7 @@ GBH 1-52</label>
     <stock>37</stock>
     <details />
     <currency>TRL</currency>
-    <price1>204.168</price1>
+    <price1>208.336</price1>
     <tax>20</tax>
     <barcode>uyl260920269995913</barcode>
     <brand>PUMA</brand>
@@ -157468,11 +157468,11 @@ GBH 1-52</label>
     <category>Elektrik Kablosu Grubu</category>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
-    <listPrice>510.42</listPrice>
+    <listPrice>520.84</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>245.0016</vatIncluded>
+    <vatIncluded>250.0032</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -157485,7 +157485,7 @@ GBH 1-52</label>
     <stock>246</stock>
     <details />
     <currency>TRL</currency>
-    <price1>204.168</price1>
+    <price1>208.336</price1>
     <tax>20</tax>
     <barcode>uyl260920269995914</barcode>
     <brand>PUMA</brand>
@@ -157493,11 +157493,11 @@ GBH 1-52</label>
     <category>Elektrik Kablosu Grubu</category>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
-    <listPrice>510.42</listPrice>
+    <listPrice>520.84</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>245.0016</vatIncluded>
+    <vatIncluded>250.0032</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -157510,7 +157510,7 @@ GBH 1-52</label>
     <stock>41</stock>
     <details />
     <currency>TRL</currency>
-    <price1>372.604</price1>
+    <price1>380.208</price1>
     <tax>20</tax>
     <barcode>uyl260920269995915</barcode>
     <brand>PUMA</brand>
@@ -157518,11 +157518,11 @@ GBH 1-52</label>
     <category>Elektrik Kablosu Grubu</category>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
-    <listPrice>931.51</listPrice>
+    <listPrice>950.52</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>447.1248</vatIncluded>
+    <vatIncluded>456.2496</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -159610,7 +159610,7 @@ GBH 1-52</label>
     <stock>387</stock>
     <details />
     <currency>TRL</currency>
-    <price1>306.252</price1>
+    <price1>312.504</price1>
     <tax>20</tax>
     <barcode>uyl260920269995999</barcode>
     <brand>PUMA</brand>
@@ -159618,11 +159618,11 @@ GBH 1-52</label>
     <category>Elektrik Kablosu Grubu</category>
     <unit>ADET</unit>
     <coefficient>0</coefficient>
-    <listPrice>765.63</listPrice>
+    <listPrice>781.26</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>367.5024</vatIncluded>
+    <vatIncluded>375.0048</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -163757,7 +163757,7 @@ GBH 1-52</label>
     <id>59102</id>
     <code>0.601.9J8.502</code>
     <label>GDS 18V-1050 H Akülü Darbeli Somun Sıkma(2x8,0 ah)</label>
-    <stock>0</stock>
+    <stock>6</stock>
     <details />
     <currency>TRL</currency>
     <price1>32005.6275</price1>
@@ -164785,7 +164785,7 @@ GBH 1-52</label>
     <stock>493</stock>
     <details />
     <currency>TRL</currency>
-    <price1>31.213</price1>
+    <price1>31.85</price1>
     <tax>20</tax>
     <barcode>uyl260920269996190</barcode>
     <brand>PUMA</brand>
@@ -164793,11 +164793,11 @@ GBH 1-52</label>
     <category>Maket Bıçakları ve Sentil</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>68.6</listPrice>
+    <listPrice>70</listPrice>
     <discount>54.5</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>37.4556</vatIncluded>
+    <vatIncluded>38.22</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170285,7 +170285,7 @@ GBH 1-52</label>
     <stock>748</stock>
     <details />
     <currency>TRL</currency>
-    <price1>8.232</price1>
+    <price1>8.4</price1>
     <tax>20</tax>
     <barcode>uyl260920269996377</barcode>
     <brand>PUMA</brand>
@@ -170293,11 +170293,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>19.6</listPrice>
+    <listPrice>20</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>9.8784</vatIncluded>
+    <vatIncluded>10.08</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170310,7 +170310,7 @@ GBH 1-52</label>
     <stock>75</stock>
     <details />
     <currency>TRL</currency>
-    <price1>10.4622</price1>
+    <price1>10.6764</price1>
     <tax>20</tax>
     <barcode>uyl260920269996378</barcode>
     <brand>PUMA</brand>
@@ -170318,11 +170318,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>24.91</listPrice>
+    <listPrice>25.42</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>12.55464</vatIncluded>
+    <vatIncluded>12.81168</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170335,7 +170335,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>23.1294</price1>
+    <price1>23.5998</price1>
     <tax>20</tax>
     <barcode>uyl260920269999368</barcode>
     <brand>PUMA</brand>
@@ -170343,11 +170343,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>55.07</listPrice>
+    <listPrice>56.19</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>27.75528</vatIncluded>
+    <vatIncluded>28.31976</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170360,7 +170360,7 @@ GBH 1-52</label>
     <stock>44</stock>
     <details />
     <currency>TRL</currency>
-    <price1>13.6752</price1>
+    <price1>13.9524</price1>
     <tax>20</tax>
     <barcode>uyl260920269996379</barcode>
     <brand>PUMA</brand>
@@ -170368,11 +170368,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>32.56</listPrice>
+    <listPrice>33.22</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>16.41024</vatIncluded>
+    <vatIncluded>16.74288</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170385,7 +170385,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>25.137</price1>
+    <price1>25.6494</price1>
     <tax>20</tax>
     <barcode>uyl260920269999369</barcode>
     <brand>PUMA</brand>
@@ -170393,11 +170393,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>59.85</listPrice>
+    <listPrice>61.07</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>30.1644</vatIncluded>
+    <vatIncluded>30.77928</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170410,7 +170410,7 @@ GBH 1-52</label>
     <stock>2757</stock>
     <details />
     <currency>TRL</currency>
-    <price1>41.2314</price1>
+    <price1>42.0714</price1>
     <tax>20</tax>
     <barcode>uyl260920269996380</barcode>
     <brand>PUMA</brand>
@@ -170418,11 +170418,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>98.17</listPrice>
+    <listPrice>100.17</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>49.47768</vatIncluded>
+    <vatIncluded>50.48568</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170435,7 +170435,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>92.5176</price1>
+    <price1>94.4076</price1>
     <tax>20</tax>
     <barcode>uyl260920269999370</barcode>
     <brand>PUMA</brand>
@@ -170443,11 +170443,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>220.28</listPrice>
+    <listPrice>224.78</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>111.02112</vatIncluded>
+    <vatIncluded>113.28912</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170460,7 +170460,7 @@ GBH 1-52</label>
     <stock>4</stock>
     <details />
     <currency>TRL</currency>
-    <price1>21.1176</price1>
+    <price1>21.5502</price1>
     <tax>20</tax>
     <barcode>uyl260920269996381</barcode>
     <brand>PUMA</brand>
@@ -170468,11 +170468,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>50.28</listPrice>
+    <listPrice>51.31</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>25.34112</vatIncluded>
+    <vatIncluded>25.86024</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170485,7 +170485,7 @@ GBH 1-52</label>
     <stock>1524</stock>
     <details />
     <currency>TRL</currency>
-    <price1>54.537</price1>
+    <price1>55.65</price1>
     <tax>20</tax>
     <barcode>uyl260920269996382</barcode>
     <brand>PUMA</brand>
@@ -170493,11 +170493,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>129.85</listPrice>
+    <listPrice>132.5</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>65.4444</vatIncluded>
+    <vatIncluded>66.78</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170510,7 +170510,7 @@ GBH 1-52</label>
     <stock>10</stock>
     <details />
     <currency>TRL</currency>
-    <price1>32.1804</price1>
+    <price1>32.8356</price1>
     <tax>20</tax>
     <barcode>uyl260920269996383</barcode>
     <brand>PUMA</brand>
@@ -170518,11 +170518,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>76.62</listPrice>
+    <listPrice>78.18</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>38.61648</vatIncluded>
+    <vatIncluded>39.40272</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170535,7 +170535,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>31.1724</price1>
+    <price1>31.8066</price1>
     <tax>20</tax>
     <barcode>uyl260920269999371</barcode>
     <brand>PUMA</brand>
@@ -170543,11 +170543,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>74.22</listPrice>
+    <listPrice>75.73</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>37.40688</vatIncluded>
+    <vatIncluded>38.16792</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170560,7 +170560,7 @@ GBH 1-52</label>
     <stock>578</stock>
     <details />
     <currency>TRL</currency>
-    <price1>23.7342</price1>
+    <price1>24.2172</price1>
     <tax>20</tax>
     <barcode>uyl260920269996384</barcode>
     <brand>PUMA</brand>
@@ -170568,11 +170568,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>56.51</listPrice>
+    <listPrice>57.66</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>28.48104</vatIncluded>
+    <vatIncluded>29.06064</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170585,7 +170585,7 @@ GBH 1-52</label>
     <stock>779</stock>
     <details />
     <currency>TRL</currency>
-    <price1>23.1294</price1>
+    <price1>23.5998</price1>
     <tax>20</tax>
     <barcode>uyl260920269996385</barcode>
     <brand>PUMA</brand>
@@ -170593,11 +170593,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>55.07</listPrice>
+    <listPrice>56.19</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>27.75528</vatIncluded>
+    <vatIncluded>28.31976</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170610,7 +170610,7 @@ GBH 1-52</label>
     <stock>1114</stock>
     <details />
     <currency>TRL</currency>
-    <price1>22.5246</price1>
+    <price1>22.9824</price1>
     <tax>20</tax>
     <barcode>uyl260920269996386</barcode>
     <brand>PUMA</brand>
@@ -170618,11 +170618,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>53.63</listPrice>
+    <listPrice>54.72</listPrice>
     <discount>58</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>27.02952</vatIncluded>
+    <vatIncluded>27.57888</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -171182,7 +171182,7 @@ GBH 1-52</label>
     <id>74049</id>
     <code>AGR4216</code>
     <label>4.2*16 AGRAF VİDASI</label>
-    <stock>35000</stock>
+    <stock>10000</stock>
     <details />
     <currency>TRL</currency>
     <price1>0.7544</price1>
@@ -173532,7 +173532,7 @@ GBH 1-52</label>
     <id>75356</id>
     <code>PK038B</code>
     <label>3/8 KALIN DÜZ DEMİR PUL BEYAZ</label>
-    <stock>2257</stock>
+    <stock>2227</stock>
     <details />
     <currency>TRL</currency>
     <price1>86.4</price1>
@@ -185882,7 +185882,7 @@ GBH 1-52</label>
     <id>76501</id>
     <code>RYN10453</code>
     <label>RAYNO BULLET PERMANENT MARKER SİYAH (YUVARLAK UÇ)</label>
-    <stock>27560</stock>
+    <stock>26960</stock>
     <details>&lt;h3&gt;RAYNO BULLET PERMANENT MARKER SİYAH (YUVARLAK UÇ)&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;-&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;-&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>14.112</price1>
@@ -185907,7 +185907,7 @@ GBH 1-52</label>
     <id>76502</id>
     <code>RYN10455</code>
     <label>RAYNO BULLET PERMANENT MARKER KIRMIZI YUVARLAK UÇ</label>
-    <stock>67435</stock>
+    <stock>67135</stock>
     <details />
     <currency>TRL</currency>
     <price1>14.112</price1>
@@ -185932,7 +185932,7 @@ GBH 1-52</label>
     <id>76503</id>
     <code>RYN10454</code>
     <label>RAYNO BULLET PERMANENT MARKER MAVİ YUVARLAK UÇ</label>
-    <stock>16075</stock>
+    <stock>15475</stock>
     <details />
     <currency>TRL</currency>
     <price1>14.112</price1>
@@ -186007,7 +186007,7 @@ GBH 1-52</label>
     <id>76506</id>
     <code>RYN10458</code>
     <label>RAYNO DOUBLE SİDE CD PERMANENT MARKER KIRMIZI</label>
-    <stock>17724</stock>
+    <stock>17580</stock>
     <details />
     <currency>TRL</currency>
     <price1>17.64</price1>
@@ -200732,7 +200732,7 @@ GBH 1-52</label>
     <id>78531</id>
     <code>RYN11521</code>
     <label>RAYNO PROFESYONEL ŞERİT METRE 5 m x 19 mm JSB-07</label>
-    <stock>2914</stock>
+    <stock>2890</stock>
     <details />
     <currency>TRL</currency>
     <price1>97.608</price1>
@@ -202335,7 +202335,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>11.858</price1>
+    <price1>12.1</price1>
     <tax>20</tax>
     <barcode>uyl260920269999425</barcode>
     <brand>OASİS</brand>
@@ -202343,11 +202343,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>26.95</listPrice>
+    <listPrice>27.5</listPrice>
     <discount>56</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>14.2296</vatIncluded>
+    <vatIncluded>14.52</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202360,7 +202360,7 @@ GBH 1-52</label>
     <stock>78753</stock>
     <details />
     <currency>TRL</currency>
-    <price1>8.82</price1>
+    <price1>9</price1>
     <tax>20</tax>
     <barcode>uyl260920269997589</barcode>
     <brand>OASİS</brand>
@@ -202368,11 +202368,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>22.05</listPrice>
+    <listPrice>22.5</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>10.584</vatIncluded>
+    <vatIncluded>10.8</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202385,7 +202385,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>25.872</price1>
+    <price1>26.4</price1>
     <tax>20</tax>
     <barcode>uyl260920269997590</barcode>
     <brand>OASİS</brand>
@@ -202393,11 +202393,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>58.8</listPrice>
+    <listPrice>60</listPrice>
     <discount>56</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>31.0464</vatIncluded>
+    <vatIncluded>31.68</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202410,7 +202410,7 @@ GBH 1-52</label>
     <stock>28475</stock>
     <details />
     <currency>TRL</currency>
-    <price1>13.72</price1>
+    <price1>14</price1>
     <tax>20</tax>
     <barcode>uyl260920269997591</barcode>
     <brand>OASİS</brand>
@@ -202418,11 +202418,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>34.3</listPrice>
+    <listPrice>35</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>16.464</vatIncluded>
+    <vatIncluded>16.8</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202435,7 +202435,7 @@ GBH 1-52</label>
     <stock>9915</stock>
     <details />
     <currency>TRL</currency>
-    <price1>26.46</price1>
+    <price1>27</price1>
     <tax>20</tax>
     <barcode>uyl260920269997592</barcode>
     <brand>OASİS</brand>
@@ -202443,11 +202443,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>66.15</listPrice>
+    <listPrice>67.5</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>31.752</vatIncluded>
+    <vatIncluded>32.4</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202457,10 +202457,10 @@ GBH 1-52</label>
     <id>78633</id>
     <code>SOA-41A2303</code>
     <label>OASİS 230x3.0x22.23 mm METAL KESME DİSKİ</label>
-    <stock>2170</stock>
+    <stock>1920</stock>
     <details />
     <currency>TRL</currency>
-    <price1>41.16</price1>
+    <price1>42</price1>
     <tax>20</tax>
     <barcode>uyl260920269997593</barcode>
     <brand>OASİS</brand>
@@ -202468,11 +202468,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>102.9</listPrice>
+    <listPrice>105</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>49.392</vatIncluded>
+    <vatIncluded>50.4</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202485,7 +202485,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>107.8</price1>
+    <price1>110</price1>
     <tax>20</tax>
     <barcode>uyl260920269997594</barcode>
     <brand>OASİS</brand>
@@ -202493,11 +202493,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>245</listPrice>
+    <listPrice>250</listPrice>
     <discount>56</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>129.36</vatIncluded>
+    <vatIncluded>132</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202510,7 +202510,7 @@ GBH 1-52</label>
     <stock>135</stock>
     <details />
     <currency>TRL</currency>
-    <price1>22.54</price1>
+    <price1>23</price1>
     <tax>20</tax>
     <barcode>uyl260920269997595</barcode>
     <brand>OASİS</brand>
@@ -202518,11 +202518,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>56.35</listPrice>
+    <listPrice>57.5</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>27.048</vatIncluded>
+    <vatIncluded>27.6</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202535,7 +202535,7 @@ GBH 1-52</label>
     <stock>300</stock>
     <details />
     <currency>TRL</currency>
-    <price1>52.92</price1>
+    <price1>54</price1>
     <tax>20</tax>
     <barcode>uyl260920269997596</barcode>
     <brand>OASİS</brand>
@@ -202543,11 +202543,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>132.3</listPrice>
+    <listPrice>135</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>63.504</vatIncluded>
+    <vatIncluded>64.8</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202560,7 +202560,7 @@ GBH 1-52</label>
     <stock>1580</stock>
     <details />
     <currency>TRL</currency>
-    <price1>34.3</price1>
+    <price1>35</price1>
     <tax>20</tax>
     <barcode>uyl260920269997597</barcode>
     <brand>OASİS</brand>
@@ -202568,11 +202568,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>85.75</listPrice>
+    <listPrice>87.5</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>41.16</vatIncluded>
+    <vatIncluded>42</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202585,7 +202585,7 @@ GBH 1-52</label>
     <stock>1110</stock>
     <details />
     <currency>TRL</currency>
-    <price1>33.32</price1>
+    <price1>34</price1>
     <tax>20</tax>
     <barcode>uyl260920269997598</barcode>
     <brand>OASİS</brand>
@@ -202593,11 +202593,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>83.3</listPrice>
+    <listPrice>85</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>39.984</vatIncluded>
+    <vatIncluded>40.8</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202610,7 +202610,7 @@ GBH 1-52</label>
     <stock>9120</stock>
     <details />
     <currency>TRL</currency>
-    <price1>25.48</price1>
+    <price1>26</price1>
     <tax>20</tax>
     <barcode>uyl260920269997599</barcode>
     <brand>OASİS</brand>
@@ -202618,11 +202618,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>63.7</listPrice>
+    <listPrice>65</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>30.576</vatIncluded>
+    <vatIncluded>31.2</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202635,7 +202635,7 @@ GBH 1-52</label>
     <stock>4180</stock>
     <details />
     <currency>TRL</currency>
-    <price1>24.5</price1>
+    <price1>25</price1>
     <tax>20</tax>
     <barcode>uyl260920269997600</barcode>
     <brand>OASİS</brand>
@@ -202643,11 +202643,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>61.25</listPrice>
+    <listPrice>62.5</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>29.4</vatIncluded>
+    <vatIncluded>30</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202660,7 +202660,7 @@ GBH 1-52</label>
     <stock>2670</stock>
     <details />
     <currency>TRL</currency>
-    <price1>23.52</price1>
+    <price1>24</price1>
     <tax>20</tax>
     <barcode>uyl260920269997601</barcode>
     <brand>OASİS</brand>
@@ -202668,11 +202668,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>58.8</listPrice>
+    <listPrice>60</listPrice>
     <discount>60</discount>
     <cashDiscount>15</cashDiscount>
     <creditCardDiscount>10</creditCardDiscount>
-    <vatIncluded>28.224</vatIncluded>
+    <vatIncluded>28.8</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -203082,7 +203082,7 @@ GBH 1-52</label>
     <id>78669</id>
     <code>59112769969</code>
     <label>MS225-56E BENZİNLİ ÇİM BİÇME MAKİNASI</label>
-    <stock>25</stock>
+    <stock>24</stock>
     <details>&lt;h3&gt;MS225-56E BENZİNLİ ÇİM BİÇME MAKİNASI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;Benzinli&amp;nbsp;Çim&amp;nbsp;Biçme&amp;nbsp;Makinesi&lt;/p&gt;&lt;p&gt;56&amp;nbsp;cm&amp;nbsp;kesim&amp;nbsp;genişliği&amp;nbsp;ve&amp;nbsp;7&amp;nbsp;kademeli&amp;nbsp;ayar&amp;nbsp;kolu&amp;nbsp;ile&amp;nbsp;25&amp;nbsp;-&amp;nbsp;75&amp;nbsp;mm&amp;nbsp;kesim&lt;/p&gt;&lt;p&gt;yüksekliğini&amp;nbsp;ayarlayabileceğiniz,&amp;nbsp;4&amp;nbsp;zamanlı&amp;nbsp;6&amp;nbsp;hp&amp;nbsp;benzinli&amp;nbsp;euro&amp;nbsp;5&amp;nbsp;motor&amp;nbsp;ile&lt;/p&gt;&lt;p&gt;donatılmış,&amp;nbsp;dahili&amp;nbsp;65&amp;nbsp;L&amp;nbsp;toplama&amp;nbsp;torbasına&amp;nbsp;sahip,&amp;nbsp;su&amp;nbsp;bağlantısı&amp;nbsp;ile&amp;nbsp;bıçağı&lt;/p&gt;&lt;p&gt;kolaylıkla&amp;nbsp;temizleyebileceğiniz,&amp;nbsp;hibrit&amp;nbsp;çalıştırma&amp;nbsp;sistemi&amp;nbsp;ile&amp;nbsp;donatılmış&lt;/p&gt;&lt;p&gt;benzinli&amp;nbsp;çim&amp;nbsp;biçme&amp;nbsp;makinesi.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;1610&amp;nbsp;x&amp;nbsp;695&amp;nbsp;x&amp;nbsp;1140&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Sürme&amp;nbsp;Şanzımanlı&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Silindir&amp;nbsp;Hacmi&amp;nbsp;224&amp;nbsp;cc&amp;nbsp;/&amp;nbsp;4&amp;nbsp;Zamanlı&amp;nbsp;Benzinli&amp;nbsp;Motor&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;4.4&amp;nbsp;kW&amp;nbsp;/&amp;nbsp;6&amp;nbsp;Hp&lt;/p&gt;&lt;p&gt;Kesim&amp;nbsp;Genişliği&amp;nbsp;56&amp;nbsp;cm&lt;/p&gt;&lt;p&gt;Kesim&amp;nbsp;Yüksekliği&amp;nbsp;7&amp;nbsp;Kademe&amp;nbsp;/&amp;nbsp;25&amp;nbsp;-&amp;nbsp;75&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Gövde&amp;nbsp;Malzemesi&amp;nbsp;Çelik&lt;/p&gt;&lt;p&gt;Top.&amp;nbsp;Kutusu&amp;nbsp;Kap.&amp;nbsp;65&amp;nbsp;L&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;34&amp;nbsp;/&amp;nbsp;39.5&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;59112769969&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>27408.64</price1>
@@ -204782,7 +204782,7 @@ GBH 1-52</label>
     <id>78766</id>
     <code>5901215903</code>
     <label>HM216 GÖNYE KESME MAKİNASI</label>
-    <stock>379</stock>
+    <stock>371</stock>
     <details>&lt;h3&gt;HM216 GÖNYE KESME MAKİNASI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Gönye&amp;nbsp;Kesme&amp;nbsp;Makinesi&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Ahşap&amp;nbsp;ve&amp;nbsp;plastik&amp;nbsp;gibi&amp;nbsp;malzemelerin&amp;nbsp;hassas&amp;nbsp;açılı&amp;nbsp;şekilde&amp;nbsp;kesimler&amp;nbsp;için&lt;/p&gt;&lt;p&gt;±&amp;nbsp;45&amp;nbsp;derece&amp;nbsp;arasında&amp;nbsp;döndürülebilir&amp;nbsp;tezgah,&amp;nbsp;Ø&amp;nbsp;216&amp;nbsp;mm&amp;nbsp;çaplı&amp;nbsp;testereye&lt;/p&gt;&lt;p&gt;sahip,&amp;nbsp;340&amp;nbsp;mm&amp;nbsp;kesim&amp;nbsp;genişliği&amp;nbsp;sağlayan,&amp;nbsp;gövdede&amp;nbsp;yükseklik&amp;nbsp;ayarlı&lt;/p&gt;&lt;p&gt;durdurma&amp;nbsp;rayı&amp;nbsp;ve&amp;nbsp;hassas&amp;nbsp;kesimler&amp;nbsp;için&amp;nbsp;entegre&amp;nbsp;lazer&amp;nbsp;ile&amp;nbsp;tasarlanmış&lt;/p&gt;&lt;p&gt;hafif&amp;nbsp;alüminyum&amp;nbsp;dökümden&amp;nbsp;kolay&amp;nbsp;taşınabilir&amp;nbsp;gönye&amp;nbsp;testere.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;em&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;735&amp;nbsp;x&amp;nbsp;593&amp;nbsp;x&amp;nbsp;505&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Testere&amp;nbsp;Bıçağı&amp;nbsp;(Ø)&amp;nbsp;216&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Devir&amp;nbsp;Sayısı&amp;nbsp;4700&amp;nbsp;rpm&lt;/p&gt;&lt;p&gt;Eğim&amp;nbsp;Açısı&amp;nbsp;45°&lt;/p&gt;&lt;p&gt;Gönye&amp;nbsp;Açısı&amp;nbsp;+45°&amp;nbsp;sol&amp;nbsp;ile&amp;nbsp;-45°&amp;nbsp;sağ&lt;/p&gt;&lt;p&gt;Kesim&amp;nbsp;Gen./&amp;nbsp;Yük.&amp;nbsp;90°/90°&amp;nbsp;340&amp;nbsp;x&amp;nbsp;65&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;2000&amp;nbsp;W&amp;nbsp;230&amp;nbsp;V&amp;nbsp;~&amp;nbsp;50&amp;nbsp;Hz&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;12&amp;nbsp;/&amp;nbsp;14.6&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5901215903&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>9012.08</price1>
@@ -205507,7 +205507,7 @@ GBH 1-52</label>
     <id>78809</id>
     <code>5902602901</code>
     <label>MNF2250 KANAL AÇMA MAKİNASI</label>
-    <stock>349</stock>
+    <stock>356</stock>
     <details>&lt;h3&gt;MNF2250 KANAL AÇMA MAKİNASI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Kanal&amp;nbsp;Açma&amp;nbsp;Makinesi&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Beton,&amp;nbsp;duvar,&amp;nbsp;sıva&amp;nbsp;veya&amp;nbsp;alçıda,&amp;nbsp;tesisat&amp;nbsp;boruları&amp;nbsp;için&amp;nbsp;yatay&amp;nbsp;ve&amp;nbsp;dikey&lt;/p&gt;&lt;p&gt;kanallar&amp;nbsp;açabileceğiniz,&amp;nbsp;125&amp;nbsp;mm&amp;nbsp;çapında&amp;nbsp;dört&amp;nbsp;adete&amp;nbsp;kadar&amp;nbsp;paralel&amp;nbsp;elmas&lt;/p&gt;&lt;p&gt;kesmi&amp;nbsp;diski&amp;nbsp;ile&amp;nbsp;kullanılabilir,&amp;nbsp;40&amp;nbsp;mm’ye&amp;nbsp;kadar&amp;nbsp;aletsiz&amp;nbsp;kesme&amp;nbsp;derinliği&lt;/p&gt;&lt;p&gt;ayarlayabileceğiniz&amp;nbsp;ve&amp;nbsp;8&amp;nbsp;-&amp;nbsp;40&amp;nbsp;mm&amp;nbsp;arasında&amp;nbsp;Kesim&amp;nbsp;Genişliğine&amp;nbsp;sahip,&amp;nbsp;mil&lt;/p&gt;&lt;p&gt;kilidi&amp;nbsp;sayesi&amp;nbsp;ile&amp;nbsp;kolay&amp;nbsp;disk&amp;nbsp;değişimi&amp;nbsp;sağlayan&amp;nbsp;ve&amp;nbsp;12&amp;nbsp;adet&amp;nbsp;ek&amp;nbsp;silindir&amp;nbsp;kılavuz&lt;/p&gt;&lt;p&gt;ile&amp;nbsp;yüzeylerde&amp;nbsp;kolayca&amp;nbsp;kaydırabileceğiniz&amp;nbsp;kanal&amp;nbsp;açma&amp;nbsp;makinesi.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;465&amp;nbsp;x&amp;nbsp;211&amp;nbsp;x&amp;nbsp;151&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Kesme&amp;nbsp;Diski&amp;nbsp;(Ø)&amp;nbsp;125&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Devir&amp;nbsp;Sayısı&amp;nbsp;5400&amp;nbsp;rpm&lt;/p&gt;&lt;p&gt;Kesim&amp;nbsp;Genişliği&amp;nbsp;8&amp;nbsp;-&amp;nbsp;40&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Kesim&amp;nbsp;Derinliği&amp;nbsp;0&amp;nbsp;-&amp;nbsp;40&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;2250&amp;nbsp;W&amp;nbsp;230&amp;nbsp;V&amp;nbsp;~&amp;nbsp;50&amp;nbsp;Hz&lt;/p&gt;&lt;p&gt;Net&amp;nbsp;/&amp;nbsp;Brüt&amp;nbsp;Ağırlık&amp;nbsp;5.5&amp;nbsp;/&amp;nbsp;7.2&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5902602901&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>7783.16</price1>
@@ -205557,7 +205557,7 @@ GBH 1-52</label>
     <id>78811</id>
     <code>5906306901</code>
     <label>DC100 TOZ EMME MAKİNASI</label>
-    <stock>520</stock>
+    <stock>519</stock>
     <details>&lt;h3&gt;DC100 TOZ EMME MAKİNASI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Toz&amp;nbsp;Emme&amp;nbsp;Makinesi&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;2&amp;nbsp;metrelik&amp;nbsp;ekstrasiyon&amp;nbsp;hortumu&amp;nbsp;ile,&amp;nbsp;atölyedeki&amp;nbsp;odun&amp;nbsp;talaşlarını&amp;nbsp;rahatlıkla&lt;/p&gt;&lt;p&gt;toplayabileceğiniz,&amp;nbsp;65&amp;nbsp;litre&amp;nbsp;kulplu&amp;nbsp;metal&amp;nbsp;hazneye&amp;nbsp;sahip,&amp;nbsp;saatlik&amp;nbsp;215&amp;nbsp;m3&lt;/p&gt;&lt;p&gt;çekim&amp;nbsp;hacmi&amp;nbsp;ile&amp;nbsp;kompakt&amp;nbsp;kolay&amp;nbsp;taşınabilir&amp;nbsp;toz&amp;nbsp;emme&amp;nbsp;makinesi.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;400&amp;nbsp;x&amp;nbsp;400&amp;nbsp;x&amp;nbsp;750&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Çekiş&amp;nbsp;Hortumu&amp;nbsp;(Ø)&amp;nbsp;100&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Hortum&amp;nbsp;Uzunluğu&amp;nbsp;2000&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Çekiş&amp;nbsp;Gücü&amp;nbsp;215&amp;nbsp;m3/h&lt;/p&gt;&lt;p&gt;Vakum&amp;nbsp;Maksimum&amp;nbsp;25&amp;nbsp;kPa&lt;/p&gt;&lt;p&gt;Filtre&amp;nbsp;Yüzeyi&amp;nbsp;0.3&amp;nbsp;m2&lt;/p&gt;&lt;p&gt;Depolama&amp;nbsp;Hacmi&amp;nbsp;65&amp;nbsp;L&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;1200&amp;nbsp;W&amp;nbsp;230&amp;nbsp;V&amp;nbsp;~&amp;nbsp;50&amp;nbsp;Hz&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;6&amp;nbsp;/&amp;nbsp;8&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5906306901&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>10576.16</price1>
@@ -205582,7 +205582,7 @@ GBH 1-52</label>
     <id>78812</id>
     <code>5906307901</code>
     <label>DC500 TOZ EMME MAKİNASI</label>
-    <stock>143</stock>
+    <stock>142</stock>
     <details>&lt;h3&gt;DC500 TOZ EMME MAKİNASI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Toz&amp;nbsp;Emme&amp;nbsp;Makinesi&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Hareketli&amp;nbsp;tekerleri&amp;nbsp;sayesinde&amp;nbsp;kolay&amp;nbsp;taşınabilen,&amp;nbsp;filtre&amp;nbsp;torbasının&amp;nbsp;asılması&amp;nbsp;için&amp;nbsp;kollu&lt;/p&gt;&lt;p&gt;stabil&amp;nbsp;metal&amp;nbsp;tasarım,&amp;nbsp;100&amp;nbsp;mm&amp;nbsp;hortum&amp;nbsp;bağlantılı&amp;nbsp;esnek&amp;nbsp;2&amp;nbsp;metre&amp;nbsp;çekiş&amp;nbsp;hortumu&amp;nbsp;ile&lt;/p&gt;&lt;p&gt;tasarlanmış,&amp;nbsp;75&amp;nbsp;litre&amp;nbsp;toplama&amp;nbsp;kapasiteli&amp;nbsp;toz&amp;nbsp;emme&amp;nbsp;makinesi.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;650&amp;nbsp;x&amp;nbsp;446&amp;nbsp;x&amp;nbsp;1430&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Çekiş&amp;nbsp;Hortumu&amp;nbsp;(Ø)&amp;nbsp;100&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Hortum&amp;nbsp;Uzunluğu&amp;nbsp;2000&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Çekiş&amp;nbsp;Gücü&amp;nbsp;1150&amp;nbsp;m3/saat&lt;/p&gt;&lt;p&gt;Vakum&amp;nbsp;Maksimum&amp;nbsp;900&amp;nbsp;Pa&lt;/p&gt;&lt;p&gt;Filtre&amp;nbsp;Yüzeyi&amp;nbsp;Yaklaşık&amp;nbsp;1&amp;nbsp;m2&lt;/p&gt;&lt;p&gt;Depolama&amp;nbsp;Hacmi&amp;nbsp;75&amp;nbsp;L&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;550&amp;nbsp;W&amp;nbsp;230&amp;nbsp;V&amp;nbsp;~&amp;nbsp;50&amp;nbsp;Hz&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;14&amp;nbsp;/&amp;nbsp;16&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5906307901&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>18210.36</price1>
@@ -206282,7 +206282,7 @@ GBH 1-52</label>
     <id>78841</id>
     <code>5908206901</code>
     <label>AB1900 ELEKTRİKLİ KIRICI</label>
-    <stock>110</stock>
+    <stock>310</stock>
     <details>&lt;h3&gt;AB1900 ELEKTRİKLİ KIRICI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Elektrikli&amp;nbsp;Kırıcı&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;1900&amp;nbsp;watt&amp;nbsp;motora&amp;nbsp;sahip,&amp;nbsp;60&amp;nbsp;joule&amp;nbsp;darbe&amp;nbsp;gücü&amp;nbsp;ile&amp;nbsp;dakikada&amp;nbsp;2000&amp;nbsp;vuruşa&lt;/p&gt;&lt;p&gt;ulaşarak&amp;nbsp;en&amp;nbsp;zor&amp;nbsp;kırımları&amp;nbsp;kolayca&amp;nbsp;tamamlar.&amp;nbsp;Kolay&amp;nbsp;sabit&amp;nbsp;tutuş&amp;nbsp;için&amp;nbsp;özel&lt;/p&gt;&lt;p&gt;kolu&amp;nbsp;mevcuttur.&amp;nbsp;Anahtarsız&amp;nbsp;uç&amp;nbsp;değiştirme&amp;nbsp;imkanı&amp;nbsp;sunan&amp;nbsp;özel&amp;nbsp;mandren&amp;nbsp;ile&lt;/p&gt;&lt;p&gt;donatılmıştır.&amp;nbsp;Kilitleme&amp;nbsp;düğmesi&amp;nbsp;ve&amp;nbsp;titreşim&amp;nbsp;önleyici&amp;nbsp;tutma&amp;nbsp;kolu&amp;nbsp;sayesinde&lt;/p&gt;&lt;p&gt;konforlu&amp;nbsp;bir&amp;nbsp;kullanım&amp;nbsp;sağlar.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;674&amp;nbsp;x&amp;nbsp;155.3&amp;nbsp;x&amp;nbsp;264.3&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Darbe&amp;nbsp;Kuvveti&amp;nbsp;60&amp;nbsp;joule&lt;/p&gt;&lt;p&gt;Darbe&amp;nbsp;Derecesi&amp;nbsp;2000&amp;nbsp;bpm&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;16.5&amp;nbsp;/&amp;nbsp;22&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;1900&amp;nbsp;W&amp;nbsp;230&amp;nbsp;V&amp;nbsp;~&amp;nbsp;50&amp;nbsp;Hz&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5908206901&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>12736.08</price1>
@@ -206307,7 +206307,7 @@ GBH 1-52</label>
     <id>78842</id>
     <code>5904610903</code>
     <label>HP1200S ZEMİN SIKIŞTIRMA MAKİNASI</label>
-    <stock>135</stock>
+    <stock>134</stock>
     <details>&lt;h3&gt;HP1200S ZEMİN SIKIŞTIRMA MAKİNASI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Zemin&amp;nbsp;Sıkıştırma&amp;nbsp;Makinesi&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Kavisli&amp;nbsp;kenarlara&amp;nbsp;sahip,&amp;nbsp;450&amp;nbsp;x&amp;nbsp;350&amp;nbsp;mm&amp;nbsp;ölçülerindeki&amp;nbsp;sağlam&amp;nbsp;çelik&amp;nbsp;taban&lt;/p&gt;&lt;p&gt;plakası,&amp;nbsp;farklı&amp;nbsp;zeminlerde&amp;nbsp;eşit&amp;nbsp;ve&amp;nbsp;güçlü&amp;nbsp;bir&amp;nbsp;sıkıştırma&amp;nbsp;sağlar.&amp;nbsp;Kendi&amp;nbsp;kendini&lt;/p&gt;&lt;p&gt;temizleyen&amp;nbsp;taban&amp;nbsp;yapısı,&amp;nbsp;çalışma&amp;nbsp;sırasında&amp;nbsp;kir&amp;nbsp;ve&amp;nbsp;kalıntı&amp;nbsp;birikimini&amp;nbsp;en&amp;nbsp;aza&lt;/p&gt;&lt;p&gt;indirirken,&amp;nbsp;blok&amp;nbsp;döşeme&amp;nbsp;uygulamaları&amp;nbsp;için&amp;nbsp;özel&amp;nbsp;olarak&amp;nbsp;tasarlanmış&amp;nbsp;kauçuk&lt;/p&gt;&lt;p&gt;minder&amp;nbsp;ise&amp;nbsp;yüzeylere&amp;nbsp;zarar&amp;nbsp;vermeden&amp;nbsp;güvenli&amp;nbsp;çalışma&amp;nbsp;imkanı&amp;nbsp;sunar.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;1040&amp;nbsp;x&amp;nbsp;4&amp;nbsp;00&amp;nbsp;x&amp;nbsp;890&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Plaka&amp;nbsp;Boyutu&amp;nbsp;450&amp;nbsp;x&amp;nbsp;350&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Sıkıştırma&amp;nbsp;Basıncı&amp;nbsp;15.000&amp;nbsp;N&lt;/p&gt;&lt;p&gt;İlerleme&amp;nbsp;Hızı&amp;nbsp;25&amp;nbsp;m/dak&lt;/p&gt;&lt;p&gt;Çalışma&amp;nbsp;Hızı&amp;nbsp;600&amp;nbsp;m2/s&lt;/p&gt;&lt;p&gt;Sıkıştırma&amp;nbsp;Derinliği&amp;nbsp;25&amp;nbsp;cm&lt;/p&gt;&lt;p&gt;Silindir&amp;nbsp;Hacmi&amp;nbsp;196&amp;nbsp;cm3&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;6.5&amp;nbsp;Hp&amp;nbsp;4&amp;nbsp;Zamanlı&amp;nbsp;Benzinli&amp;nbsp;Motor&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;58&amp;nbsp;/&amp;nbsp;60.5&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5904610903&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>25881.8</price1>
@@ -206332,7 +206332,7 @@ GBH 1-52</label>
     <id>78843</id>
     <code>5904611903</code>
     <label>HP1800S ZEMİN SIKIŞTIRMA MAKİNASI</label>
-    <stock>99</stock>
+    <stock>98</stock>
     <details>&lt;h3&gt;HP1800S ZEMİN SIKIŞTIRMA MAKİNASI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Zemin&amp;nbsp;Sıkıştırma&amp;nbsp;Makinesi&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Kavisli&amp;nbsp;kenarlara&amp;nbsp;sahip,&amp;nbsp;550&amp;nbsp;x&amp;nbsp;440&amp;nbsp;mm&amp;nbsp;ölçülerindeki&amp;nbsp;sağlam&amp;nbsp;çelik&amp;nbsp;taban&lt;/p&gt;&lt;p&gt;plakası,&amp;nbsp;farklı&amp;nbsp;zeminlerde&amp;nbsp;eşit&amp;nbsp;ve&amp;nbsp;güçlü&amp;nbsp;bir&amp;nbsp;sıkıştırma&amp;nbsp;sağlar.&amp;nbsp;Kendi&amp;nbsp;kendini&lt;/p&gt;&lt;p&gt;temizleyen&amp;nbsp;taban&amp;nbsp;yapısı,&amp;nbsp;çalışma&amp;nbsp;sırasında&amp;nbsp;kir&amp;nbsp;ve&amp;nbsp;kalıntı&amp;nbsp;birikimini&amp;nbsp;en&amp;nbsp;aza&lt;/p&gt;&lt;p&gt;indirirken,&amp;nbsp;blok&amp;nbsp;döşeme&amp;nbsp;uygulamaları&amp;nbsp;için&amp;nbsp;özel&amp;nbsp;olarak&amp;nbsp;tasarlanmış&amp;nbsp;kauçuk&lt;/p&gt;&lt;p&gt;minder&amp;nbsp;ise&amp;nbsp;yüzeylere&amp;nbsp;zarar&amp;nbsp;vermeden&amp;nbsp;güvenli&amp;nbsp;çalışma&amp;nbsp;imkanı&amp;nbsp;sunar.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;1025&amp;nbsp;x&amp;nbsp;440&amp;nbsp;x&amp;nbsp;930&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Plaka&amp;nbsp;Boyutu&amp;nbsp;550&amp;nbsp;x&amp;nbsp;440&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Sıkıştırma&amp;nbsp;Basıncı&amp;nbsp;23.000&amp;nbsp;N&lt;/p&gt;&lt;p&gt;İlerleme&amp;nbsp;Hızı&amp;nbsp;25&amp;nbsp;m/dak&lt;/p&gt;&lt;p&gt;Çalışma&amp;nbsp;Hızı&amp;nbsp;650&amp;nbsp;m2/s&lt;/p&gt;&lt;p&gt;Sıkıştırma&amp;nbsp;Derinliği&amp;nbsp;30&amp;nbsp;cm&lt;/p&gt;&lt;p&gt;Silindir&amp;nbsp;Hacmi&amp;nbsp;196&amp;nbsp;cm3&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;6.5&amp;nbsp;Hp&amp;nbsp;4&amp;nbsp;Zamanlı&amp;nbsp;Benzinli&amp;nbsp;Motor&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;84&amp;nbsp;/&amp;nbsp;90&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5904611903&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>33329.8</price1>
@@ -216207,7 +216207,7 @@ GBH 1-52</label>
     <id>79332</id>
     <code>RYN11450</code>
     <label>RAYNO LAZER ÇİZGİ HİZALAMA</label>
-    <stock>2075</stock>
+    <stock>275</stock>
     <details />
     <currency>TRL</currency>
     <price1>1481.76</price1>
@@ -216282,7 +216282,7 @@ GBH 1-52</label>
     <id>79335</id>
     <code>RYN11453</code>
     <label>RAYNO LAZER METRE 100 M</label>
-    <stock>2199</stock>
+    <stock>43</stock>
     <details />
     <currency>TRL</currency>
     <price1>1176</price1>
@@ -226707,7 +226707,7 @@ GBH 1-52</label>
     <id>80062</id>
     <code>RYN11700</code>
     <label>RAYNO PRO.6+1 ZR CIRT ZIMPARA 150mm Kum:40</label>
-    <stock>27300</stock>
+    <stock>26300</stock>
     <details />
     <currency>TRL</currency>
     <price1>8.7024</price1>
@@ -236707,7 +236707,7 @@ GBH 1-52</label>
     <id>80964</id>
     <code>RYN12502</code>
     <label>RAYNO TELESKOPİK MERDİVEN 290cm (10 BASAMAK)</label>
-    <stock>110</stock>
+    <stock>128</stock>
     <details />
     <currency>TRL</currency>
     <price1>3998.4</price1>
@@ -237482,7 +237482,7 @@ GBH 1-52</label>
     <id>81024</id>
     <code>5907908901</code>
     <label>DH2280 ELEKTRİKLİ KIRICI DELİCİ</label>
-    <stock>0</stock>
+    <stock>2200</stock>
     <details />
     <currency>TRL</currency>
     <price1>4655</price1>
@@ -237507,7 +237507,7 @@ GBH 1-52</label>
     <id>81025</id>
     <code>5907910901</code>
     <label>DH2300 ELEKTRİKLİ KIRICI DELİCİ</label>
-    <stock>0</stock>
+    <stock>500</stock>
     <details />
     <currency>TRL</currency>
     <price1>5288.08</price1>
@@ -237532,7 +237532,7 @@ GBH 1-52</label>
     <id>81026</id>
     <code>5908212901</code>
     <label>AB2000 ELEKTRİKLİ KIRICI</label>
-    <stock>0</stock>
+    <stock>200</stock>
     <details />
     <currency>TRL</currency>
     <price1>11730.6</price1>
@@ -240098,6 +240098,31 @@ GBH 1-52</label>
     <cashDiscount>0</cashDiscount>
     <creditCardDiscount>0</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
+    <picture1 />
+    <picture2 />
+    <picture3 />
+    <picture4 />
+  </item>
+  <item>
+    <id>82185</id>
+    <code>88002186</code>
+    <label>SCHEPPACH ÜST ŞERİT BANT MAKARASI</label>
+    <stock>0</stock>
+    <details />
+    <currency>TRL</currency>
+    <price1>1570.8</price1>
+    <tax>20</tax>
+    <barcode>uyl260920269999605</barcode>
+    <brand>SCHEPPACH AKSESUAR</brand>
+    <mainCategory>Elektrikli El Aletleri</mainCategory>
+    <category>Yedek Parça ve Aksesuarlar</category>
+    <unit>ADET</unit>
+    <coefficient>0</coefficient>
+    <listPrice>1570.8</listPrice>
+    <discount>0</discount>
+    <cashDiscount>0</cashDiscount>
+    <creditCardDiscount>0</creditCardDiscount>
+    <vatIncluded>1884.96</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
