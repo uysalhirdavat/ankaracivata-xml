@@ -10942,6 +10942,7 @@
     }
   ],
   "68744": [],
+  "68747": [],
   "68748": [],
   "68756": [],
   "68757": [],
@@ -23189,6 +23190,20 @@
   "82141": [],
   "82142": [],
   "82143": [],
+  "82144": [
+    {
+      "anaResim": true,
+      "resimYolu": "urun-detay/resimler/8c50daeb-3cb0-431d-b186-8a2cb45c71de.jpeg",
+      "sira": 0
+    }
+  ],
+  "82145": [
+    {
+      "anaResim": true,
+      "resimYolu": "urun-detay/resimler/f1eb42f9-eede-4d26-9fd6-8c0521152136.jpeg",
+      "sira": 0
+    }
+  ],
   "82148": [],
   "82155": [],
   "82156": [],
@@ -23214,6 +23229,43 @@
   "82185": [],
   "82188": [],
   "82193": [],
+  "82199": [
+    {
+      "anaResim": true,
+      "resimYolu": "urun-detay/resimler/59e39a95-dac6-4f4b-ae53-5ce1843277f2.png",
+      "sira": 0
+    },
+    {
+      "anaResim": false,
+      "resimYolu": "urun-detay/resimler/9446a496-3bd7-407e-a48c-356f3a16fb5a.jpg",
+      "sira": 1
+    },
+    {
+      "anaResim": false,
+      "resimYolu": "urun-detay/resimler/fb2711d4-0612-43f6-9b8e-6418a6e9e3d5.jpg",
+      "sira": 2
+    },
+    {
+      "anaResim": false,
+      "resimYolu": "urun-detay/resimler/5023a692-8316-4702-a936-febc840b1d3c.jpg",
+      "sira": 3
+    },
+    {
+      "anaResim": false,
+      "resimYolu": "urun-detay/resimler/eaee6f90-52eb-48e7-a3d0-a87b6eae0425.jpg",
+      "sira": 4
+    },
+    {
+      "anaResim": false,
+      "resimYolu": "urun-detay/resimler/340b8ef5-e00f-4733-9be8-1a0b9c86128a.jpg",
+      "sira": 5
+    },
+    {
+      "anaResim": false,
+      "resimYolu": "urun-detay/resimler/9295fbf1-cedb-4496-b531-faecacedb550.jpg",
+      "sira": 6
+    }
+  ],
   "8220": [],
   "82201": [],
   "82202": [],
@@ -23252,6 +23304,49 @@
   "82237": [],
   "82238": [],
   "82239": [],
+  "82242": [],
+  "82243": [
+    {
+      "anaResim": true,
+      "resimYolu": "urun_resimleri/0.601.065.602.jpg",
+      "sira": 0
+    }
+  ],
+  "82244": [
+    {
+      "anaResim": true,
+      "resimYolu": "urun_resimleri/0.601.B59.000.jpg",
+      "sira": 0
+    }
+  ],
+  "82245": [
+    {
+      "anaResim": true,
+      "resimYolu": "urun_resimleri/0.601.9L7.001.jpg",
+      "sira": 0
+    }
+  ],
+  "82246": [
+    {
+      "anaResim": true,
+      "resimYolu": "urun_resimleri/0.601.B30.600.jpg",
+      "sira": 0
+    }
+  ],
+  "82247": [
+    {
+      "anaResim": true,
+      "resimYolu": "urun_resimleri/0.601.9N4.101.jpg",
+      "sira": 0
+    }
+  ],
+  "82248": [
+    {
+      "anaResim": true,
+      "resimYolu": "urun_resimleri/0.601.078.100.jpg",
+      "sira": 0
+    }
+  ],
   "8240": [],
   "8242": [],
   "8243": [],
