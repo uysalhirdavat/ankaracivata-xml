@@ -4679,7 +4679,7 @@
     <id>827</id>
     <code>AYBOLT14E</code>
     <label>14mm ERKEK AYBOLT DIN:580</label>
-    <stock>0</stock>
+    <stock>125</stock>
     <details>&lt;h3&gt;14mm ERKEK AYBOLT DIN:580&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(214, 223, 236); color: rgb(51, 65, 85);"&gt;14mm&amp;nbsp;ERKEK&amp;nbsp;AYBOLT&amp;nbsp;DIN:580&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>39.4625</price1>
@@ -6229,7 +6229,7 @@
     <id>2520</id>
     <code>MVÇ5525</code>
     <label>5.5 * 25 M.U. ÇATI VİDASI DIN:7504K</label>
-    <stock>1134200</stock>
+    <stock>1128800</stock>
     <details>&lt;h3&gt;5.5 * 25 M.U. ÇATI VİDASI DIN:7504K&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(215, 225, 240); color: rgb(51, 65, 85);"&gt;5.5&amp;nbsp;*&amp;nbsp;25&amp;nbsp;M.U.&amp;nbsp;ÇATI&amp;nbsp;VİDASI&amp;nbsp;DIN:7504K&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.150414</price1>
@@ -7404,7 +7404,7 @@
     <id>2572</id>
     <code>MVP3913</code>
     <label>3.9 * 13 YPM YILDIZ PUL BAŞLI VİDA</label>
-    <stock>177500</stock>
+    <stock>162500</stock>
     <details>&lt;h3&gt;3.9 * 13 YPM YILDIZ PUL BAŞLI VİDA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(209, 213, 219); color: rgb(51, 65, 85);"&gt;3.9&amp;nbsp;*&amp;nbsp;13&amp;nbsp;YPM&amp;nbsp;YILDIZ&amp;nbsp;PUL&amp;nbsp;BAŞLI&amp;nbsp;VİDA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.302128</price1>
@@ -8279,7 +8279,7 @@
     <id>2609</id>
     <code>MVSUA3525</code>
     <label>3,5 * 25 SIK DİŞLİ ALÇIPAN VİDA</label>
-    <stock>2443780</stock>
+    <stock>2427780</stock>
     <details>&lt;h3&gt;3,5 * 25 SIK DİŞLİ ALÇIPAN VİDA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(211, 217, 225); color: rgb(51, 65, 85);"&gt;3,5&amp;nbsp;*&amp;nbsp;25&amp;nbsp;SIK&amp;nbsp;DİŞLİ&amp;nbsp;ALÇIPAN&amp;nbsp;VİDA&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.268318</price1>
@@ -16579,7 +16579,7 @@
     <id>4484</id>
     <code>DB14110</code>
     <label>MM14*110 BORULU DÜBEL</label>
-    <stock>3500</stock>
+    <stock>8125</stock>
     <details>&lt;h3&gt;MM14*110 BORULU DÜBEL&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;MM14*110&amp;nbsp;BORULU&amp;nbsp;DÜBEL&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>33.6</price1>
@@ -20954,7 +20954,7 @@
     <id>6433</id>
     <code>DÜZGRESÖRLÜK10</code>
     <label>M10 DÜZ GRESÖRLÜK</label>
-    <stock>4600</stock>
+    <stock>0</stock>
     <details />
     <currency>TRL</currency>
     <price1>4.401</price1>
@@ -21379,7 +21379,7 @@
     <id>6634</id>
     <code>DKK06</code>
     <label>KAPALI KANCALI DÜBEL MM 6</label>
-    <stock>2281</stock>
+    <stock>22281</stock>
     <details>&lt;h3&gt;KAPALI KANCALI DÜBEL MM 6&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;KAPALI&amp;nbsp;KANCALI&amp;nbsp;DÜBEL&amp;nbsp;MM&amp;nbsp;6&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>7.84</price1>
@@ -21654,7 +21654,7 @@
     <id>6799</id>
     <code>DAK06</code>
     <label>AÇIK KANCALI DÜBEL MM6</label>
-    <stock>2000</stock>
+    <stock>9000</stock>
     <details>&lt;h3&gt;AÇIK KANCALI DÜBEL MM6&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;AÇIK&amp;nbsp;KANCALI&amp;nbsp;DÜBEL&amp;nbsp;MM6&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>7.616</price1>
@@ -24079,7 +24079,7 @@
     <id>7718</id>
     <code>MMS04B</code>
     <label>M 4 DIN934 SOMUN BEYAZ</label>
-    <stock>523100</stock>
+    <stock>502435</stock>
     <details>&lt;h3&gt;M 4 DIN934 SOMUN BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;M&amp;nbsp;4&amp;nbsp;DIN934&amp;nbsp;SOMUN&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.186228</price1>
@@ -70406,7 +70406,7 @@ GBH 1-52</label>
     <code>0.611.253.703</code>
     <label>GBH 2-26 DRE Kırıcı- Delici
 GBH 2-26 DRE Kırıcı-</label>
-    <stock>759</stock>
+    <stock>756</stock>
     <details />
     <currency>TRL</currency>
     <price1>6500.5875</price1>
@@ -155607,7 +155607,7 @@ GBH 1-52</label>
     <id>55104</id>
     <code>NHBİMB0835S</code>
     <label>M8x35 7991 FT 010.9 PN NORM CİVATA</label>
-    <stock>10000</stock>
+    <stock>0</stock>
     <details />
     <currency>TRL</currency>
     <price1>1.87836</price1>
@@ -189207,7 +189207,7 @@ GBH 1-52</label>
     <id>76787</id>
     <code>2.608.706.924</code>
     <label>SDSplus hammer drill bit 5X 14x210</label>
-    <stock>88</stock>
+    <stock>87</stock>
     <details />
     <currency>TRL</currency>
     <price1>351.8625</price1>
@@ -191632,7 +191632,7 @@ GBH 1-52</label>
     <id>77989</id>
     <code>RYN10682</code>
     <label>RAYNO SAÇAKLI DAİRE  FIRÇA 150 MM</label>
-    <stock>917</stock>
+    <stock>902</stock>
     <details />
     <currency>TRL</currency>
     <price1>123.310656</price1>
@@ -205432,7 +205432,7 @@ GBH 1-52</label>
     <id>78805</id>
     <code>5901407901</code>
     <label>DECO-XLS PEDALLI TEZGAH TİPİ TESTERE</label>
-    <stock>70</stock>
+    <stock>65</stock>
     <details>&lt;h3&gt;DECO-XLS PEDALLI TEZGAH TİPİ TESTERE&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Tezgah&amp;nbsp;Dekupaj&amp;nbsp;Testere&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Karmaşık&amp;nbsp;konturlar,&amp;nbsp;ahşap,&amp;nbsp;plastik,&amp;nbsp;metal,&amp;nbsp;pleksiglas,&amp;nbsp;alçı&amp;nbsp;vb&amp;nbsp;ince&lt;/p&gt;&lt;p&gt;detaylarda&amp;nbsp;hassas&amp;nbsp;kesimler&amp;nbsp;sağlar,&amp;nbsp;ayak&amp;nbsp;pedal&amp;nbsp;anahtarı&amp;nbsp;ile&amp;nbsp;kolayca&lt;/p&gt;&lt;p&gt;kontrol&amp;nbsp;edilebilir,&amp;nbsp;45&amp;nbsp;derece&amp;nbsp;kadar&amp;nbsp;ayarlanabilir&amp;nbsp;alüminyum&amp;nbsp;çalışma&lt;/p&gt;&lt;p&gt;masasına&amp;nbsp;sahip,&amp;nbsp;esnek&amp;nbsp;ve&amp;nbsp;büyük&amp;nbsp;led&amp;nbsp;çalışma&amp;nbsp;lambası&amp;nbsp;ile&amp;nbsp;tasarlanmış&lt;/p&gt;&lt;p&gt;pedallı&amp;nbsp;dekupaj&amp;nbsp;testere.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;630&amp;nbsp;x&amp;nbsp;295&amp;nbsp;x&amp;nbsp;370&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Tezgah&amp;nbsp;Boyutu&amp;nbsp;255&amp;nbsp;x&amp;nbsp;415&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Tezgah&amp;nbsp;Eğim&amp;nbsp;Açısı&amp;nbsp;45°&lt;/p&gt;&lt;p&gt;Strok&amp;nbsp;Hızı&amp;nbsp;500&amp;nbsp;–&amp;nbsp;1700&amp;nbsp;rpm&lt;/p&gt;&lt;p&gt;Kesim&amp;nbsp;Yük./&amp;nbsp;Der.&amp;nbsp;50&amp;nbsp;/&amp;nbsp;406&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;120&amp;nbsp;W&amp;nbsp;230&amp;nbsp;V&amp;nbsp;~&amp;nbsp;50&amp;nbsp;Hz&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;13.3&amp;nbsp;/&amp;nbsp;14.9&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5901407901&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>9421.72</price1>
@@ -205457,7 +205457,7 @@ GBH 1-52</label>
     <id>78806</id>
     <code>5901514901</code>
     <label>HBS261 ŞERİT TESTERE</label>
-    <stock>11</stock>
+    <stock>6</stock>
     <details>&lt;h3&gt;HBS261 ŞERİT TESTERE&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Şerit&amp;nbsp;Testere&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Çapraz&amp;nbsp;kesme&amp;nbsp;mastarı,&amp;nbsp;döner&amp;nbsp;çalışma&amp;nbsp;masası&amp;nbsp;ve&amp;nbsp;geniş&amp;nbsp;açılabilir&lt;/p&gt;&lt;p&gt;çalışma&amp;nbsp;tablası&amp;nbsp;gibi&amp;nbsp;özellikleri,&amp;nbsp;serbest&amp;nbsp;biçimli&amp;nbsp;kesimlerden&amp;nbsp;düz&amp;nbsp;ve&amp;nbsp;eğimli&lt;/p&gt;&lt;p&gt;kesimlere&amp;nbsp;kadar&amp;nbsp;çok&amp;nbsp;yönlü&amp;nbsp;kesme&amp;nbsp;seçeneklerine&amp;nbsp;olanak&amp;nbsp;tanırken&amp;nbsp;hassas&lt;/p&gt;&lt;p&gt;işler&amp;nbsp;için&amp;nbsp;iki&amp;nbsp;defa&amp;nbsp;kenetlenebilen&amp;nbsp;paralel&amp;nbsp;dayanak&amp;nbsp;ile&amp;nbsp;iki&amp;nbsp;devirli&amp;nbsp;motora&lt;/p&gt;&lt;p&gt;sahip&amp;nbsp;kompakt&amp;nbsp;taşınabilir&amp;nbsp;şerit&amp;nbsp;testere&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;570&amp;nbsp;x&amp;nbsp;475&amp;nbsp;x&amp;nbsp;845&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Tabla&amp;nbsp;Ölçüleri&amp;nbsp;307&amp;nbsp;x&amp;nbsp;315&amp;nbsp;-&amp;nbsp;520&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Tabla&amp;nbsp;Eğim&amp;nbsp;Açısı&amp;nbsp;45°&lt;/p&gt;&lt;p&gt;Testere&amp;nbsp;Bandı&amp;nbsp;Uzunluğu&amp;nbsp;1790&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;İki&amp;nbsp;Kademeli&amp;nbsp;Testere&lt;/p&gt;&lt;p&gt;Bandı&amp;nbsp;Hızı&amp;nbsp;720-1000&amp;nbsp;m/dak&lt;/p&gt;&lt;p&gt;Kesim&amp;nbsp;Yük.&amp;nbsp;/&amp;nbsp;Gen.&amp;nbsp;130&amp;nbsp;/&amp;nbsp;245&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;550&amp;nbsp;W&amp;nbsp;230&amp;nbsp;V&amp;nbsp;~&amp;nbsp;50&amp;nbsp;Hz&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;22&amp;nbsp;/&amp;nbsp;24&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5901514901&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>14113.96</price1>
@@ -205607,7 +205607,7 @@ GBH 1-52</label>
     <id>78813</id>
     <code>5902307901</code>
     <label>DM500T AHŞAP TORNA TEZGAHI</label>
-    <stock>27</stock>
+    <stock>22</stock>
     <details>&lt;h3&gt;DM500T AHŞAP TORNA TEZGAHI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Ahşap&amp;nbsp;Torna&amp;nbsp;Tezgahı&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;175&amp;nbsp;mm&amp;nbsp;yatak&amp;nbsp;yüksekliğine&amp;nbsp;sahip,&amp;nbsp;maximum&amp;nbsp;350&amp;nbsp;x&amp;nbsp;500&amp;nbsp;mm&amp;nbsp;parçaları&lt;/p&gt;&lt;p&gt;kolaylıkla&amp;nbsp;işleyebileceğiniz,&amp;nbsp;4&amp;nbsp;farklı&amp;nbsp;hız&amp;nbsp;devrinde&amp;nbsp;çalışabilen&amp;nbsp;400&amp;nbsp;W&lt;/p&gt;&lt;p&gt;endüksiyon&amp;nbsp;motora&amp;nbsp;sahip,&amp;nbsp;ayarlanabilir&amp;nbsp;destek&amp;nbsp;yüzeyli&amp;nbsp;takım&amp;nbsp;mesnedi&amp;nbsp;ile&lt;/p&gt;&lt;p&gt;tasarlanmış&amp;nbsp;sağlam&amp;nbsp;çelik&amp;nbsp;yataklı&amp;nbsp;kompakt&amp;nbsp;taşınabilir&amp;nbsp;ahşap&amp;nbsp;torna&amp;nbsp;tezgahı.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;890&amp;nbsp;x&amp;nbsp;325&amp;nbsp;x&amp;nbsp;415&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Mil&amp;nbsp;Yüksekliği&amp;nbsp;175&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Mil&amp;nbsp;Deviri&amp;nbsp;890&amp;nbsp;/&amp;nbsp;1260&amp;nbsp;/&amp;nbsp;1760&amp;nbsp;/&amp;nbsp;2600&amp;nbsp;rpm&lt;/p&gt;&lt;p&gt;Mil&amp;nbsp;Disk&amp;nbsp;Çapı&amp;nbsp;(Ø)&amp;nbsp;M18&amp;nbsp;x&amp;nbsp;2.5&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;İşleme&amp;nbsp;Çapı&amp;nbsp;(Ø)&amp;nbsp;350&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;İşleme&amp;nbsp;Genişliği&amp;nbsp;500&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;400&amp;nbsp;W&amp;nbsp;230&amp;nbsp;V&amp;nbsp;~&amp;nbsp;50&amp;nbsp;Hz&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;18&amp;nbsp;/&amp;nbsp;19&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5902307901&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>13704.32</price1>
@@ -205782,7 +205782,7 @@ GBH 1-52</label>
     <id>78820</id>
     <code>5903306901</code>
     <label>BTS900 BANT VE DİSK ZIMPARA MAKİNASI</label>
-    <stock>354</stock>
+    <stock>349</stock>
     <details>&lt;h3&gt;BTS900 BANT VE DİSK ZIMPARA MAKİNASI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Bant&amp;nbsp;ve&amp;nbsp;Disk&amp;nbsp;Zımpara&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Çeşitli&amp;nbsp;projeleriniz&amp;nbsp;için&amp;nbsp;100&amp;nbsp;mm&amp;nbsp;genişliğinde&amp;nbsp;bant&amp;nbsp;zımpara&amp;nbsp;ile,&amp;nbsp;düz&amp;nbsp;yataklı&lt;/p&gt;&lt;p&gt;zımparalamalarınıza&amp;nbsp;kolaylık&amp;nbsp;sağlarken,&amp;nbsp;yatay&amp;nbsp;konumdan&amp;nbsp;dikey&amp;nbsp;konuma&lt;/p&gt;&lt;p&gt;90&amp;nbsp;derece&amp;nbsp;ayarlama&amp;nbsp;yaparak&amp;nbsp;zımpara&amp;nbsp;yapabileceğiniz,&amp;nbsp;bant&amp;nbsp;zımpara&lt;/p&gt;&lt;p&gt;sistemi&amp;nbsp;ve&amp;nbsp;150&amp;nbsp;mm&amp;nbsp;çapa&amp;nbsp;sahip&amp;nbsp;disk&amp;nbsp;zımpara&amp;nbsp;kombinasyonu&amp;nbsp;olan,&amp;nbsp;pres&lt;/p&gt;&lt;p&gt;dökümden&amp;nbsp;yapılmış&amp;nbsp;bu&amp;nbsp;makine,&amp;nbsp;asenkron&amp;nbsp;motor&amp;nbsp;ile&amp;nbsp;sessiz&amp;nbsp;bir&amp;nbsp;çalışma&lt;/p&gt;&lt;p&gt;sağlar.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;475&amp;nbsp;x&amp;nbsp;375&amp;nbsp;x&amp;nbsp;295&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Zımpara&amp;nbsp;Bandı&amp;nbsp;915&amp;nbsp;x&amp;nbsp;100&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Diski&amp;nbsp;Çapı&amp;nbsp;(Ø)&amp;nbsp;150&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Disk&amp;nbsp;Tabla&amp;nbsp;Eğim&amp;nbsp;Açısı&amp;nbsp;0°&amp;nbsp;-&amp;nbsp;45°&lt;/p&gt;&lt;p&gt;Bant&amp;nbsp;Hızı&amp;nbsp;450&amp;nbsp;rpm&lt;/p&gt;&lt;p&gt;Zımpara&amp;nbsp;Disk&amp;nbsp;Hızı&amp;nbsp;2980&amp;nbsp;rpm&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;370&amp;nbsp;W&amp;nbsp;230&amp;nbsp;V&amp;nbsp;~&amp;nbsp;50&amp;nbsp;Hz&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;12&amp;nbsp;/&amp;nbsp;14&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5903306901&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>9012.08</price1>
@@ -205832,7 +205832,7 @@ GBH 1-52</label>
     <id>78822</id>
     <code>5903409901</code>
     <label>OSM600 SALINIMLI SİLİNDİRİK ZIMPARA</label>
-    <stock>102</stock>
+    <stock>100</stock>
     <details>&lt;h3&gt;OSM600 SALINIMLI SİLİNDİRİK ZIMPARA&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Salınımlı&amp;nbsp;Silindirik&amp;nbsp;Zımpara&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Tamamen&amp;nbsp;alüminyum&amp;nbsp;dökümden&amp;nbsp;yapılan&amp;nbsp;çalışma&amp;nbsp;tezgahı,&amp;nbsp;aynı&amp;nbsp;zamanda&lt;/p&gt;&lt;p&gt;45&amp;nbsp;dereceye&amp;nbsp;kadar&amp;nbsp;da&amp;nbsp;ayarlanarak&amp;nbsp;hassas&amp;nbsp;tüm&amp;nbsp;işlerinize&amp;nbsp;kolaylık&amp;nbsp;sağlar,&lt;/p&gt;&lt;p&gt;erişilebilir&amp;nbsp;ve&amp;nbsp;toz&amp;nbsp;korumasını&amp;nbsp;barındıran&amp;nbsp;açma&amp;nbsp;/&amp;nbsp;kapama&amp;nbsp;şalterine&amp;nbsp;sahip,&lt;/p&gt;&lt;p&gt;dönen&amp;nbsp;titreşimli&amp;nbsp;merkezi&amp;nbsp;mil&amp;nbsp;ile&amp;nbsp;ister&amp;nbsp;bant&amp;nbsp;zımpara&amp;nbsp;ister&amp;nbsp;silindir&amp;nbsp;zımpara&lt;/p&gt;&lt;p&gt;olarak&amp;nbsp;kullanabileceğiniz&amp;nbsp;bir&amp;nbsp;kombine&amp;nbsp;zımpara&amp;nbsp;makinesidir.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;465&amp;nbsp;x&amp;nbsp;435&amp;nbsp;x&amp;nbsp;470&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Tezgah&amp;nbsp;Ölçüleri&amp;nbsp;400&amp;nbsp;x&amp;nbsp;407&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Taşlama&amp;nbsp;bandı&amp;nbsp;610&amp;nbsp;x&amp;nbsp;100&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Devir&amp;nbsp;Sayısı&amp;nbsp;2000&amp;nbsp;rpm&lt;/p&gt;&lt;p&gt;Titreşim&amp;nbsp;Stroğu&amp;nbsp;16&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Taş&amp;nbsp;Mil&amp;nbsp;Çapı&amp;nbsp;12.7&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;450&amp;nbsp;W&amp;nbsp;230&amp;nbsp;V&amp;nbsp;~&amp;nbsp;50&amp;nbsp;Hz&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;13.7&amp;nbsp;/&amp;nbsp;15.5&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5903409901&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>13331.92</price1>
@@ -206332,7 +206332,7 @@ GBH 1-52</label>
     <id>78843</id>
     <code>5904611903</code>
     <label>HP1800S ZEMİN SIKIŞTIRMA MAKİNASI</label>
-    <stock>96</stock>
+    <stock>94</stock>
     <details>&lt;h3&gt;HP1800S ZEMİN SIKIŞTIRMA MAKİNASI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;Zemin&amp;nbsp;Sıkıştırma&amp;nbsp;Makinesi&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Kavisli&amp;nbsp;kenarlara&amp;nbsp;sahip,&amp;nbsp;550&amp;nbsp;x&amp;nbsp;440&amp;nbsp;mm&amp;nbsp;ölçülerindeki&amp;nbsp;sağlam&amp;nbsp;çelik&amp;nbsp;taban&lt;/p&gt;&lt;p&gt;plakası,&amp;nbsp;farklı&amp;nbsp;zeminlerde&amp;nbsp;eşit&amp;nbsp;ve&amp;nbsp;güçlü&amp;nbsp;bir&amp;nbsp;sıkıştırma&amp;nbsp;sağlar.&amp;nbsp;Kendi&amp;nbsp;kendini&lt;/p&gt;&lt;p&gt;temizleyen&amp;nbsp;taban&amp;nbsp;yapısı,&amp;nbsp;çalışma&amp;nbsp;sırasında&amp;nbsp;kir&amp;nbsp;ve&amp;nbsp;kalıntı&amp;nbsp;birikimini&amp;nbsp;en&amp;nbsp;aza&lt;/p&gt;&lt;p&gt;indirirken,&amp;nbsp;blok&amp;nbsp;döşeme&amp;nbsp;uygulamaları&amp;nbsp;için&amp;nbsp;özel&amp;nbsp;olarak&amp;nbsp;tasarlanmış&amp;nbsp;kauçuk&lt;/p&gt;&lt;p&gt;minder&amp;nbsp;ise&amp;nbsp;yüzeylere&amp;nbsp;zarar&amp;nbsp;vermeden&amp;nbsp;güvenli&amp;nbsp;çalışma&amp;nbsp;imkanı&amp;nbsp;sunar.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;ÜRÜN&amp;nbsp;ÖZELLİKLERİ&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Boyutlar&amp;nbsp;(U&amp;nbsp;x&amp;nbsp;G&amp;nbsp;x&amp;nbsp;Y)&amp;nbsp;1025&amp;nbsp;x&amp;nbsp;440&amp;nbsp;x&amp;nbsp;930&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Plaka&amp;nbsp;Boyutu&amp;nbsp;550&amp;nbsp;x&amp;nbsp;440&amp;nbsp;mm&lt;/p&gt;&lt;p&gt;Sıkıştırma&amp;nbsp;Basıncı&amp;nbsp;23.000&amp;nbsp;N&lt;/p&gt;&lt;p&gt;İlerleme&amp;nbsp;Hızı&amp;nbsp;25&amp;nbsp;m/dak&lt;/p&gt;&lt;p&gt;Çalışma&amp;nbsp;Hızı&amp;nbsp;650&amp;nbsp;m2/s&lt;/p&gt;&lt;p&gt;Sıkıştırma&amp;nbsp;Derinliği&amp;nbsp;30&amp;nbsp;cm&lt;/p&gt;&lt;p&gt;Silindir&amp;nbsp;Hacmi&amp;nbsp;196&amp;nbsp;cm3&lt;/p&gt;&lt;p&gt;Motor&amp;nbsp;Gücü&amp;nbsp;6.5&amp;nbsp;Hp&amp;nbsp;4&amp;nbsp;Zamanlı&amp;nbsp;Benzinli&amp;nbsp;Motor&lt;/p&gt;&lt;p&gt;Net/Brüt&amp;nbsp;Ağırlık&amp;nbsp;84&amp;nbsp;/&amp;nbsp;90&amp;nbsp;kg&lt;/p&gt;&lt;p&gt;Ürün&amp;nbsp;Numarası&amp;nbsp;5904611903&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>33329.8</price1>
@@ -206957,7 +206957,7 @@ GBH 1-52</label>
     <id>78873</id>
     <code>0.601.9N2.122</code>
     <label>GDX 18V-285 Akülü Darbeli Somun Sıkma ( 2x2 ah)</label>
-    <stock>41</stock>
+    <stock>39</stock>
     <details />
     <currency>TRL</currency>
     <price1>9801</price1>
@@ -213857,7 +213857,7 @@ GBH 1-52</label>
     <id>79203</id>
     <code>1.600.A03.17V</code>
     <label>1/2 Cırcırlı Somun Sıkma</label>
-    <stock>4</stock>
+    <stock>0</stock>
     <details />
     <currency>TRL</currency>
     <price1>1001</price1>
@@ -220232,7 +220232,7 @@ GBH 1-52</label>
     <id>79647</id>
     <code>0.601.B56.001</code>
     <label>GCO 230 Profil Kesme Makinesi</label>
-    <stock>41</stock>
+    <stock>40</stock>
     <details />
     <currency>TRL</currency>
     <price1>9001.4155</price1>
@@ -237882,7 +237882,7 @@ GBH 1-52</label>
     <id>81075</id>
     <code>VİASS05050</code>
     <label>5*50 SUNTA VİDASI VİAS</label>
-    <stock>588800</stock>
+    <stock>524800</stock>
     <details />
     <currency>TRL</currency>
     <price1>0</price1>
