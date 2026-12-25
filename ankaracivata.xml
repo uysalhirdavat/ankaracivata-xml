@@ -332,7 +332,7 @@
     <stock>0</stock>
     <details>&lt;h3&gt;K 350*3,5*30 NK DÜZ KESİCİ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(209, 213, 219); color: rgb(51, 65, 85);"&gt;K&amp;nbsp;350*3,5*30&amp;nbsp;NK&amp;nbsp;DÜZ&amp;nbsp;KESİCİ&lt;/span&gt;&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
-    <price1>210.9228</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999013</barcode>
     <brand>KARBOSAN</brand>
@@ -340,11 +340,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>20</coefficient>
-    <listPrice>319.58</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>253.10736</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -1532,7 +1532,7 @@
     <stock>0</stock>
     <details>&lt;h3&gt;K 115*1.2*22.23 İNOX KESİCİ DİSK&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
-    <price1>19.9056</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999061</barcode>
     <brand>KARBOSAN</brand>
@@ -1540,11 +1540,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>300</coefficient>
-    <listPrice>30.16</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>23.88672</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -2807,7 +2807,7 @@
     <stock>0</stock>
     <details>&lt;h3&gt;K 115*22.23 FLAP DİSK 60 KUM ZR&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;sadasdasd&amp;nbsp;&lt;strong&gt;asdasdas&lt;/strong&gt;&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;&lt;u&gt;12312e&amp;nbsp;qwdasda&amp;nbsp;s&lt;/u&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
-    <price1>56.5356</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999111</barcode>
     <brand>KARBOSAN</brand>
@@ -2815,11 +2815,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>120</coefficient>
-    <listPrice>85.66</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>67.84272</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -3132,7 +3132,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>56.5356</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999124</barcode>
     <brand>KARBOSAN</brand>
@@ -3140,11 +3140,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>120</coefficient>
-    <listPrice>85.66</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>67.84272</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -3382,7 +3382,7 @@
     <stock>240</stock>
     <details />
     <currency>TRL</currency>
-    <price1>150.9222</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999134</barcode>
     <brand>KARBOSAN</brand>
@@ -3390,11 +3390,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>80</coefficient>
-    <listPrice>228.67</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>181.10664</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -3632,7 +3632,7 @@
     <stock>369</stock>
     <details />
     <currency>TRL</currency>
-    <price1>137.9862</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999144</barcode>
     <brand>KARBOSAN</brand>
@@ -3640,11 +3640,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>80</coefficient>
-    <listPrice>209.07</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>165.58344</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -4207,7 +4207,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>22.5654</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999166</barcode>
     <brand>KARBOSAN</brand>
@@ -4215,11 +4215,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>300</coefficient>
-    <listPrice>34.19</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>27.07848</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -4332,7 +4332,7 @@
     <stock>11</stock>
     <details />
     <currency>TRL</currency>
-    <price1>118.7208</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999171</barcode>
     <brand>KARBOSAN</brand>
@@ -4340,11 +4340,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>80</coefficient>
-    <listPrice>179.88</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>142.46496</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -4357,7 +4357,7 @@
     <stock>37</stock>
     <details />
     <currency>TRL</currency>
-    <price1>47.6982</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999172</barcode>
     <brand>KARBOSAN</brand>
@@ -4365,11 +4365,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>120</coefficient>
-    <listPrice>72.27</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>57.23784</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -4507,7 +4507,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>48.9258</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999178</barcode>
     <brand>KARBOSAN</brand>
@@ -4515,11 +4515,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>120</coefficient>
-    <listPrice>74.13</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>58.71096</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -4757,7 +4757,7 @@
     <stock>30</stock>
     <details />
     <currency>TRL</currency>
-    <price1>118.7208</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999187</barcode>
     <brand>KARBOSAN</brand>
@@ -4765,11 +4765,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>80</coefficient>
-    <listPrice>179.88</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>142.46496</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -5782,7 +5782,7 @@
     <stock>5103</stock>
     <details />
     <currency>TRL</currency>
-    <price1>21.021</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999220</barcode>
     <brand>KARBOSAN</brand>
@@ -5790,11 +5790,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>300</coefficient>
-    <listPrice>31.85</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>25.2252</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -5882,7 +5882,7 @@
     <stock>1675</stock>
     <details />
     <currency>TRL</currency>
-    <price1>52.4502</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999224</barcode>
     <brand>KARBOSAN</brand>
@@ -5890,11 +5890,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>79.47</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>62.94024</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -11257,7 +11257,7 @@
     <stock>1</stock>
     <details />
     <currency>TRL</currency>
-    <price1>44.6094</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999438</barcode>
     <brand>KARBOSAN</brand>
@@ -11265,11 +11265,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>67.59</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>53.53128</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -11282,7 +11282,7 @@
     <stock>15520</stock>
     <details />
     <currency>TRL</currency>
-    <price1>97.284</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999439</barcode>
     <brand>KARBOSAN</brand>
@@ -11290,11 +11290,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>60</coefficient>
-    <listPrice>147.4</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>116.7408</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -11632,7 +11632,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>50.391</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999453</barcode>
     <brand>KARBOSAN</brand>
@@ -11640,11 +11640,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>120</coefficient>
-    <listPrice>76.35</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>60.4692</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -11657,7 +11657,7 @@
     <stock>1225</stock>
     <details />
     <currency>TRL</currency>
-    <price1>39.732</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999454</barcode>
     <brand>KARBOSAN</brand>
@@ -11665,11 +11665,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>75</coefficient>
-    <listPrice>60.2</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>47.6784</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -11682,7 +11682,7 @@
     <stock>6516</stock>
     <details />
     <currency>TRL</currency>
-    <price1>17.16</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999455</barcode>
     <brand>KARBOSAN</brand>
@@ -11690,11 +11690,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>300</coefficient>
-    <listPrice>26</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>20.592</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -11832,7 +11832,7 @@
     <stock>7702</stock>
     <details />
     <currency>TRL</currency>
-    <price1>75.1014</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999460</barcode>
     <brand>KARBOSAN</brand>
@@ -11840,11 +11840,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>100</coefficient>
-    <listPrice>113.79</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>90.12168</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -11882,7 +11882,7 @@
     <stock>3</stock>
     <details />
     <currency>TRL</currency>
-    <price1>23.5224</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999462</barcode>
     <brand>KARBOSAN</brand>
@@ -11890,11 +11890,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>35.64</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>28.22688</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12007,7 +12007,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>63.7758</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999466</barcode>
     <brand>KARBOSAN</brand>
@@ -12015,11 +12015,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>96.63</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>76.53096</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12032,7 +12032,7 @@
     <stock>1</stock>
     <details />
     <currency>TRL</currency>
-    <price1>76.9296</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999467</barcode>
     <brand>KARBOSAN</brand>
@@ -12040,11 +12040,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>100</coefficient>
-    <listPrice>116.56</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>92.31552</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12057,7 +12057,7 @@
     <stock>1296</stock>
     <details />
     <currency>TRL</currency>
-    <price1>19.7802</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999468</barcode>
     <brand>KARBOSAN</brand>
@@ -12065,11 +12065,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>300</coefficient>
-    <listPrice>29.97</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>23.73624</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12082,7 +12082,7 @@
     <stock>4000</stock>
     <details />
     <currency>TRL</currency>
-    <price1>84.8166</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999469</barcode>
     <brand>KARBOSAN</brand>
@@ -12090,11 +12090,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>60</coefficient>
-    <listPrice>128.51</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>101.77992</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12107,7 +12107,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>143.2266</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999470</barcode>
     <brand>KARBOSAN</brand>
@@ -12115,11 +12115,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>20</coefficient>
-    <listPrice>217.01</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>171.87192</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12132,7 +12132,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>16.4076</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999471</barcode>
     <brand>KARBOSAN</brand>
@@ -12140,11 +12140,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>24.86</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>19.68912</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12182,7 +12182,7 @@
     <stock>2505</stock>
     <details />
     <currency>TRL</currency>
-    <price1>211.0086</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999473</barcode>
     <brand>KARBOSAN</brand>
@@ -12190,11 +12190,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>20</coefficient>
-    <listPrice>319.71</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>253.21032</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12207,7 +12207,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>46.332</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999474</barcode>
     <brand>KARBOSAN</brand>
@@ -12215,11 +12215,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>70.2</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>55.5984</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12232,7 +12232,7 @@
     <stock>30</stock>
     <details />
     <currency>TRL</currency>
-    <price1>120.4566</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999475</barcode>
     <brand>KARBOSAN</brand>
@@ -12240,11 +12240,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>80</coefficient>
-    <listPrice>182.51</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>144.54792</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12257,7 +12257,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>46.002</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999476</barcode>
     <brand>KARBOSAN</brand>
@@ -12265,11 +12265,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>75</coefficient>
-    <listPrice>69.7</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>55.2024</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12282,7 +12282,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>53.0574</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999477</barcode>
     <brand>KARBOSAN</brand>
@@ -12290,11 +12290,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>80.39</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>63.66888</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12307,7 +12307,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>484.11</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999478</barcode>
     <brand>KARBOSAN</brand>
@@ -12315,11 +12315,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>733.5</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>580.932</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12332,7 +12332,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>590.106</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999479</barcode>
     <brand>KARBOSAN</brand>
@@ -12340,11 +12340,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>894.1</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>708.1272</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12357,7 +12357,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>661.716</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999480</barcode>
     <brand>KARBOSAN</brand>
@@ -12365,11 +12365,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1002.6</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>794.0592</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12382,7 +12382,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>784.872</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999481</barcode>
     <brand>KARBOSAN</brand>
@@ -12390,11 +12390,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1189.2</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>941.8464</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12407,7 +12407,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1004.058</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999482</barcode>
     <brand>KARBOSAN</brand>
@@ -12415,11 +12415,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1521.3</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1204.8696</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12432,7 +12432,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>832.194</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999483</barcode>
     <brand>KARBOSAN</brand>
@@ -12440,11 +12440,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1260.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>998.6328</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12457,7 +12457,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1565.454</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999484</barcode>
     <brand>KARBOSAN</brand>
@@ -12465,11 +12465,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>2371.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1878.5448</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12482,7 +12482,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>5611.386</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999485</barcode>
     <brand>KARBOSAN</brand>
@@ -12490,11 +12490,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>8502.1</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>6733.6632</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12507,7 +12507,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>512.82</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999486</barcode>
     <brand>KARBOSAN</brand>
@@ -12515,11 +12515,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>777</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>615.384</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12532,7 +12532,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>626.406</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999487</barcode>
     <brand>KARBOSAN</brand>
@@ -12540,11 +12540,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>949.1</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>751.6872</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12557,7 +12557,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>675.642</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999488</barcode>
     <brand>KARBOSAN</brand>
@@ -12565,11 +12565,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1023.7</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>810.7704</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12582,7 +12582,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>770.022</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999489</barcode>
     <brand>KARBOSAN</brand>
@@ -12590,11 +12590,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1166.7</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>924.0264</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12607,7 +12607,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>834.24</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999490</barcode>
     <brand>KARBOSAN</brand>
@@ -12615,11 +12615,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1264</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1001.088</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12632,7 +12632,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>994.224</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999491</barcode>
     <brand>KARBOSAN</brand>
@@ -12640,11 +12640,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1506.4</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1193.0688</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12682,7 +12682,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>52.5426</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999493</barcode>
     <brand>KARBOSAN</brand>
@@ -12690,11 +12690,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>120</coefficient>
-    <listPrice>79.61</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>63.05112</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12707,7 +12707,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>26.2284</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999494</barcode>
     <brand>KARBOSAN</brand>
@@ -12715,11 +12715,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>39.74</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>31.47408</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -12732,7 +12732,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>49.401</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999495</barcode>
     <brand>KARBOSAN</brand>
@@ -12740,11 +12740,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>74.85</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>59.2812</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -13032,7 +13032,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>15.4308</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999496</barcode>
     <brand>KARBOSAN</brand>
@@ -13040,11 +13040,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>23.38</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>18.51696</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -13557,7 +13557,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>59.895</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999500</barcode>
     <brand>KARBOSAN</brand>
@@ -13565,11 +13565,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>120</coefficient>
-    <listPrice>90.75</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>71.874</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -13957,7 +13957,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>661.716</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999516</barcode>
     <brand>KARBOSAN</brand>
@@ -13965,11 +13965,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1002.6</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>794.0592</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -14582,7 +14582,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>14.1372</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999532</barcode>
     <brand>KARBOSAN</brand>
@@ -14590,11 +14590,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>21.42</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>16.96464</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -16982,7 +16982,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>103.488</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999606</barcode>
     <brand>KARBOSAN</brand>
@@ -16990,11 +16990,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>100</coefficient>
-    <listPrice>156.8</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>124.1856</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -17004,7 +17004,7 @@
     <id>4629</id>
     <code>FLS10</code>
     <label>MM 10 FLANŞLI SOMUN DIN:6923</label>
-    <stock>573607</stock>
+    <stock>562607</stock>
     <details>&lt;h3&gt;MM 10 FLANŞLI SOMUN DIN:6923&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;MM&amp;nbsp;10&amp;nbsp;FLANŞLI&amp;nbsp;SOMUN&amp;nbsp;DIN:6923&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>1.53708</price1>
@@ -17807,7 +17807,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>393.954</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999626</barcode>
     <brand>KARBOSAN</brand>
@@ -17815,11 +17815,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>596.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>472.7448</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -18532,7 +18532,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>54.3444</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999651</barcode>
     <brand>KARBOSAN</brand>
@@ -18540,11 +18540,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>120</coefficient>
-    <listPrice>82.34</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>65.21328</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -18657,7 +18657,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>17.5692</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999654</barcode>
     <brand>KARBOSAN</brand>
@@ -18665,11 +18665,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>26.62</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>21.08304</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -18682,7 +18682,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>447.414</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999655</barcode>
     <brand>KARBOSAN</brand>
@@ -18690,11 +18690,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>677.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>536.8968</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -18907,7 +18907,7 @@
     <stock>30</stock>
     <details />
     <currency>TRL</currency>
-    <price1>48.8796</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999664</barcode>
     <brand>KARBOSAN</brand>
@@ -18915,11 +18915,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>75</coefficient>
-    <listPrice>74.06</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>58.65552</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -18932,7 +18932,7 @@
     <stock>90</stock>
     <details />
     <currency>TRL</currency>
-    <price1>103.4748</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999665</barcode>
     <brand>KARBOSAN</brand>
@@ -18940,11 +18940,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>60</coefficient>
-    <listPrice>156.78</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>124.16976</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -18957,7 +18957,7 @@
     <stock>50</stock>
     <details />
     <currency>TRL</currency>
-    <price1>129.2148</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999666</barcode>
     <brand>KARBOSAN</brand>
@@ -18965,11 +18965,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>60</coefficient>
-    <listPrice>195.78</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>155.05776</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -19832,7 +19832,7 @@
     <stock>40</stock>
     <details />
     <currency>TRL</currency>
-    <price1>144.9558</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999698</barcode>
     <brand>KARBOSAN</brand>
@@ -19840,11 +19840,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>40</coefficient>
-    <listPrice>219.63</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>173.94696</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -20207,7 +20207,7 @@
     <stock>400</stock>
     <details />
     <currency>TRL</currency>
-    <price1>27.621</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999707</barcode>
     <brand>KARBOSAN</brand>
@@ -20215,11 +20215,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>41.85</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>33.1452</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -20257,7 +20257,7 @@
     <stock>425</stock>
     <details />
     <currency>TRL</currency>
-    <price1>145.2462</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999709</barcode>
     <brand>KARBOSAN</brand>
@@ -20265,11 +20265,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>80</coefficient>
-    <listPrice>220.07</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>174.29544</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -20282,7 +20282,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>661.716</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999710</barcode>
     <brand>KARBOSAN</brand>
@@ -20290,11 +20290,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1002.6</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>794.0592</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -20557,7 +20557,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>476.52</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999721</barcode>
     <brand>KARBOSAN</brand>
@@ -20565,11 +20565,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>722</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>571.824</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -20607,7 +20607,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>301.884</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999723</barcode>
     <brand>KARBOSAN</brand>
@@ -20615,11 +20615,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>457.4</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>362.2608</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -21032,7 +21032,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>25.9644</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999734</barcode>
     <brand>KARBOSAN</brand>
@@ -21040,11 +21040,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>39.34</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>31.15728</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -21257,7 +21257,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>168.1284</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999743</barcode>
     <brand>KARBOSAN</brand>
@@ -21265,11 +21265,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>40</coefficient>
-    <listPrice>254.74</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>201.75408</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -21407,7 +21407,7 @@
     <stock>1</stock>
     <details />
     <currency>TRL</currency>
-    <price1>68.8974</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999749</barcode>
     <brand>KARBOSAN</brand>
@@ -21415,11 +21415,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>100</coefficient>
-    <listPrice>104.39</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>82.67688</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -21432,7 +21432,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>47.5728</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999750</barcode>
     <brand>KARBOSAN</brand>
@@ -21440,11 +21440,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>72.08</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>57.08736</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -21857,7 +21857,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>404.184</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999759</barcode>
     <brand>KARBOSAN</brand>
@@ -21865,11 +21865,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>612.4</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>485.0208</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -22007,7 +22007,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>476.52</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999764</barcode>
     <brand>KARBOSAN</brand>
@@ -22015,11 +22015,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>722</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>571.824</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -22032,7 +22032,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>487.74</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999765</barcode>
     <brand>KARBOSAN</brand>
@@ -22040,11 +22040,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>739</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>585.288</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -22057,7 +22057,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>361.02</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999766</barcode>
     <brand>KARBOSAN</brand>
@@ -22065,11 +22065,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>547</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>433.224</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -22082,7 +22082,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>539.22</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999767</barcode>
     <brand>KARBOSAN</brand>
@@ -22090,11 +22090,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>817</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>647.064</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -22107,7 +22107,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>123.42</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999768</barcode>
     <brand>KARBOSAN</brand>
@@ -22115,11 +22115,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>187</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>148.104</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -22132,7 +22132,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>203.94</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999769</barcode>
     <brand>KARBOSAN</brand>
@@ -22140,11 +22140,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>309</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>244.728</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -22157,7 +22157,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>163.68</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999770</barcode>
     <brand>KARBOSAN</brand>
@@ -22165,11 +22165,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>248</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>196.416</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -22182,7 +22182,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>178.2</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999771</barcode>
     <brand>KARBOSAN</brand>
@@ -22190,11 +22190,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>270</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>213.84</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -22207,7 +22207,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>681.912</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999772</barcode>
     <brand>KARBOSAN</brand>
@@ -22215,11 +22215,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1033.2</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>818.2944</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -22807,7 +22807,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>362.208</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999796</barcode>
     <brand>KARBOSAN</brand>
@@ -22815,11 +22815,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>548.8</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>434.6496</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -23857,7 +23857,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>484.11</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999809</barcode>
     <brand>KARBOSAN</brand>
@@ -23865,11 +23865,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>733.5</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>580.932</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -23882,7 +23882,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>661.716</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999810</barcode>
     <brand>KARBOSAN</brand>
@@ -23890,11 +23890,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1002.6</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>794.0592</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -23907,7 +23907,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1004.058</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl26092026999811</barcode>
     <brand>KARBOSAN</brand>
@@ -23915,11 +23915,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1521.3</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1204.8696</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -24154,7 +24154,7 @@
     <id>7722</id>
     <code>MMS08B</code>
     <label>M 8 DIN934 SOMUN BEYAZ</label>
-    <stock>1459387</stock>
+    <stock>1456537</stock>
     <details>&lt;h3&gt;M 8 DIN934 SOMUN BEYAZ&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;&lt;span style="background-color: rgb(219, 234, 254); color: rgb(51, 65, 85);"&gt;M&amp;nbsp;8&amp;nbsp;DIN934&amp;nbsp;SOMUN&amp;nbsp;BEYAZ&lt;/span&gt;&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>0.52756</price1>
@@ -35432,7 +35432,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>464.244</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991252</barcode>
     <brand>KARBOSAN</brand>
@@ -35440,11 +35440,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>703.4</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>557.0928</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -35457,7 +35457,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>442.068</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991253</barcode>
     <brand>KARBOSAN</brand>
@@ -35465,11 +35465,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>669.8</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>530.4816</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -35482,7 +35482,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>832.194</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991254</barcode>
     <brand>KARBOSAN</brand>
@@ -35490,11 +35490,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1260.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>998.6328</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -35507,7 +35507,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1627.362</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991255</barcode>
     <brand>KARBOSAN</brand>
@@ -35515,11 +35515,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>2465.7</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1952.8344</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -35732,7 +35732,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>611.82</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991261</barcode>
     <brand>KARBOSAN</brand>
@@ -35740,11 +35740,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>927</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>734.184</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -35757,7 +35757,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>613.8</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991262</barcode>
     <brand>KARBOSAN</brand>
@@ -35765,11 +35765,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>930</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>736.56</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -35782,7 +35782,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>398.178</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991263</barcode>
     <brand>KARBOSAN</brand>
@@ -35790,11 +35790,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>603.3</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>477.8136</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -35807,7 +35807,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>692.34</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991264</barcode>
     <brand>KARBOSAN</brand>
@@ -35815,11 +35815,11 @@
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>1049</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>830.808</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -35832,7 +35832,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>296.538</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991265</barcode>
     <brand>KARBOSAN</brand>
@@ -35840,11 +35840,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>449.3</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>355.8456</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -35857,7 +35857,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>442.068</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991266</barcode>
     <brand>KARBOSAN</brand>
@@ -35865,11 +35865,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>669.8</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>530.4816</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -35982,7 +35982,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>109.2498</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991268</barcode>
     <brand>KARBOSAN</brand>
@@ -35990,11 +35990,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>100</coefficient>
-    <listPrice>165.53</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>131.09976</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -36132,7 +36132,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>22.6512</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991271</barcode>
     <brand>KARBOSAN</brand>
@@ -36140,11 +36140,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>300</coefficient>
-    <listPrice>34.32</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>27.18144</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -36257,7 +36257,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1854.798</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991273</barcode>
     <brand>KARBOSAN</brand>
@@ -36265,11 +36265,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>2810.3</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2225.7576</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -36632,7 +36632,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>229.548</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991286</barcode>
     <brand>KARBOSAN</brand>
@@ -36640,11 +36640,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>347.8</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>275.4576</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -36657,7 +36657,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>258.258</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991287</barcode>
     <brand>KARBOSAN</brand>
@@ -36665,11 +36665,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>391.3</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>309.9096</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -36857,7 +36857,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>109.7778</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991294</barcode>
     <brand>KARBOSAN</brand>
@@ -36865,11 +36865,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>166.33</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>131.73336</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -37357,7 +37357,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>527.406</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991307</barcode>
     <brand>KARBOSAN</brand>
@@ -37365,11 +37365,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>799.1</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>632.8872</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -37432,7 +37432,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>22.8294</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991310</barcode>
     <brand>KARBOSAN</brand>
@@ -37440,11 +37440,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>34.59</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>27.39528</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -37582,7 +37582,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>185.13</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991311</barcode>
     <brand>KARBOSAN</brand>
@@ -37590,11 +37590,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>20</coefficient>
-    <listPrice>280.5</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>222.156</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -37707,7 +37707,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>362.208</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991316</barcode>
     <brand>KARBOSAN</brand>
@@ -37715,11 +37715,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>548.8</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>434.6496</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -37732,7 +37732,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>484.11</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991317</barcode>
     <brand>KARBOSAN</brand>
@@ -37740,11 +37740,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>733.5</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>580.932</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -38682,7 +38682,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>442.068</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991319</barcode>
     <brand>KARBOSAN</brand>
@@ -38690,11 +38690,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>669.8</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>530.4816</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -38707,7 +38707,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>484.11</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991320</barcode>
     <brand>KARBOSAN</brand>
@@ -38715,11 +38715,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>733.5</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>580.932</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -38732,7 +38732,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>832.194</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991321</barcode>
     <brand>KARBOSAN</brand>
@@ -38740,11 +38740,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1260.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>998.6328</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -38982,7 +38982,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>25.0536</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991323</barcode>
     <brand>KARBOSAN</brand>
@@ -38990,11 +38990,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>300</coefficient>
-    <listPrice>37.96</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>30.06432</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -46607,7 +46607,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2995.344</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991625</barcode>
     <brand>KARBOSAN</brand>
@@ -46615,11 +46615,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>2</coefficient>
-    <listPrice>4538.4</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>3594.4128</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -47132,7 +47132,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1698.444</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269991641</barcode>
     <brand>KARBOSAN</brand>
@@ -47140,11 +47140,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>2573.4</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2038.1328</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -56332,7 +56332,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>143.2266</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269992006</barcode>
     <brand>KARBOSAN</brand>
@@ -56340,11 +56340,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>20</coefficient>
-    <listPrice>217.01</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>171.87192</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -66232,7 +66232,7 @@
     <stock>276</stock>
     <details />
     <currency>TRL</currency>
-    <price1>85.7274</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269992399</barcode>
     <brand>KARBOSAN</brand>
@@ -66240,11 +66240,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>100</coefficient>
-    <listPrice>129.89</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>102.87288</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -66257,7 +66257,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>233.904</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269992400</barcode>
     <brand>KARBOSAN</brand>
@@ -66265,11 +66265,11 @@
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>20</coefficient>
-    <listPrice>354.4</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>280.6848</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -67557,7 +67557,7 @@
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1188.726</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269992452</barcode>
     <brand>KARBOSAN</brand>
@@ -67565,11 +67565,11 @@
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>1801.1</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1426.4712</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -77410,7 +77410,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>320.628</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269992837</barcode>
     <brand>KARBOSAN</brand>
@@ -77418,11 +77418,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>485.8</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>384.7536</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -78535,7 +78535,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>35.7126</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269992878</barcode>
     <brand>KARBOSAN</brand>
@@ -78543,11 +78543,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>54.11</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>42.85512</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -79360,7 +79360,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>73.4448</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269992911</barcode>
     <brand>KARBOSAN</brand>
@@ -79368,11 +79368,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>100</coefficient>
-    <listPrice>111.28</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>88.13376</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -84335,7 +84335,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>22.5654</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993105</barcode>
     <brand>KARBOSAN</brand>
@@ -84343,11 +84343,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>300</coefficient>
-    <listPrice>34.19</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>27.07848</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -88285,7 +88285,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>14.1372</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993257</barcode>
     <brand>KARBOSAN</brand>
@@ -88293,11 +88293,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>21.42</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>16.96464</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -88310,7 +88310,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>13.8006</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993258</barcode>
     <brand>KARBOSAN</brand>
@@ -88318,11 +88318,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>20.91</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>16.56072</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -90632,7 +90632,7 @@ GBH 1-52</label>
     <id>22199</id>
     <code>0.601.B15.001</code>
     <label>GTM 12 JL Gönye Kesme Makinesi</label>
-    <stock>13</stock>
+    <stock>17</stock>
     <details />
     <currency>TRL</currency>
     <price1>35000.79</price1>
@@ -90660,7 +90660,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>396.396</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993343</barcode>
     <brand>KARBOSAN</brand>
@@ -90668,11 +90668,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>600.6</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>475.6752</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -90685,7 +90685,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1004.058</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993344</barcode>
     <brand>KARBOSAN</brand>
@@ -90693,11 +90693,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>1521.3</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1204.8696</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -91460,7 +91460,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>32.7096</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993374</barcode>
     <brand>KARBOSAN</brand>
@@ -91468,11 +91468,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>49.56</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>39.25152</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -92360,7 +92360,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>37.9764</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993410</barcode>
     <brand>KARBOSAN</brand>
@@ -92368,11 +92368,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>57.54</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>45.57168</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -96085,7 +96085,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>590.106</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993551</barcode>
     <brand>KARBOSAN</brand>
@@ -96093,11 +96093,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>894.1</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>708.1272</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -96110,7 +96110,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>784.872</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993552</barcode>
     <brand>KARBOSAN</brand>
@@ -96118,11 +96118,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1189.2</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>941.8464</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -96235,7 +96235,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>15.1734</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993557</barcode>
     <brand>KARBOSAN</brand>
@@ -96243,11 +96243,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>22.99</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>18.20808</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -100985,7 +100985,7 @@ GBH 1-52</label>
     <stock>550</stock>
     <details />
     <currency>TRL</currency>
-    <price1>26.0502</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993712</barcode>
     <brand>KARBOSAN</brand>
@@ -100993,11 +100993,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>39.47</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>31.26024</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -106885,7 +106885,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1253.274</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993938</barcode>
     <brand>KARBOSAN</brand>
@@ -106893,11 +106893,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>1898.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1503.9288</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -107235,7 +107235,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>832.194</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993948</barcode>
     <brand>KARBOSAN</brand>
@@ -107243,11 +107243,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1260.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>998.6328</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -107335,7 +107335,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>13.8006</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993952</barcode>
     <brand>KARBOSAN</brand>
@@ -107343,11 +107343,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>20.91</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>16.56072</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -108060,7 +108060,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1307.394</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993981</barcode>
     <brand>KARBOSAN</brand>
@@ -108068,11 +108068,11 @@ GBH 1-52</label>
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1980.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1568.8728</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -108135,7 +108135,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>57.4134</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993984</barcode>
     <brand>KARBOSAN</brand>
@@ -108143,11 +108143,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>86.99</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>68.89608</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -108460,7 +108460,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>87.12</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269993997</barcode>
     <brand>KARBOSAN</brand>
@@ -108468,11 +108468,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>132</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>104.544</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -108685,7 +108685,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>4570.236</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994006</barcode>
     <brand>KARBOSAN</brand>
@@ -108693,11 +108693,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>2</coefficient>
-    <listPrice>6924.6</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>5484.2832</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -110660,7 +110660,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>590.106</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994080</barcode>
     <brand>KARBOSAN</brand>
@@ -110668,11 +110668,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>894.1</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>708.1272</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -112285,7 +112285,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>73.9398</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994140</barcode>
     <brand>KARBOSAN</brand>
@@ -112293,11 +112293,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>112.03</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>88.72776</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -112310,7 +112310,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>81.7344</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994141</barcode>
     <brand>KARBOSAN</brand>
@@ -112318,11 +112318,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>123.84</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>98.08128</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -112435,7 +112435,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>291.258</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994145</barcode>
     <brand>KARBOSAN</brand>
@@ -112443,11 +112443,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>441.3</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>349.5096</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -114085,7 +114085,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1046.166</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994210</barcode>
     <brand>KARBOSAN</brand>
@@ -114093,11 +114093,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>1585.1</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1255.3992</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -114285,7 +114285,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>72.3756</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994217</barcode>
     <brand>KARBOSAN</brand>
@@ -114293,11 +114293,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>109.66</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>86.85072</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -114310,7 +114310,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>70.5012</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994218</barcode>
     <brand>KARBOSAN</brand>
@@ -114318,11 +114318,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>106.82</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>84.60144</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -114385,7 +114385,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>301.884</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994221</barcode>
     <brand>KARBOSAN</brand>
@@ -114393,11 +114393,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>457.4</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>362.2608</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -114435,7 +114435,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>35.9964</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994222</barcode>
     <brand>KARBOSAN</brand>
@@ -114443,11 +114443,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>54.54</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>43.19568</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -114760,7 +114760,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1004.058</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994235</barcode>
     <brand>KARBOSAN</brand>
@@ -114768,11 +114768,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1521.3</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1204.8696</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -114885,7 +114885,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>132.1518</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994240</barcode>
     <brand>KARBOSAN</brand>
@@ -114893,11 +114893,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>200.23</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>158.58216</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -115835,7 +115835,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>225.3768</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994274</barcode>
     <brand>KARBOSAN</brand>
@@ -115843,11 +115843,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>341.48</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>270.45216</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -115885,7 +115885,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>21.2916</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994276</barcode>
     <brand>KARBOSAN</brand>
@@ -115893,11 +115893,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>32.26</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>25.54992</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -116385,7 +116385,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1046.166</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994293</barcode>
     <brand>KARBOSAN</brand>
@@ -116393,11 +116393,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>1585.1</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1255.3992</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -116485,7 +116485,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>42.669</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994297</barcode>
     <brand>KARBOSAN</brand>
@@ -116493,11 +116493,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>64.65</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>51.2028</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -116535,7 +116535,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>681.912</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994299</barcode>
     <brand>KARBOSAN</brand>
@@ -116543,11 +116543,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1033.2</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>818.2944</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -116710,7 +116710,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>31.02</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994305</barcode>
     <brand>KARBOSAN</brand>
@@ -116718,11 +116718,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>47</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>37.224</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -117310,7 +117310,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>404.184</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994329</barcode>
     <brand>KARBOSAN</brand>
@@ -117318,11 +117318,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>612.4</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>485.0208</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -117910,7 +117910,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>56.892</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994351</barcode>
     <brand>KARBOSAN</brand>
@@ -117918,11 +117918,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>40</coefficient>
-    <listPrice>86.2</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>68.2704</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -118035,7 +118035,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>3860.472</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994356</barcode>
     <brand>KARBOSAN</brand>
@@ -118043,11 +118043,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>2</coefficient>
-    <listPrice>5849.2</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>4632.5664</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -118360,7 +118360,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>28.0566</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994369</barcode>
     <brand>KARBOSAN</brand>
@@ -118368,11 +118368,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>42.51</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>33.66792</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -119785,7 +119785,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>13.2858</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994423</barcode>
     <brand>KARBOSAN</brand>
@@ -119793,11 +119793,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>20.13</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>15.94296</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -121585,7 +121585,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>68.6202</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994490</barcode>
     <brand>KARBOSAN</brand>
@@ -121593,11 +121593,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>103.97</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>82.34424</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -121885,7 +121885,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>620.466</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994501</barcode>
     <brand>KARBOSAN</brand>
@@ -121893,11 +121893,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>940.1</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>744.5592</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -121910,7 +121910,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>780.714</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994502</barcode>
     <brand>KARBOSAN</brand>
@@ -121918,11 +121918,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1182.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>936.8568</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -122485,7 +122485,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>68.2968</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994518</barcode>
     <brand>KARBOSAN</brand>
@@ -122493,11 +122493,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>103.48</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>81.95616</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -122560,7 +122560,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>96.1818</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994521</barcode>
     <brand>KARBOSAN</brand>
@@ -122568,11 +122568,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>100</coefficient>
-    <listPrice>145.73</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>115.41816</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -122585,7 +122585,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>396.726</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994522</barcode>
     <brand>KARBOSAN</brand>
@@ -122593,11 +122593,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>601.1</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>476.0712</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -122860,7 +122860,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>93.4956</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994533</barcode>
     <brand>KARBOSAN</brand>
@@ -122868,11 +122868,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>141.66</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>112.19472</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -123335,7 +123335,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>21.9582</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994551</barcode>
     <brand>KARBOSAN</brand>
@@ -123343,11 +123343,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>300</coefficient>
-    <listPrice>33.27</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>26.34984</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -123810,7 +123810,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>78.0186</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994570</barcode>
     <brand>KARBOSAN</brand>
@@ -123818,11 +123818,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>120</coefficient>
-    <listPrice>118.21</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>93.62232</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -124685,7 +124685,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>3860.472</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994604</barcode>
     <brand>KARBOSAN</brand>
@@ -124693,11 +124693,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>2</coefficient>
-    <listPrice>5849.2</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>4632.5664</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -124735,7 +124735,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>13.002</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994605</barcode>
     <brand>KARBOSAN</brand>
@@ -124743,11 +124743,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>19.7</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>15.6024</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -125410,7 +125410,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>70.3296</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269994629</barcode>
     <brand>KARBOSAN</brand>
@@ -125418,11 +125418,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>106.56</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>84.39552</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -156710,7 +156710,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>13.7676</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269995880</barcode>
     <brand>KARBOSAN</brand>
@@ -156718,11 +156718,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>20.86</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>16.52112</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -156735,7 +156735,7 @@ GBH 1-52</label>
     <stock>46</stock>
     <details />
     <currency>TRL</currency>
-    <price1>10.494</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269995881</barcode>
     <brand>KARBOSAN</brand>
@@ -156743,11 +156743,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>15.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>12.5928</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -157160,7 +157160,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>13.2858</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269995898</barcode>
     <brand>KARBOSAN</brand>
@@ -157168,11 +157168,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>20.13</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>15.94296</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -160310,7 +160310,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>404.1312</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996019</barcode>
     <brand>KARBOSAN</brand>
@@ -160318,11 +160318,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>2</coefficient>
-    <listPrice>612.32</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>484.95744</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -160335,7 +160335,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>404.1312</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996020</barcode>
     <brand>KARBOSAN</brand>
@@ -160343,11 +160343,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>2</coefficient>
-    <listPrice>612.32</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>484.95744</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -160360,7 +160360,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>617.8458</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996021</barcode>
     <brand>KARBOSAN</brand>
@@ -160368,11 +160368,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>936.13</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>741.41496</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -160385,7 +160385,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>82.5792</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996022</barcode>
     <brand>KARBOSAN</brand>
@@ -160393,11 +160393,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>125.12</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>99.09504</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -160410,7 +160410,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>10.494</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996023</barcode>
     <brand>KARBOSAN</brand>
@@ -160418,11 +160418,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>15.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>12.5928</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -160660,7 +160660,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>11.1672</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996032</barcode>
     <brand>KARBOSAN</brand>
@@ -160668,11 +160668,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>16.92</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>13.40064</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -160685,7 +160685,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>963.6</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996033</barcode>
     <brand>KARBOSAN</brand>
@@ -160693,11 +160693,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1460</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1156.32</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -161110,7 +161110,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>784.872</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996045</barcode>
     <brand>KARBOSAN</brand>
@@ -161118,11 +161118,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>1189.2</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>941.8464</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -161460,7 +161460,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>291.258</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996057</barcode>
     <brand>KARBOSAN</brand>
@@ -161468,11 +161468,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>441.3</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>349.5096</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -162035,7 +162035,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>98.4456</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996079</barcode>
     <brand>KARBOSAN</brand>
@@ -162043,11 +162043,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>149.16</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>118.13472</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -162310,7 +162310,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>61.7298</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996090</barcode>
     <brand>KARBOSAN</brand>
@@ -162318,11 +162318,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>120</coefficient>
-    <listPrice>93.53</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>74.07576</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -162485,7 +162485,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>315.414</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996097</barcode>
     <brand>KARBOSAN</brand>
@@ -162493,11 +162493,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>477.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>378.4968</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -162685,7 +162685,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>874.1172</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996105</barcode>
     <brand>KARBOSAN</brand>
@@ -162693,11 +162693,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>2</coefficient>
-    <listPrice>1324.42</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1048.94064</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -162885,7 +162885,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>410.058</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996113</barcode>
     <brand>KARBOSAN</brand>
@@ -162893,11 +162893,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>621.3</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>492.0696</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -163060,7 +163060,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>37.9764</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996120</barcode>
     <brand>KARBOSAN</brand>
@@ -163068,11 +163068,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>57.54</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>45.57168</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -163185,7 +163185,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>408.408</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996125</barcode>
     <brand>KARBOSAN</brand>
@@ -163193,11 +163193,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>618.8</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>490.0896</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -163210,7 +163210,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>410.058</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996126</barcode>
     <brand>KARBOSAN</brand>
@@ -163218,11 +163218,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>621.3</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>492.0696</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -163810,7 +163810,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>30.4062</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996150</barcode>
     <brand>KARBOSAN</brand>
@@ -163818,11 +163818,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>46.07</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>36.48744</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -164060,7 +164060,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>59.235</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996158</barcode>
     <brand>KARBOSAN</brand>
@@ -164068,11 +164068,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>120</coefficient>
-    <listPrice>89.75</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>71.082</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -164835,7 +164835,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>69.1746</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996189</barcode>
     <brand>KARBOSAN</brand>
@@ -164843,11 +164843,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>100</coefficient>
-    <listPrice>104.81</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>83.00952</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -166960,7 +166960,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>40.656</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996270</barcode>
     <brand>KARBOSAN</brand>
@@ -166968,11 +166968,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>61.6</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>48.7872</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -168435,7 +168435,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>52.2654</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996321</barcode>
     <brand>KARBOSAN</brand>
@@ -168443,11 +168443,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>79.19</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>62.71848</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -168460,7 +168460,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>65.6568</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996322</barcode>
     <brand>KARBOSAN</brand>
@@ -168468,11 +168468,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>99.48</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>78.78816</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -168535,7 +168535,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>509.9094</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996325</barcode>
     <brand>KARBOSAN</brand>
@@ -168543,11 +168543,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>772.59</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>611.89128</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -168935,7 +168935,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>71.3328</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996339</barcode>
     <brand>KARBOSAN</brand>
@@ -168943,11 +168943,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>108.08</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>85.59936</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -168985,7 +168985,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1565.454</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996341</barcode>
     <brand>KARBOSAN</brand>
@@ -168993,11 +168993,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>2371.9</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1878.5448</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170335,7 +170335,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>86.6844</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996375</barcode>
     <brand>KARBOSAN</brand>
@@ -170343,11 +170343,11 @@ GBH 1-52</label>
     <category>Grupsuz</category>
     <unit>Adet</unit>
     <coefficient>100</coefficient>
-    <listPrice>131.34</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>104.02128</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170360,7 +170360,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>26.2284</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996376</barcode>
     <brand>KARBOSAN</brand>
@@ -170368,11 +170368,11 @@ GBH 1-52</label>
     <category>Grupsuz</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>39.74</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>31.47408</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -170760,7 +170760,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>207.5238</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996388</barcode>
     <brand>KARBOSAN</brand>
@@ -170768,11 +170768,11 @@ GBH 1-52</label>
     <category>Grupsuz</category>
     <unit>Adet</unit>
     <coefficient>40</coefficient>
-    <listPrice>314.43</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>249.02856</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -171360,7 +171360,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>286.902</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996409</barcode>
     <brand>KARBOSAN</brand>
@@ -171368,11 +171368,11 @@ GBH 1-52</label>
     <category>Grupsuz</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>434.7</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>344.2824</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -171435,7 +171435,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>7.2666</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996412</barcode>
     <brand>KARBOSAN</brand>
@@ -171443,11 +171443,11 @@ GBH 1-52</label>
     <category>Grupsuz</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>11.01</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>8.71992</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -172710,7 +172710,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>447.48</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996461</barcode>
     <brand>KARBOSAN</brand>
@@ -172718,11 +172718,11 @@ GBH 1-52</label>
     <category>Elmas Kesme, Taşlama ve Delme</category>
     <unit>Adet</unit>
     <coefficient>1</coefficient>
-    <listPrice>678</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>536.976</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -173235,7 +173235,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>49.2756</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996482</barcode>
     <brand>KARBOSAN</brand>
@@ -173243,11 +173243,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>74.66</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>59.13072</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -176085,7 +176085,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>97.053</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996590</barcode>
     <brand>KARBOSAN</brand>
@@ -176093,11 +176093,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>100</coefficient>
-    <listPrice>147.05</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>116.4636</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -177382,7 +177382,7 @@ GBH 1-52</label>
     <id>75664</id>
     <code>RYNMT</code>
     <label>MAZOT TABANCASI</label>
-    <stock>456</stock>
+    <stock>436</stock>
     <details>&lt;h3&gt;MAZOT TABANCASI&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;•&amp;nbsp;Komple&amp;nbsp;metal&amp;nbsp;gövde&amp;nbsp;ve&amp;nbsp;jacklı&amp;nbsp;hava&amp;nbsp;bağlantısı&amp;nbsp;sayesinde,&lt;/p&gt;&lt;p&gt;zamandan&amp;nbsp;tasarruf&amp;nbsp;sağlar.&amp;nbsp;Uzun&amp;nbsp;ömürlü&amp;nbsp;ve&amp;nbsp;güçlü&amp;nbsp;yapıya&lt;/p&gt;&lt;p&gt;sahiptir.&lt;/p&gt;&lt;p&gt;•&amp;nbsp;Basınç&amp;nbsp;değeri;&amp;nbsp;minimum&amp;nbsp;4&amp;nbsp;bar&amp;nbsp;ve&amp;nbsp;maksimum&amp;nbsp;8&amp;nbsp;-&amp;nbsp;10&amp;nbsp;bar&lt;/p&gt;&lt;p&gt;arasıdır.&lt;/p&gt;&lt;p&gt;•&amp;nbsp;Hazne&amp;nbsp;kapasitesi:&amp;nbsp;750&amp;nbsp;ml&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>239.904</price1>
@@ -177785,7 +177785,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>56.0208</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996654</barcode>
     <brand>KARBOSAN</brand>
@@ -177793,11 +177793,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>75</coefficient>
-    <listPrice>84.88</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>67.22496</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -183760,7 +183760,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>50.9454</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996875</barcode>
     <brand>KARBOSAN</brand>
@@ -183768,11 +183768,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>77.19</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>61.13448</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -183785,7 +183785,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>82.2558</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996876</barcode>
     <brand>KARBOSAN</brand>
@@ -183793,11 +183793,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>124.63</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>98.70696</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -186160,7 +186160,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>308.6688</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996966</barcode>
     <brand>KARBOSAN</brand>
@@ -186168,11 +186168,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>20</coefficient>
-    <listPrice>467.68</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>370.40256</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -186910,7 +186910,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>67.65</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996995</barcode>
     <brand>KARBOSAN</brand>
@@ -186918,11 +186918,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>102.5</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>81.18</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -186985,7 +186985,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>68.97</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996998</barcode>
     <brand>KARBOSAN</brand>
@@ -186993,11 +186993,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>104.5</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>82.764</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -187010,7 +187010,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>75.636</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269996999</barcode>
     <brand>KARBOSAN</brand>
@@ -187018,11 +187018,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>114.6</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>90.7632</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -187035,7 +187035,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>94.4922</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997000</barcode>
     <brand>KARBOSAN</brand>
@@ -187043,11 +187043,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>143.17</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>113.39064</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -187560,7 +187560,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>66.1782</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997021</barcode>
     <brand>KARBOSAN</brand>
@@ -187568,11 +187568,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>80</coefficient>
-    <listPrice>100.27</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>79.41384</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -188310,7 +188310,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>963.6</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997047</barcode>
     <brand>KARBOSAN</brand>
@@ -188318,11 +188318,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>1460</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1156.32</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -188585,7 +188585,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>13.2858</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997056</barcode>
     <brand>KARBOSAN</brand>
@@ -188593,11 +188593,11 @@ GBH 1-52</label>
     <category>Grupsuz</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>20.13</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>15.94296</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -190035,7 +190035,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>71.9862</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997113</barcode>
     <brand>KARBOSAN</brand>
@@ -190043,11 +190043,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>109.07</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>86.38344</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -190085,7 +190085,7 @@ GBH 1-52</label>
     <stock>3</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1188.726</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997115</barcode>
     <brand>KARBOSAN</brand>
@@ -190093,11 +190093,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>4</coefficient>
-    <listPrice>1801.1</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1426.4712</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -193610,7 +193610,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>509.9094</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997252</barcode>
     <brand>KARBOSAN</brand>
@@ -193618,11 +193618,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>2</coefficient>
-    <listPrice>772.59</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>611.89128</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -193635,7 +193635,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>947.76</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997253</barcode>
     <brand>KARBOSAN</brand>
@@ -193643,11 +193643,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>2</coefficient>
-    <listPrice>1436</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>1137.312</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -193885,7 +193885,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>234.4452</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997261</barcode>
     <brand>KARBOSAN</brand>
@@ -193893,11 +193893,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>20</coefficient>
-    <listPrice>355.22</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>281.33424</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -193910,7 +193910,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>32.7624</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997262</barcode>
     <brand>KARBOSAN</brand>
@@ -193918,11 +193918,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>150</coefficient>
-    <listPrice>49.64</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>39.31488</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -193935,7 +193935,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>25.179</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997263</barcode>
     <brand>KARBOSAN</brand>
@@ -193943,11 +193943,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>300</coefficient>
-    <listPrice>38.15</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>30.2148</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -193960,7 +193960,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>79.7148</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997264</barcode>
     <brand>KARBOSAN</brand>
@@ -193968,11 +193968,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>100</coefficient>
-    <listPrice>120.78</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>95.65776</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -194135,7 +194135,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>123.1098</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997271</barcode>
     <brand>KARBOSAN</brand>
@@ -194143,11 +194143,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>186.53</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>147.73176</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -194210,7 +194210,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>13.7808</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997274</barcode>
     <brand>KARBOSAN</brand>
@@ -194218,11 +194218,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>20.88</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>16.53696</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -194935,7 +194935,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>104.742</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997303</barcode>
     <brand>KARBOSAN</brand>
@@ -194943,11 +194943,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>158.7</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>125.6904</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -194960,7 +194960,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>50.2986</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997304</barcode>
     <brand>KARBOSAN</brand>
@@ -194968,11 +194968,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>76.21</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>60.35832</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -194985,7 +194985,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>73.5966</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997305</barcode>
     <brand>KARBOSAN</brand>
@@ -194993,11 +194993,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>111.51</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>88.31592</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -195010,7 +195010,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>85.2192</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997306</barcode>
     <brand>KARBOSAN</brand>
@@ -195018,11 +195018,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>129.12</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>102.26304</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -195335,7 +195335,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>75.7548</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997319</barcode>
     <brand>KARBOSAN</brand>
@@ -195343,11 +195343,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>80</coefficient>
-    <listPrice>114.78</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>90.90576</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -196260,7 +196260,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>107.5404</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997355</barcode>
     <brand>KARBOSAN</brand>
@@ -196268,11 +196268,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>120</coefficient>
-    <listPrice>162.94</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>129.04848</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -196910,7 +196910,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>30.0828</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997376</barcode>
     <brand>KARBOSAN</brand>
@@ -196918,11 +196918,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>45.58</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>36.09936</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -197660,7 +197660,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>66.1782</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997405</barcode>
     <brand>KARBOSAN</brand>
@@ -197668,11 +197668,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>80</coefficient>
-    <listPrice>100.27</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>79.41384</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -197685,7 +197685,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>348.084</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997406</barcode>
     <brand>KARBOSAN</brand>
@@ -197693,11 +197693,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>527.4</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>417.7008</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -197960,7 +197960,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>40.656</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997417</barcode>
     <brand>KARBOSAN</brand>
@@ -197968,11 +197968,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>61.6</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>48.7872</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -199285,7 +199285,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>126.7464</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997470</barcode>
     <brand>KARBOSAN</brand>
@@ -199293,11 +199293,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>0</coefficient>
-    <listPrice>192.04</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>152.09568</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -199335,7 +199335,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>9.207</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997472</barcode>
     <brand>KARBOSAN</brand>
@@ -199343,11 +199343,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>13.95</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>11.0484</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -199360,7 +199360,7 @@ GBH 1-52</label>
     <stock>71</stock>
     <details />
     <currency>TRL</currency>
-    <price1>9.207</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997473</barcode>
     <brand>KARBOSAN</brand>
@@ -199368,11 +199368,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>13.95</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>11.0484</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -199385,7 +199385,7 @@ GBH 1-52</label>
     <stock>333</stock>
     <details />
     <currency>TRL</currency>
-    <price1>9.207</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997474</barcode>
     <brand>KARBOSAN</brand>
@@ -199393,11 +199393,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>13.95</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>11.0484</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -199410,7 +199410,7 @@ GBH 1-52</label>
     <stock>364</stock>
     <details />
     <currency>TRL</currency>
-    <price1>9.8604</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997475</barcode>
     <brand>KARBOSAN</brand>
@@ -199418,11 +199418,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>400</coefficient>
-    <listPrice>14.94</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>11.83248</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -201535,7 +201535,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>52.932</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997555</barcode>
     <brand>KARBOSAN</brand>
@@ -201543,11 +201543,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>80.2</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>63.5184</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -201560,7 +201560,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>72.6</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997556</barcode>
     <brand>KARBOSAN</brand>
@@ -201568,11 +201568,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>110</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>87.12</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -202060,7 +202060,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>1876.182</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997574</barcode>
     <brand>KARBOSAN</brand>
@@ -202068,11 +202068,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>2842.7</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>2251.4184</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -206910,7 +206910,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>3690.126</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997766</barcode>
     <brand>KARBOSAN</brand>
@@ -206918,11 +206918,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>2</coefficient>
-    <listPrice>5591.1</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>4428.1512</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -207160,7 +207160,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>27.1854</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997775</barcode>
     <brand>KARBOSAN</brand>
@@ -207168,11 +207168,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>225</coefficient>
-    <listPrice>41.19</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>32.62248</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -207185,7 +207185,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>59.235</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997776</barcode>
     <brand>KARBOSAN</brand>
@@ -207193,11 +207193,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>120</coefficient>
-    <listPrice>89.75</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>71.082</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -212735,7 +212735,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>257.796</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269997997</barcode>
     <brand>KARBOSAN</brand>
@@ -212743,11 +212743,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>10</coefficient>
-    <listPrice>390.6</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>309.3552</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -214085,7 +214085,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>49.2756</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269998049</barcode>
     <brand>KARBOSAN</brand>
@@ -214093,11 +214093,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>Adet</unit>
     <coefficient>200</coefficient>
-    <listPrice>74.66</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>59.13072</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -214310,7 +214310,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>2995.344</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269998058</barcode>
     <brand>KARBOSAN</brand>
@@ -214318,11 +214318,11 @@ GBH 1-52</label>
     <category>Zımparalama ve Polisaj</category>
     <unit>ADET</unit>
     <coefficient>2</coefficient>
-    <listPrice>4538.4</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>3594.4128</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -217460,7 +217460,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>24.9216</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269998177</barcode>
     <brand>KARBOSAN</brand>
@@ -217468,11 +217468,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>300</coefficient>
-    <listPrice>37.76</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>29.90592</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -219660,7 +219660,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>155.6874</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269998264</barcode>
     <brand>KARBOSAN</brand>
@@ -219668,11 +219668,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>20</coefficient>
-    <listPrice>235.89</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>186.82488</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -219835,7 +219835,7 @@ GBH 1-52</label>
     <stock>0</stock>
     <details />
     <currency>TRL</currency>
-    <price1>234.828</price1>
+    <price1>0</price1>
     <tax>20</tax>
     <barcode>uyl260920269998272</barcode>
     <brand>KARBOSAN</brand>
@@ -219843,11 +219843,11 @@ GBH 1-52</label>
     <category>Kesme, Taşlama ve Fırçalama</category>
     <unit>Adet</unit>
     <coefficient>5</coefficient>
-    <listPrice>355.8</listPrice>
+    <listPrice>0</listPrice>
     <discount>34</discount>
     <cashDiscount>9.4</cashDiscount>
     <creditCardDiscount>5</creditCardDiscount>
-    <vatIncluded>281.7936</vatIncluded>
+    <vatIncluded>0</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
@@ -230607,7 +230607,7 @@ GBH 1-52</label>
     <id>80327</id>
     <code>RYN11158</code>
     <label>ELEKTRİKLİ MİNİ VİNÇ 600-1200 KG 20 M (WİFİ)</label>
-    <stock>313</stock>
+    <stock>309</stock>
     <details>&lt;h3&gt;ELEKTRİKLİ MİNİ VİNÇ 600-1200 KG 20 M (WİFİ)&lt;/h3&gt;&lt;h4&gt;Ürün Açıklaması&lt;/h4&gt;&lt;p&gt;20&amp;nbsp;metre&amp;nbsp;uzunluğundaki&amp;nbsp;sağlam&amp;nbsp;halatı,&amp;nbsp;100%&amp;nbsp;bakır&amp;nbsp;sargı&lt;/p&gt;&lt;p&gt;motoru&amp;nbsp;ve&amp;nbsp;ısı&amp;nbsp;koruma&amp;nbsp;şalteri&amp;nbsp;sayesinde&amp;nbsp;uzun&amp;nbsp;ömürlü&amp;nbsp;ve&lt;/p&gt;&lt;p&gt;dayanlıklı&amp;nbsp;kullanım&amp;nbsp;sağlar.&lt;/p&gt;&lt;p&gt;•&amp;nbsp;Dakikada&amp;nbsp;tek&amp;nbsp;kanca&amp;nbsp;ile&amp;nbsp;10&amp;nbsp;metre,&amp;nbsp;çift&amp;nbsp;kanca&amp;nbsp;ile&amp;nbsp;5&amp;nbsp;metre&lt;/p&gt;&lt;p&gt;kaldırabilir.&lt;/p&gt;&lt;h4&gt;Teknik Özellikler&lt;/h4&gt;&lt;p&gt;20&amp;nbsp;metre&amp;nbsp;uzunluğundaki&amp;nbsp;sağlam&amp;nbsp;halatı,&amp;nbsp;100%&amp;nbsp;bakır&amp;nbsp;sargı&lt;/p&gt;&lt;p&gt;motoru&amp;nbsp;ve&amp;nbsp;ısı&amp;nbsp;koruma&amp;nbsp;şalteri&amp;nbsp;sayesinde&amp;nbsp;uzun&amp;nbsp;ömürlü&amp;nbsp;ve&lt;/p&gt;&lt;p&gt;dayanlıklı&amp;nbsp;kullanım&amp;nbsp;sağlar.&lt;/p&gt;&lt;p&gt;•&amp;nbsp;Dakikada&amp;nbsp;tek&amp;nbsp;kanca&amp;nbsp;ile&amp;nbsp;10&amp;nbsp;metre,&amp;nbsp;çift&amp;nbsp;kanca&amp;nbsp;ile&amp;nbsp;5&amp;nbsp;metre&lt;/p&gt;&lt;p&gt;kaldırabilir.&lt;/p&gt;</details>
     <currency>TRL</currency>
     <price1>9196.6158</price1>
@@ -241223,6 +241223,56 @@ GBH 1-52</label>
     <cashDiscount>0</cashDiscount>
     <creditCardDiscount>0</creditCardDiscount>
     <vatIncluded>0</vatIncluded>
+    <picture1 />
+    <picture2 />
+    <picture3 />
+    <picture4 />
+  </item>
+  <item>
+    <id>82267</id>
+    <code>0.611.272.102</code>
+    <label>GBH 240 Kırıcı Delici (GBH 240)</label>
+    <stock>126</stock>
+    <details />
+    <currency>TRL</currency>
+    <price1>0</price1>
+    <tax>20</tax>
+    <barcode>uyl260920269999673</barcode>
+    <brand>BOSCH</brand>
+    <mainCategory>Elektrikli El Aletleri</mainCategory>
+    <category>Kırıcı Deliciler</category>
+    <unit>Adet</unit>
+    <coefficient>0</coefficient>
+    <listPrice>0</listPrice>
+    <discount>0</discount>
+    <cashDiscount>0</cashDiscount>
+    <creditCardDiscount>0</creditCardDiscount>
+    <vatIncluded>0</vatIncluded>
+    <picture1 />
+    <picture2 />
+    <picture3 />
+    <picture4 />
+  </item>
+  <item>
+    <id>82268</id>
+    <code>BMM12035933S</code>
+    <label>MM 12 * 35 DIN933 AKB CİVATA 8.8 SİYAH BEYOND</label>
+    <stock>0</stock>
+    <details />
+    <currency>TRL</currency>
+    <price1>9.814</price1>
+    <tax>20</tax>
+    <barcode>uyl260920269999674</barcode>
+    <brand>YERLİ BAĞLANTI ELEMANLARI</brand>
+    <mainCategory>Bağlantı Elemanları</mainCategory>
+    <category>Cıvata</category>
+    <unit>Adet</unit>
+    <coefficient>0</coefficient>
+    <listPrice>9.814</listPrice>
+    <discount>0</discount>
+    <cashDiscount>0</cashDiscount>
+    <creditCardDiscount>0</creditCardDiscount>
+    <vatIncluded>11.7768</vatIncluded>
     <picture1 />
     <picture2 />
     <picture3 />
